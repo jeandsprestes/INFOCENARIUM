@@ -1,5 +1,8 @@
 # INFOCENARIUM · ESPEC-SITE · especificação final do site
 
+> **Histórico desde 30/11/2026.** O site atual é o app novo, construído pelo Claude Opus na Estética LOOMB e descrito no `README.md`. Este documento descreve o site anterior, guardado no histórico do git. Fica porque `ferramentas/publica.py` e testes citam os números de seção daqui, e o conferidor de citações exige que os títulos existam.
+
+
 Escrita e conferida em 23/11/2026. O desenho juntou três propostas (A, a sala de situação, foi a base; B e C
 deram enxertos), como mostra a tabela abaixo. Sobre dados, vale o `ESQUEMA.md` (contrato da edição).
 Onde este texto não fechava a questão, o site seguiu uma leitura, e o texto daqui diz o que o site faz: a
