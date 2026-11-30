@@ -310,6 +310,9 @@ LEGENDA: [XX] partido do veículo · ? lado incerto · serve a: player a quem o 
 - Manchete sem resumo: a linha do resumo some, e o endereço vem logo depois da linha da manchete.
 - No fim do arquivo vem a seção `### IA`: até 10 histórias de categoria `ia` que ficaram fora das 40, por
   pontos, no mesmo formato, com até 4 manchetes cada. A linha `### IA` só aparece se houver história para pôr nela.
+- Depois vem a seção `### Cyber`: até 10 histórias de cibersegurança (título ou resumo com termo da lista da coleta)
+  que ficaram fora das 40 e não estão na seção IA, por pontos, no mesmo formato, com até 4 manchetes cada. A categoria
+  delas continua sendo `geopolitica` ou `ia`. A linha `### Cyber` só aparece se houver história para pôr nela.
 - Sem história nenhuma (nenhuma manchete, e também com `FALHA sem rede`), a mesa traz só as 3 linhas do topo.
 - Para caber em 60 KB, a ferramenta desce uma escada fixa, igual para todas as histórias (manchetes por
   história, tamanho do resumo): (8, 300), (8, 240), (8, 180), (6, 180), (6, 120), (5, 120), (4, 120), (4, 60),
