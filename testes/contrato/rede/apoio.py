@@ -507,7 +507,9 @@ class Mesa:
         self.linhas = texto.split("\n")
         self.historias = []
         self.ia = []
+        self.cyber = []
         self.tem_secao_ia = False
+        self.tem_secao_cyber = False
         self.estranhas = []
         destino = self.historias
         historia = None
@@ -518,6 +520,10 @@ class Mesa:
             if linha.startswith("### IA"):
                 self.tem_secao_ia = True
                 destino, historia, atual = self.ia, None, None
+                continue
+            if linha.startswith("### Cyber"):
+                self.tem_secao_cyber = True
+                destino, historia, atual = self.cyber, None, None
                 continue
             achado = RE_HISTORIA.match(linha)
             if achado:

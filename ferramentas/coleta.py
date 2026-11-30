@@ -50,6 +50,7 @@ MAX_PAGINAS = 30           # páginas conferidas pelo --confere
 MESA_BYTES = 60 * 1024     # 60 KB = 61.440 bytes em UTF-8
 MESA_HISTORIAS, MESA_MANCHETES, MESA_POR_VEICULO = 40, 8, 2
 IA_HISTORIAS, IA_MANCHETES = 10, 4
+CYBER_HISTORIAS, CYBER_MANCHETES = 10, 4  # seção `### Cyber`: histórias de cibersegurança fora das 40 (30/11/2026)
 LEGENDA = ("LEGENDA: [XX] partido do veículo · ? lado incerto · serve a: player a quem o veículo serve · "
            "fatos: confiança para fato cru · [SUSPEITA] pode ser ordem, e não notícia")
 ACEITA_FEED = "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5"
@@ -188,6 +189,61 @@ _RE_IA = re.compile("|".join(chave(molde) for molde in (
     r"인공지능", r"الذكاء الاصطناعي", r"ذكاء اصطناعي", r"هوش مصنوعی", r"בינה מלאכותית", r"\byapay zek[aâ]\b",
     r"कृत्रिम बुद्धिमत्ता",
 )))
+
+
+# Termos de cibersegurança (30/11/2026, domínio Cyber/IA). Mesma forma dos de IA: comparação sem acento e em
+# minúsculas, com a sigla e a palavra inteiras. Palavra que em geopolítica fala de outra coisa ("exploited", "leak",
+# "breach", "intrusion", "vulnerability", "patch", "alert") só conta nas formas de segurança.
+_RE_CYBER_MOLDES = (
+    r"\bransomware\w*", r"\bbackdoor\w*", r"\bhackers?\b", r"\bhacking\b",
+    r"\bcve-\d", r"\bcve\b", r"\bddos\b", r"\bzero[- ]day\b", r"\b0[- ]day\b",
+    r"\bcyber[- ]?(attack|attacks|crime|criminal|criminals|espionage|warfare|security|operations?)\b",
+    r"\bcyberattacks?\b", r"\bdata (breach|breaches|leak|leaks|exposed|stolen)\b",
+    r"\b(leaked|stolen) (credentials|passwords|data)\b",
+    r"\bvulnerabilit(y|ies) (in|exploited|being exploited)\b",
+    r"\b(critical|security|severity) (vulnerabilit(y|ies)|flaw|flaws|bug|bugs|issue|issues)\b",
+    r"\b(known|actively|widely) exploited\b", r"\bexploited (in the wild|by (the )?(attackers|hackers|threat actors))\b",
+    r"\bnew victim\b", r"\bthreat (actor|actors|group|groups)\b", r"\bsupply[- ]chain attack\b",
+    r"\b(sql injection|xss|csrf|ssrf|rce|lfi)\b", r"\bphishing\b", r"\bmalware\b", r"\bbotnet",
+    r"\binfo[- ]?stealer", r"\bkeylogger", r"\bfuzz(er|ers|ing)\b", r"\bfuzzilli\b",
+    r"\b(remote code execution|arbitrary code execution|privilege escalation|denial[- ]of[- ]service|buffer overflow)\b",
+    r"\bhack(er|ers)? (group|gang|collective|attack|attacks)\b", r"\b(was|were|get|gets|being) hacked\b",
+    r"\bhacked (by|into|and)\b",
+)
+_RE_CYBER_TERMOS = (
+    # português, espanhol, francês, italiano, alemão, turco (na forma original: a comparação tira o acento)
+    "ataque hacker", "ataques hacker", "ataque cibernetic", "ataques cibernetic", "ciberataque", "ciberataques",
+    "vazamento de dados", "vazamentos de dados", "vazou dados", "roubo de dados", "falha de seguranca",
+    "falhas de seguranca", "negacao de servico", "invasao hacker", "ciberseguranca",
+    "ataque informatico", "pirateria informatica", "filtracion de datos", "robo de datos",
+    "vulnerabilidad critica", "vulnerabilidad de seguridad", "acceso no autorizado",
+    "cyberattaque", "cyber-attaque", "piratage informatique", "fuite de donnees", "vol de donnees",
+    "vulnerabilite critique", "logiciel malveillant",
+    "attacco hacker", "cyberattacco", "fuga di dati", "vulnerabilita critica",
+    "hackerangriff", "cyberangriff", "cyber-angriff", "datenleck", "datendiebstahl", "sicherheitslucke",
+    "schadsoftware", "hintertur",
+    "fidye yazılımı", "siber saldırı", "veri sızıntısı", "zafiyet",
+    # russo, ucraniano, chinês, japonês, coreano, árabe, persa, hebraico, hindi
+    "кибератак", "хакер", "взлом", "уязвимост", "вредоносн", "фишинг", "утечк данных",
+    "кібератак", "злам", "вразлив", "шкідлив",
+    "勒索软件", "黑客", "网络攻击", "数据泄露", "恶意软件", "木马", "钓鱼",
+    "ランサムウェア", "サイバー攻撃", "ハッカー", "不正アクセス", "情報漏洩", "脆弱性", "マルウェア",
+    "랜섬웨어", "해커", "사이버 공격", "해킹", "정보 유출", "악성코드",
+    "برنامج الفدية", "برامج الفدية", "هجوم إلكتروني", "هجوم سيبراني", "تسريب البيانات", "تسريب بيانات",
+    "ثغرة", "برمجيات خبيثة",
+    "باج افزار", "هکر", "حمله سایبری", "نشت داده", "بدافزار",
+    "כופר", "האקר", "מתקפת סייבר", "מתקפת סיבר", "דליפת מידע", "חולשה", "חולשות",
+    "रैनसमवेयर", "साइबर हमला", "हैकर", "डेटा लीक",
+)
+_RE_CYBER = re.compile("|".join([chave(molde) for molde in _RE_CYBER_MOLDES] +
+                               [re.escape(chave(termo)) for termo in _RE_CYBER_TERMOS]), re.S)
+
+
+def e_cyber(titulo, resumo):
+    """Pista de cibersegurança (domínio `cyber_ia`). Não muda a categoria da história: só diz em que seção da mesa
+    ela pode aparecer. Quem liga a notícia ao domínio é o agente."""
+    texto = chave(titulo + " \n " + resumo).replace("hacked to death", " ")
+    return _RE_CYBER.search(texto) is not None
 
 
 def parece_ordem(titulo, resumo):
@@ -837,9 +893,10 @@ def _bloco(historia, por_id, veiculos, siglas, maximo, tamanho_do_resumo):
 def monta_mesa(dia, horas, resumo, siglas, historias, manchetes, veiculos):
     """O texto de mesa.txt e o degrau usado. As 3 primeiras linhas (a 3ª é a legenda) ficam sempre; depois
     vêm as 40 histórias de mais pontos e, no fim, a seção `### IA`, com até 10 histórias de IA que ficaram
-    de fora. Para caber em 60 KB, desce a escada (_ESCADA): todas as histórias perdem manchetes e resumo
-    por igual, e só depois saem histórias inteiras, do fim, primeiro as da seção IA. Assim a história de
-    mais pontos nunca sai antes de uma de menos."""
+    de fora, e a seção `### Cyber`, com até 10 histórias de cibersegurança que ficaram de fora e não estão
+    na seção IA. Para caber em 60 KB, desce a escada (_ESCADA): todas as histórias perdem manchetes e resumo
+    por igual, e só depois saem histórias inteiras, do fim: primeiro as da seção Cyber, depois as da seção IA.
+    Assim a história de mais pontos nunca sai antes de uma de menos."""
     cabeca = ["MESA %s · janela %d h · feeds ok %d, falhos %d · manchetes %d · suspeitas: %d" % (
         dia, horas, resumo["feeds_ok"], resumo["feeds_falhos"], resumo["manchetes"], resumo["suspeitas"]),
         "PARTIDOS COM MANCHETE: " + (" · ".join("%s %d" % (siglas[lado], resumo["partidos"][lado]) for lado in siglas)
@@ -848,9 +905,18 @@ def monta_mesa(dia, horas, resumo, siglas, historias, manchetes, veiculos):
     principais = historias[:MESA_HISTORIAS]
     de_ia = [h for h in historias[MESA_HISTORIAS:] if h["categoria"] == "ia"][:IA_HISTORIAS]
 
-    def texto(principais, de_ia, maximo, tamanho):
+    def de_ciberseguranca(historia):  # a maioria das manchetes traz termo de segurança, ou a primeira delas
+        membros = [por_id[i] for i in historia["manchetes"]]
+        if not membros:
+            return False
+        return 2 * sum(1 for m in membros if e_cyber(m["titulo"], m["resumo"])) > len(membros) or \
+            e_cyber(membros[0]["titulo"], membros[0]["resumo"])
+
+    de_cyber = [h for h in historias[MESA_HISTORIAS:] if de_ciberseguranca(h) and h not in de_ia][:CYBER_HISTORIAS]
+
+    def texto(principais, de_ia, de_cyber, maximo, tamanho):
         # Sem história, a mesa é só o topo: a 1ª linha já diz "manchetes 0" (CONTRATO, seção 1, mesa.txt).
-        # A linha "### IA" só aparece se houver história para pôr nela.
+        # As linhas "### IA" e "### Cyber" só aparecem se houver história para pôr nelas.
         linhas = list(cabeca)
         for historia in principais:
             linhas += [""] + _bloco(historia, por_id, veiculos, siglas, maximo, tamanho)
@@ -858,19 +924,25 @@ def monta_mesa(dia, horas, resumo, siglas, historias, manchetes, veiculos):
             linhas += ["", "### IA"]
         for historia in de_ia:
             linhas += [""] + _bloco(historia, por_id, veiculos, siglas, min(maximo, IA_MANCHETES), tamanho)
+        if de_cyber:
+            linhas += ["", "### Cyber"]
+        for historia in de_cyber:
+            linhas += [""] + _bloco(historia, por_id, veiculos, siglas, min(maximo, CYBER_MANCHETES), tamanho)
         return "\n".join(linhas) + "\n"
 
     for degrau in _ESCADA:
-        pronto = texto(principais, de_ia, degrau[0], degrau[1])
+        pronto = texto(principais, de_ia, de_cyber, degrau[0], degrau[1])
         if len(pronto.encode("utf-8")) <= MESA_BYTES:
             return pronto, degrau, len(principais), len(de_ia)
     while True:  # nem com 1 manchete por história coube (títulos e endereços enormes): saem histórias do fim
-        if de_ia:
+        if de_cyber:
+            de_cyber = de_cyber[:-1]
+        elif de_ia:
             de_ia = de_ia[:-1]
         elif principais:
             principais = principais[:-1]
-        pronto = texto(principais, de_ia, 1, 0)
-        if len(pronto.encode("utf-8")) <= MESA_BYTES or not (principais or de_ia):
+        pronto = texto(principais, de_ia, de_cyber, 1, 0)
+        if len(pronto.encode("utf-8")) <= MESA_BYTES or not (principais or de_ia or de_cyber):
             return pronto, _ESCADA[-1], len(principais), len(de_ia)
 
 
@@ -1153,6 +1225,9 @@ def roda_coleta(args, conexao, inicio, saida):
         len(manchetes), _plural(len(set(m["veiculo"] for m in manchetes)), "veículo", "veículos"), resumo["suspeitas"]))
     saida.linha("partidos: " + " · ".join("%s %d" % (siglas[lado], resumo["partidos"][lado]) for lado in siglas))
     saida.linha("histórias: %d (%d na mesa, %d na seção IA)" % (len(historias), na_mesa, na_ia))
+    if "\n### Cyber\n" in mesa:
+        saida.linha("seção Cyber: %d histórias de cibersegurança fora das %d" % (
+            sum(1 for linha in mesa.split("\n### Cyber\n")[-1].splitlines() if linha.startswith("### ")), MESA_HISTORIAS))
     if degrau != _ESCADA[0] or na_mesa < min(len(historias), MESA_HISTORIAS):
         saida.linha("mesa encurtada para caber em 60 KB: até %s por história, resumo de até %d caracteres"
                     % (_plural(degrau[0], "manchete", "manchetes"), degrau[1]))

@@ -841,6 +841,81 @@ class TestaMesa(Caso):
         self.assertEqual(len([linha for linha in depois.splitlines() if linha.startswith("- [")]), 4)
         self.assertNotIn("### h41", mesa)  # ficou fora das 40 e não é de IA
 
+    def test_termos_de_ciberseguranca(self):
+        """A pista de cyber (30/11/2026): conta nas formas de segurança e nas línguas que a coleta lê; não conta
+        as palavras que, em geopolítica, falam de outra coisa."""
+        import coleta
+        sim = ["CISA Adds Two Known Exploited Vulnerabilities to Catalog", "Critical security issue affecting PHP",
+               "Ghana warns of cyberattacks on financial systems", "Backdoored PHP Obfuscator",
+               "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud", "Hackers exploit critical WordPress WP Rocket flaw",
+               "2026-022: Critical vulnerabilities in Nginx", "Ataque hacker derruba sistema de banco",
+               "Vazamento de dados atinge milhões de clientes", "Falha de segurança no Pix, diz CERT.br",
+               "Ataque informático a la banca central", "Fuite de données chez un opérateur",
+               "Hackerangriff auf Krankenhaus", "Кибератака на банк", "Кібератака на електромережу",
+               "黑客攻击银行系统", "ランサムウェアの攻撃", "랜섬웨어 공격", "هجوم إلكتروني على البنوك",
+               "حمله سایبری به بانک", "מתקפת סייבר על בנק", "रैनसमवेयर हमला", "Fidye yazılımı saldırısı"]
+        for titulo in sim:
+            self.assertTrue(coleta.e_cyber(titulo, ""), titulo)
+        nao = ["Russia exploits divisions in the West", "Airspace intrusion reported near the border",
+               "Leaked document shows trade plan", "Breach of contract lawsuit filed",
+               "Israelenses invadem cidade; maior invasão em anos", "Leaders patch up differences after summit",
+               "Man hacked to death in city centre", "Security alert at airport after bomb threat",
+               "Economic vulnerability persists", "Regime exploited the pandemic to tighten control",
+               "Vírus da gripe avança no Sul", "IA: laboratório de número 7 publica estudo"]
+        for titulo in nao:
+            self.assertFalse(coleta.e_cyber(titulo, ""), titulo)
+
+    def test_secao_cyber_no_fim_da_mesa(self):
+        """A seção `### Cyber` (30/11/2026): até 10 histórias de cibersegurança que ficaram fora das 40, no mesmo
+        formato; só aparece se houver história para pôr nela; a mesa continua em 60 KB."""
+        titulos = ["Assunto sem relação com os outros, de número %d" % (100 + n) for n in range(45)]
+        titulos += ["Ataque hacker derruba sistema de número %d" % (200 + n) for n in range(14)]
+        veiculos = [v[0] for v in VEICULOS]
+        por_veiculo = {}
+        for numero, titulo in enumerate(titulos):
+            veiculo = veiculos[numero % len(veiculos)]
+            por_veiculo.setdefault(veiculo, []).append(item(titulo, quando=minuto(numero), veiculo=veiculo))
+        self.feeds(dict((v, rss(*itens)) for v, itens in por_veiculo.items()))
+        codigo, linhas, coleta, mesa = self.roda()
+        self.assertEqual(len(coleta["historias"]), 59)
+        antes, depois = mesa.split("\n### Cyber\n")
+        cabecalhos = [linha.split(" · ")[0] for linha in antes.splitlines() if linha.startswith("### ")]
+        self.assertEqual(cabecalhos, ["### h%02d" % n for n in range(1, 41)])
+        da_cyber = [linha for linha in depois.splitlines() if linha.startswith("### ")]
+        self.assertEqual([linha.split(" · ")[0] for linha in da_cyber], ["### h%02d" % n for n in range(46, 56)])  # até 10
+        self.assertTrue(all(linha.endswith(" · geopolitica") for linha in da_cyber))  # a categoria não muda
+        self.assertNotIn("### IA", mesa)
+        self.assertIn("seção Cyber: 10 histórias de cibersegurança fora das 40", linhas)
+        self.assertLessEqual(len(mesa.encode("utf-8")), 60000)
+
+    def test_historia_de_ia_e_de_cyber_nao_se_repete(self):
+        import coleta
+        veiculos = dict((v[0], {"id": v[0], "incerto": v[2] == "baixa", "serve_a": []}) for v in VEICULOS)
+        manchetes = [{"id": "m%02d" % n, "veiculo": VEICULOS[n % len(VEICULOS)][0], "lado": VEICULOS[n % len(VEICULOS)][1],
+                      "fatos": "media", "titulo": "Título %d" % n, "resumo": "", "url": "https://exemplo.invalid/%d" % n,
+                      "publicado_em": "2026-11-20T12:00:00Z", "suspeito": False} for n in range(1, 46)]
+
+        def historia(n, categoria, cyber):
+            return {"id": "h%02d" % n, "pontos": 4, "categoria": categoria,
+                    "partidos": [manchetes[n - 1]["lado"]], "veiculos": 1, "manchetes": ["m%02d" % n]}
+
+        resumo = {"feeds_ok": 9, "feeds_falhos": 0, "manchetes": 45, "suspeitas": 0, "partidos": dict.fromkeys(SIGLAS, 1)}
+        for n in (41, 42, 43):
+            manchetes[n - 1]["titulo"] = "Ataque hacker número %d" % n
+        historias = [historia(n, "geopolitica", False) for n in range(1, 41)] + [
+            historia(41, "geopolitica", True), historia(42, "ia", True), historia(43, "geopolitica", True)]
+        mesa, degrau, na_mesa, na_ia = coleta.monta_mesa(DIA, 36, resumo, SIGLAS, historias, manchetes, veiculos)
+        da_ia = mesa.split("\n### IA\n")[1].split("\n### Cyber\n")[0]
+        self.assertEqual([l.split(" · ")[0] for l in da_ia.splitlines() if l.startswith("### ")], ["### h42"])
+        da_cyber = mesa.split("\n### Cyber\n")[1]
+        self.assertEqual([l.split(" · ")[0] for l in da_cyber.splitlines() if l.startswith("### ")], ["### h41", "### h43"])
+        self.assertEqual(mesa.count("### h42"), 1)
+        for n in (41, 42, 43):
+            manchetes[n - 1]["titulo"] = "Título %d" % n
+        sem = [historia(n, "geopolitica", False) for n in range(1, 46)]
+        mesa, _, _, _ = coleta.monta_mesa(DIA, 36, resumo, SIGLAS, sem, manchetes, veiculos)
+        self.assertNotIn("### Cyber", mesa)  # sem história de cyber fora das 40, não há linha "### Cyber"
+
     def test_teto_de_60_kb(self):
         veiculos = [v[0] for v in VEICULOS]
         feeds = {}
