@@ -5156,6 +5156,482 @@
         }
       ],
       "feeds_nota": "Feed geral, de texto completo."
+    },
+    {
+      "id": "cisa",
+      "nome": "CISA (Cybersecurity and Infrastructure Security Agency, EUA)",
+      "pais": "EUA",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "oficial",
+      "sites": [
+        "cisa.gov"
+      ],
+      "controle": "Governo dos EUA: agência do Departamento de Segurança Interna (DHS).",
+      "controle_fonte": "https://www.cisa.gov/",
+      "lado": "soberanistas",
+      "lado_confianca": "alta",
+      "lado_porque": "Fonte oficial: o lado é o partido do governo (gestão Trump), como o Departamento de Estado.",
+      "serve_a": [
+        "trump",
+        "soberanistas"
+      ],
+      "alvos": [],
+      "fatos": "alta",
+      "fatos_nota": "Aviso de agência: documento primário do governo dos EUA.",
+      "uso": "Alertas sobre falhas já explorada e avisos de segurança.",
+      "feeds": [
+        {
+          "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+          "secao": "Alertas",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 30 itens; o mais novo era \"CISA Adds Two Known Exploited Vulnerabilities to Catalog\"."
+        }
+      ]
+    },
+    {
+      "id": "cert_br",
+      "nome": "CERT.br (Centro de Estudos, Resposta e Tratamento de Incidentes de Segurança da Internet no Brasil)",
+      "pais": "Brasil",
+      "idiomas": [
+        "pt"
+      ],
+      "tipo": "privado",
+      "sites": [
+        "cert.br"
+      ],
+      "controle": "NIC.br, organização civil sem fins lucrativos que executa as decisões do CGI.br (Comitê Gestor da Internet no Brasil).",
+      "controle_fonte": "https://www.cert.br/",
+      "lado": "ordem_global",
+      "lado_confianca": "baixa",
+      "lado_porque": "Órgão brasileiro de resposta a incidentes, com tradição técnica e multilateral. Classificação fraca: em aviso técnico, o lado pesa pouco.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Avisos, boletins e campanhas de segurança para o Brasil.",
+      "feeds": [
+        {
+          "url": "https://cert.br/rss/certbr-rss.xml",
+          "secao": "Tudo",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 14 itens; o mais novo era \"Cursos: Agenda 2027 e Regras do Processo Seletivo\"."
+        }
+      ]
+    },
+    {
+      "id": "ctir_gov",
+      "nome": "CTIR Gov (centro do governo federal para tratar e responder a incidentes cibernéticos)",
+      "pais": "Brasil",
+      "idiomas": [
+        "pt"
+      ],
+      "tipo": "oficial",
+      "sites": [
+        "gov.br"
+      ],
+      "controle": "Governo federal do Brasil, ligado à Presidência da República.",
+      "controle_fonte": "https://www.gov.br/ctir/pt-br",
+      "lado": "ordem_global",
+      "lado_confianca": "media",
+      "lado_porque": "Fonte oficial do governo Lula, como o Itamaraty e a Casa Civil.",
+      "serve_a": [
+        "lula",
+        "ordem_global"
+      ],
+      "alvos": [],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Alertas e comunicados sobre incidentes que atingem o governo federal.",
+      "feeds": [
+        {
+          "url": "https://www.gov.br/ctir/pt-br/assuntos/noticias/RSS",
+          "secao": "Notícias",
+          "formato": "rss",
+          "conferido": false,
+          "nota": "Na conferência de 30/11/2026 o portal respondeu com a página 'Estamos em manutenção'. O endereço segue o padrão do gov.br (como o do Itamaraty, neste mapa); não abriu ainda."
+        }
+      ]
+    },
+    {
+      "id": "ncsc_uk",
+      "nome": "NCSC (National Cyber Security Centre, Reino Unido)",
+      "pais": "Reino Unido",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "oficial",
+      "sites": [
+        "ncsc.gov.uk"
+      ],
+      "controle": "Governo do Reino Unido; o centro faz parte do GCHQ.",
+      "controle_fonte": "https://www.ncsc.gov.uk/",
+      "lado": "centro_atlantico",
+      "lado_confianca": "media",
+      "lado_porque": "Fonte oficial do governo britânico, aliado da ordem atlântica. Em aviso técnico, o lado pesa pouco.",
+      "serve_a": [
+        "centro_atlantico"
+      ],
+      "alvos": [
+        "russia",
+        "china"
+      ],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Alertas e orientação sobre campanhas e falhas em exploração.",
+      "feeds": [
+        {
+          "url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "secao": "Notícias",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 20 itens; o mais novo era \"NCSC scheme will help critical organisations test their cyber defences\"."
+        }
+      ]
+    },
+    {
+      "id": "enisa",
+      "nome": "ENISA (Agência da União Europeia para a Cibersegurança)",
+      "pais": "UE",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "oficial",
+      "sites": [
+        "enisa.europa.eu"
+      ],
+      "controle": "Agência da União Europeia.",
+      "controle_fonte": "https://www.enisa.europa.eu/",
+      "lado": "centro_atlantico",
+      "lado_confianca": "media",
+      "lado_porque": "Agência da União Europeia, como a Comissão Europeia.",
+      "serve_a": [
+        "ue",
+        "centro_atlantico"
+      ],
+      "alvos": [
+        "russia"
+      ],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Relatórios de ameaças e avisos de nível europeu.",
+      "feeds": [],
+      "feeds_nota": "Sem feed: em 30/11/2026 o site não anunciava RSS nem Atom (os endereços /rss.xml e /news/rss.xml não existem)."
+    },
+    {
+      "id": "cert_eu",
+      "nome": "CERT-EU (centro de resposta a incidentes das instituições da União Europeia)",
+      "pais": "UE",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "oficial",
+      "sites": [
+        "cert.europa.eu"
+      ],
+      "controle": "Órgão da União Europeia: responde a incidentes das instituições, órgãos e agências do bloco.",
+      "controle_fonte": "https://cert.europa.eu/",
+      "lado": "centro_atlantico",
+      "lado_confianca": "media",
+      "lado_porque": "Órgão da União Europeia, como a Comissão Europeia.",
+      "serve_a": [
+        "ue",
+        "centro_atlantico"
+      ],
+      "alvos": [
+        "russia",
+        "china"
+      ],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Avisos sobre vulnerabilidades críticas e campanhas.",
+      "feeds": [
+        {
+          "url": "https://cert.europa.eu/publications/security-advisories-rss",
+          "secao": "Avisos",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 10 itens; o mais novo era \"2026-022: Critical vulnerabilities in Nginx\"."
+        }
+      ]
+    },
+    {
+      "id": "jpcert",
+      "nome": "JPCERT/CC (centro de coordenação de resposta a incidentes de segurança do Japão)",
+      "pais": "Japão",
+      "idiomas": [
+        "en",
+        "ja"
+      ],
+      "tipo": "privado",
+      "sites": [
+        "jpcert.or.jp"
+      ],
+      "controle": "Organização sem fins lucrativos, com apoio do governo e da indústria do Japão.",
+      "controle_fonte": "https://www.jpcert.or.jp/english/",
+      "lado": "centro_atlantico",
+      "lado_confianca": "baixa",
+      "lado_porque": "Japão, aliado dos EUA e da ordem pós-1945, como a Yonhap e a DW deste mapa. Classificação fraca: é fonte técnica.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Alertas sobre vulnerabilidades e campanhas vistos no Japão.",
+      "feeds": [
+        {
+          "url": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+          "secao": "Alertas",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 6 itens; o mais novo era \"Security Alert: Microsoft Releases November 2026 Security Updates\"."
+        }
+      ]
+    },
+    {
+      "id": "sans_isc",
+      "nome": "SANS Internet Storm Center",
+      "pais": "EUA",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "privado",
+      "sites": [
+        "isc.sans.edu"
+      ],
+      "controle": "SANS Institute (empresa de treinamento em segurança); o centro é um diário cooperativo de analistas.",
+      "controle_fonte": "https://isc.sans.edu/",
+      "lado": "independentes",
+      "lado_confianca": "media",
+      "lado_porque": "Diário técnico de analistas, sem linha partidária: cobre ataques de todos os lados.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "media",
+      "fatos_nota": "Diário de analistas: bom em indicador técnico, mas não é fonte primária.",
+      "uso": "Notas diárias sobre campanhas, falhas em exploração e tráfego malicioso.",
+      "feeds": [
+        {
+          "url": "https://isc.sans.edu/rssfeed.xml",
+          "secao": "Diário",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 10 itens; o mais novo era \"Backdoored PHP Obfuscator, (Sun, Nov 29th)\"."
+        }
+      ]
+    },
+    {
+      "id": "full_disclosure",
+      "nome": "Full Disclosure (lista aberta de segurança)",
+      "pais": "Sem país (lista de correio)",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "plataforma",
+      "sites": [
+        "seclists.org"
+      ],
+      "controle": "Lista de correio aberta, hospedada no seclists.org desde 2014; qualquer pesquisador pode publicar.",
+      "controle_fonte": "https://seclists.org/fulldisclosure/",
+      "lado": "independentes",
+      "lado_confianca": "baixa",
+      "lado_porque": "Lista aberta: quem escreve é cada pesquisador, sem linha comum.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "baixa",
+      "fatos_nota": "Anúncio de pesquisador, sem edição: só vale com confirmação de segunda fonte.",
+      "uso": "Vulnerabilidades divulgadas por pesquisadores e debates da comunidade; pista para procurar confirmação.",
+      "feeds": [
+        {
+          "url": "https://seclists.org/rss/fulldisclosure.rss",
+          "secao": "Tudo",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 15 itens; o mais novo era \"Fastly Next-Gen WAF (Signal Sciences) agent fails open before rules lo\"."
+        }
+      ]
+    },
+    {
+      "id": "oss_security",
+      "nome": "oss-security (lista do Openwall)",
+      "pais": "Sem país (lista de correio)",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "plataforma",
+      "sites": [
+        "openwall.com"
+      ],
+      "controle": "Lista de correio aberta sobre segurança de software de código aberto, mantida pelo Openwall.",
+      "controle_fonte": "https://www.openwall.com/lists/oss-security/",
+      "lado": "independentes",
+      "lado_confianca": "baixa",
+      "lado_porque": "Lista aberta de desenvolvedores e pesquisadores, sem linha comum.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "media",
+      "fatos_nota": "O aviso de falha com CVE é coordenado; o texto é de quem descobriu.",
+      "uso": "Falhas de segurança em software de código aberto.",
+      "feeds": [],
+      "feeds_nota": "Sem feed: o Openwall não publica RSS nem Atom para a lista; as mensagens ficam em https://www.openwall.com/lists/oss-security/."
+    },
+    {
+      "id": "project_zero",
+      "nome": "Project Zero (blog)",
+      "pais": "EUA",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "oficial",
+      "sites": [
+        "googleprojectzero.blogspot.com"
+      ],
+      "controle": "Google (Alphabet).",
+      "controle_fonte": "https://googleprojectzero.blogspot.com/",
+      "lado": "bancada_talento",
+      "lado_confianca": "alta",
+      "lado_porque": "Equipe da Google, que a régua põe na Bancada do Talento.",
+      "serve_a": [
+        "google"
+      ],
+      "alvos": [],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Pesquisa técnica sobre vulnerabilidades exploradas e ataques a navegadores e celulares.",
+      "feeds": [
+        {
+          "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+          "secao": "Pesquisa",
+          "formato": "atom",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 10 itens; o mais novo era \"VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single \"."
+        }
+      ]
+    },
+    {
+      "id": "krebs",
+      "nome": "Krebs on Security",
+      "pais": "EUA",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "privado",
+      "sites": [
+        "krebsonsecurity.com"
+      ],
+      "controle": "Site independente, mantido pelo jornalista Brian Krebs.",
+      "controle_fonte": "https://krebsonsecurity.com/about/",
+      "lado": "independentes",
+      "lado_confianca": "media",
+      "lado_porque": "Jornalismo investigativo de segurança, sem partido: ataca quadrilas e empresas de todos os lados.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "alta",
+      "fatos_nota": "",
+      "uso": "Investigação sobre quadrilas de ransomware e golpes, com fontes nomeadas.",
+      "feeds": [
+        {
+          "url": "https://krebsonsecurity.com/feed/",
+          "secao": "Tudo",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 10 itens; o mais novo era \"CTO of ‘RansomwareHelp’ Indicted for Wire Fraud\"."
+        }
+      ]
+    },
+    {
+      "id": "bleepingcomputer",
+      "nome": "BleepingComputer",
+      "pais": "EUA",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "privado",
+      "sites": [
+        "bleepingcomputer.com"
+      ],
+      "controle": "Site independente de notícias e apoio técnico de segurança.",
+      "controle_fonte": "https://www.bleepingcomputer.com/",
+      "lado": "independentes",
+      "lado_confianca": "media",
+      "lado_porque": "Notícia técnica sem linha partidária.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "media",
+      "fatos_nota": "",
+      "uso": "Cobertura rápida de ransomware, vazamentos e falhas em exploração.",
+      "feeds": [
+        {
+          "url": "https://www.bleepingcomputer.com/feed/",
+          "secao": "Tudo",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 15 itens; o mais novo era \"Turnitin confirms student data exposed in education platform breach\"."
+        }
+      ]
+    },
+    {
+      "id": "the_record",
+      "nome": "The Record (Recorded Future News)",
+      "pais": "EUA",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "privado",
+      "sites": [
+        "therecord.media"
+      ],
+      "controle": "Recorded Future News, da Recorded Future, empresa de inteligência em cibersegurança (comprada pela Mastercard em 2024).",
+      "controle_fonte": "https://therecord.media/",
+      "lado": "independentes",
+      "lado_confianca": "baixa",
+      "lado_porque": "Jornalismo de segurança ligado a empresa de inteligência de ameaças: linha ocidental, sem partido.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "media",
+      "fatos_nota": "",
+      "uso": "Notícia sobre espionagem estatal, ransomware e política de segurança.",
+      "feeds": [
+        {
+          "url": "https://therecord.media/feed/",
+          "secao": "Tudo",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 5 itens; o mais novo era \"Google to stop blocking search history for users who opt not to share \"."
+        }
+      ]
+    },
+    {
+      "id": "ransomware_live",
+      "nome": "ransomware.live",
+      "pais": "Sem país (projeto independente)",
+      "idiomas": [
+        "en"
+      ],
+      "tipo": "dados",
+      "sites": [
+        "ransomware.live"
+      ],
+      "controle": "Projeto independente de rastreamento: registra o que os grupos de ransomware publicam nos sites de reivindicação deles.",
+      "controle_fonte": "https://www.ransomware.live/",
+      "lado": "independentes",
+      "lado_confianca": "media",
+      "lado_porque": "Registro automático, sem linha editorial.",
+      "serve_a": [],
+      "alvos": [],
+      "fatos": "baixa",
+      "fatos_nota": "Reivindicação do criminoso, não confirmação da vítima: só vira notícia com segunda fonte.",
+      "uso": "Quais grupos publicaram quais vítimas; pista para procurar confirmação.",
+      "feeds": [
+        {
+          "url": "https://www.ransomware.live/rss.xml",
+          "secao": "Reivindicações",
+          "formato": "rss",
+          "conferido": true,
+          "nota": "Em 30/11/2026, trazia 200 itens; o mais novo era \"🏴‍☠️ Incransom has just published a new victim : ampex.com\"."
+        }
+      ]
     }
   ]
 }
