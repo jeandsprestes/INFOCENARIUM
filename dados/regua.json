@@ -199,6 +199,12 @@
       "nome": "Risco de conflito",
       "descricao": "Guerra entre Estados, escalada militar e risco nuclear. Mede a chance de um choque que atinja os outros quatro domínios.",
       "canal": "Guerra longe chega ao Brasil pelos outros quatro domínios: petróleo, grãos, dólar e rotas."
+    },
+    {
+      "id": "cyber_ia",
+      "nome": "Cyber/IA",
+      "descricao": "Ataques hackers, vazamentos, panes de sistemas e o comportamento dos modelos de IA. Para quem está no Brasil: banco, Pix, celular, serviços do governo e dados pessoais.",
+      "canal": "Ataque ou pane em banco, nuvem, operadora ou governo para serviços que o brasileiro usa todo dia. IA que erra, engana ou serve a golpe chega pelo celular."
     }
   ],
   "niveis_alerta": [
@@ -246,6 +252,14 @@
           "eventos": [
             "Guerras em curso sem frente nova.",
             "Nenhum ultimato nem mobilização nova entre Estados."
+          ]
+        },
+        "cyber_ia": {
+          "codigo": "cyber_ia.1",
+          "precos": [],
+          "eventos": [
+            "Ataques e vazamentos de rotina, sem serviço essencial parado.",
+            "Nenhum alerta oficial novo sobre comportamento perigoso de modelo de IA."
           ]
         }
       }
@@ -341,6 +355,16 @@
             "Ameaça de uso de arma nuclear feita por chefe de Estado ou de governo.",
             "Ataque militar direto entre Estados que não trocavam fogo, sem potência nuclear, país do G20 (grupo das 20 maiores economias) nem player da régua envolvido."
           ]
+        },
+        "cyber_ia": {
+          "codigo": "cyber_ia.2",
+          "precos": [],
+          "eventos": [
+            "Alerta oficial de agência de cibersegurança (como a CISA, dos EUA, ou o CTIR Gov, do Brasil) sobre falha grave já explorada em sistema muito usado.",
+            "Ataque hacker ou vazamento confirmado em grande empresa, banco ou governo, sem serviço essencial parado.",
+            "Laboratório de IA ou órgão público relata, em documento, modelo que enganou, sabotou ou burlou controles em teste.",
+            "Autoridade alerta para golpe em massa feito com IA (voz, vídeo ou texto falsos)."
+          ]
         }
       }
     },
@@ -435,6 +459,15 @@
             "Teste de arma nuclear.",
             "Ataque ou sabotagem que parou infraestrutura crítica (energia, porto, cabo, banco) de país que não está em guerra aberta, atribuído por governo a outro Estado."
           ]
+        },
+        "cyber_ia": {
+          "codigo": "cyber_ia.3",
+          "precos": [],
+          "eventos": [
+            "Ataque hacker ou pane que parou serviço essencial (banco, pagamento, hospital, energia, operadora ou nuvem) por horas, confirmado pela empresa ou por autoridade.",
+            "Vazamento de dados de milhões de pessoas, confirmado pela empresa ou por autoridade.",
+            "Modelo de IA em uso público suspenso ou retirado por comportamento perigoso, por decisão da empresa ou de autoridade."
+          ]
         }
       }
     },
@@ -528,6 +561,14 @@
             "Cláusula de defesa coletiva invocada (artigo 5 da OTAN, a aliança militar do Atlântico Norte).",
             "Guerra entre Estados em território da América do Sul."
           ]
+        },
+        "cyber_ia": {
+          "codigo": "cyber_ia.4",
+          "precos": [],
+          "eventos": [
+            "Ataque ou pane que derrubou serviço essencial em 2 países ou mais, ou um setor inteiro de um país, por mais de um dia.",
+            "Sistema de IA agindo sem controle humano causou dano real (dinheiro, dados ou serviço), confirmado por autoridade."
+          ]
         }
       }
     },
@@ -575,6 +616,14 @@
             "Uso de arma nuclear.",
             "Guerra aberta entre potências nucleares.",
             "Ataque militar ao território do Brasil."
+          ]
+        },
+        "cyber_ia": {
+          "codigo": "cyber_ia.5",
+          "precos": [],
+          "eventos": [
+            "Pix, bancos, rede elétrica ou operadoras do Brasil parados por ataque ou pane, confirmado por autoridade brasileira.",
+            "Dados da maior parte dos brasileiros expostos num ataque ou vazamento, confirmado por autoridade brasileira."
           ]
         }
       }

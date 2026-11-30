@@ -84,7 +84,7 @@ MODELO = r'''// MODELO DO RASCUNHO · copie a forma para /tmp/info/rascunho.json
   "alerta": {
     // o que explica o nível geral: o gatilho mais alto de hoje, ou a origem do nível mantido. Não descreva a regra de descida
     "motivo": "400",
-    // os 5 domínios, nesta ordem: energia, alimentos, cambio, suprimentos, conflito
+    // os 6 domínios, nesta ordem: energia, alimentos, cambio, suprimentos, conflito, cyber_ia
     "dominios": [
       {
         "id": "energia",
@@ -187,7 +187,7 @@ MODELO = r'''// MODELO DO RASCUNHO · copie a forma para /tmp/info/rascunho.json
           "url": "https://…"
         }
       ],
-      // 0 a 5 domínios que a notícia toca
+      // 0 a 6 domínios que a notícia toca
       "dominios": ["energia"],
       // 1 a 3 perguntas de sim ou não, cada uma com "?" e data limite DD/MM. A data limite é a última DD/MM
       // do texto: ponha-a por último, em até 30 dias.

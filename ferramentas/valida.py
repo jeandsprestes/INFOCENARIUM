@@ -203,7 +203,11 @@ FREQUENCIAS = ("diaria", "mensal")
 LEITORES = ("fred_csv", "yahoo_chart", "bcb_sgs", "eia_v2", "fao_csv", "cnbc_chart")
 LETRAS_DOS_MESES = "FGHJKMNQUVXZ"  # janeiro a dezembro, no campo contratos do catálogo (regra C6)
 JANELAS = ("1d", "7d")
-DOMINIOS_DO_BRASIL = ("energia", "alimentos", "cambio", "suprimentos")  # nível 5: fonte primária do Brasil (R13b)
+DOMINIOS_DO_BRASIL = ("energia", "alimentos", "cambio", "suprimentos", "cyber_ia")  # nível 5: fonte primária do Brasil (R13b)
+# Os domínios da régua: os cinco de origem, sempre, e depois os que entraram mais tarde. Domínio que entrou
+# mais tarde é obrigatório na edição do dia (--dia); a edição antiga, de antes dele, passa sem ele.
+DOMINIOS_DE_ORIGEM = ("energia", "alimentos", "cambio", "suprimentos", "conflito")
+DOMINIOS_NOVOS = ("cyber_ia",)  # Cyber/IA, pedido do dono em 30/11/2026
 ALVOS_ESPECIAIS = ("outro", "nenhum")
 ESTADOS_DE_PAGINA = ("ok", "bloqueada", "erro")
 
@@ -2126,7 +2130,7 @@ class _Conferente(object):
                           "mais forte e tire o outro." % (_mostra(player), no_item[player][1]))
             no_item.setdefault(player, (vetor.get("para"), c))
 
-        dominios = self.lista(item, "dominios", cam, 0, 5)
+        dominios = self.lista(item, "dominios", cam, 0, len(dados.dominios))
         vistos = set()
         for indice, dominio in enumerate(dominios):
             c = "%s.dominios[%d]" % (cam, indice)
@@ -2464,7 +2468,8 @@ class _Conferente(object):
         lista = self.lista(alerta, "dominios", "alerta")
         if isinstance(alerta.get("dominios"), list):
             ids = [d.get("id") if isinstance(d, dict) else None for d in lista]
-            if ids != dados.dominios:
+            sem_os_novos = [d for d in dados.dominios if d not in DOMINIOS_NOVOS]
+            if ids != dados.dominios and (self.do_dia or ids != sem_os_novos):
                 self.erro("R00", "alerta.dominios", "traz %s; deveriam ser exatamente os %d domínios da régua, "
                           "nesta ordem: %s. Acerte a lista." % (_mostra(ids), len(dados.dominios),
                                                                 _lista_em_texto(dados.dominios)))
@@ -3354,9 +3359,14 @@ def _confere_regua(dados):
         if not isinstance(polos, dict) or not isinstance(polos.get(polo), str) or not polos[polo].strip():
             a.erro("DADOS", "polos." + polo, "falta o texto do polo %s. Recupere a régua do git." % _mostra(polo))
     _d_objetos(a, "dominios", regua.get("dominios"), ("nome", "descricao", "canal"))
-    if isinstance(regua.get("dominios"), list) and len(regua["dominios"]) != 5:
-        a.erro("DADOS", "dominios", "tem %s; o esquema pede exatamente 5 domínios. Recupere a régua do git."
-               % _conta(len(regua["dominios"]), "item", "itens"))
+    if isinstance(regua.get("dominios"), list):
+        ids = [d.get("id") if isinstance(d, dict) else None for d in regua["dominios"]]
+        n = len(DOMINIOS_DE_ORIGEM)
+        if tuple(ids[:n]) != DOMINIOS_DE_ORIGEM or any(i not in DOMINIOS_NOVOS for i in ids[n:]) \
+                or len(set(ids)) != len(ids):
+            a.erro("DADOS", "dominios", "traz %s; o esquema pede os 5 domínios de origem (%s), nesta ordem, e "
+                   "depois só os que entraram mais tarde (%s). Recupere a régua do git."
+                   % (_mostra(ids), _lista_em_texto(list(DOMINIOS_DE_ORIGEM)), _lista_em_texto(list(DOMINIOS_NOVOS))))
     _confere_niveis(dados, regua, a)
     em_campo = {}
     for c, campo in _d_objetos(a, "campos", regua.get("campos"), ("nome", "descricao")):
