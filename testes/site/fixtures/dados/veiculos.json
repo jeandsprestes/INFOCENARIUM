@@ -1,0 +1,1172 @@
+{
+ "versao": 1,
+ "revisado_em": null,
+ "veiculos": [
+  {
+   "id": "a16z",
+   "nome": "Andreessen Horowitz (a16z)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "acled",
+   "nome": "ACLED (Armed Conflict Location & Event Data)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "afp",
+   "nome": "Agence France-Presse (AFP)",
+   "idiomas": [
+    "fr",
+    "en",
+    "es",
+    "pt",
+    "de",
+    "ar"
+   ]
+  },
+  {
+   "id": "agencia_brasil",
+   "nome": "Agência Brasil (EBC)",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "ai_now",
+   "nome": "AI Now Institute",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "aie",
+   "nome": "AIE (Agência Internacional de Energia)",
+   "idiomas": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": "aiea",
+   "nome": "AIEA (Agência Internacional de Energia Atômica)",
+   "idiomas": [
+    "en",
+    "fr",
+    "es",
+    "ru",
+    "zh",
+    "ar"
+   ]
+  },
+  {
+   "id": "al_arabiya",
+   "nome": "Al Arabiya",
+   "idiomas": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "al_jazeera",
+   "nome": "Al Jazeera",
+   "idiomas": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "allafrica",
+   "nome": "AllAfrica",
+   "idiomas": [
+    "en",
+    "fr",
+    "ar",
+    "pt"
+   ]
+  },
+  {
+   "id": "american_conservative",
+   "nome": "The American Conservative",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "anadolu",
+   "nome": "Agência Anadolu",
+   "idiomas": [
+    "en",
+    "tr",
+    "ar",
+    "pt"
+   ]
+  },
+  {
+   "id": "anthropic_news",
+   "nome": "Anthropic (sala de imprensa)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "ap",
+   "nome": "Associated Press (AP)",
+   "idiomas": [
+    "en",
+    "es",
+    "ar"
+   ]
+  },
+  {
+   "id": "arab_news",
+   "nome": "Arab News",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "ars_technica",
+   "nome": "Ars Technica",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "axios",
+   "nome": "Axios",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "banco_mundial",
+   "nome": "Banco Mundial",
+   "idiomas": [
+    "en",
+    "es",
+    "fr",
+    "pt"
+   ]
+  },
+  {
+   "id": "bbc",
+   "nome": "BBC News",
+   "idiomas": [
+    "en",
+    "pt",
+    "es",
+    "fr",
+    "ar",
+    "ru",
+    "zh"
+   ]
+  },
+  {
+   "id": "bbc_brasil",
+   "nome": "BBC News Brasil",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "belta",
+   "nome": "BelTA (Agência de Notícias da Bielorrússia)",
+   "idiomas": [
+    "be",
+    "ru",
+    "en"
+   ]
+  },
+  {
+   "id": "bloomberg",
+   "nome": "Bloomberg News",
+   "idiomas": [
+    "en",
+    "pt",
+    "es",
+    "de",
+    "ja",
+    "zh"
+   ]
+  },
+  {
+   "id": "brasil_247",
+   "nome": "Brasil 247",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "breitbart",
+   "nome": "Breitbart News",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "caixin",
+   "nome": "Caixin Global",
+   "idiomas": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "id": "casa_branca",
+   "nome": "Casa Branca (comunicados)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "cgtn",
+   "nome": "CGTN (China Global Television Network)",
+   "idiomas": [
+    "en",
+    "zh",
+    "es",
+    "fr",
+    "ar",
+    "ru"
+   ]
+  },
+  {
+   "id": "china_daily",
+   "nome": "China Daily",
+   "idiomas": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "id": "clarin",
+   "nome": "Clarín",
+   "idiomas": [
+    "es"
+   ]
+  },
+  {
+   "id": "cnn",
+   "nome": "CNN",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "cnn_brasil",
+   "nome": "CNN Brasil",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "comissao_europeia",
+   "nome": "Comissão Europeia (sala de imprensa)",
+   "idiomas": [
+    "en",
+    "fr",
+    "de"
+   ]
+  },
+  {
+   "id": "crisis_group",
+   "nome": "International Crisis Group (CrisisWatch)",
+   "idiomas": [
+    "en",
+    "fr",
+    "es",
+    "ar",
+    "ru",
+    "zh"
+   ]
+  },
+  {
+   "id": "cset",
+   "nome": "CSET (Georgetown)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "daily_mail",
+   "nome": "Daily Mail / Mail Online",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "daily_maverick",
+   "nome": "Daily Maverick",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "daily_sabah",
+   "nome": "Daily Sabah",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "daily_wire",
+   "nome": "The Daily Wire",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "dawn",
+   "nome": "Dawn",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "deepseek",
+   "nome": "DeepSeek (notícias da API)",
+   "idiomas": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "id": "departamento_estado",
+   "nome": "Departamento de Estado dos EUA",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "dw",
+   "nome": "Deutsche Welle (DW)",
+   "idiomas": [
+    "en",
+    "de",
+    "es",
+    "ar",
+    "pt",
+    "ru",
+    "uk",
+    "zh"
+   ]
+  },
+  {
+   "id": "economist",
+   "nome": "The Economist",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "eia",
+   "nome": "EIA (Administração de Informação de Energia dos EUA)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "el_pais_america",
+   "nome": "El País América",
+   "idiomas": [
+    "es",
+    "pt"
+   ]
+  },
+  {
+   "id": "epoch_times",
+   "nome": "The Epoch Times",
+   "idiomas": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "id": "estadao",
+   "nome": "O Estado de S. Paulo",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "eu_ai_office",
+   "nome": "Escritório de IA da UE",
+   "idiomas": [
+    "en",
+    "fr",
+    "de"
+   ]
+  },
+  {
+   "id": "fao",
+   "nome": "FAO (Organização das Nações Unidas para Alimentação e Agricultura)",
+   "idiomas": [
+    "en",
+    "pt",
+    "es",
+    "fr",
+    "ar",
+    "ru",
+    "zh"
+   ]
+  },
+  {
+   "id": "federalist",
+   "nome": "The Federalist",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "fli",
+   "nome": "Future of Life Institute",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "fmi",
+   "nome": "FMI (Fundo Monetário Internacional)",
+   "idiomas": [
+    "en",
+    "es",
+    "fr",
+    "pt"
+   ]
+  },
+  {
+   "id": "folha",
+   "nome": "Folha de S.Paulo",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "foreign_affairs",
+   "nome": "Foreign Affairs",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "foreign_policy",
+   "nome": "Foreign Policy",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "fox_news",
+   "nome": "Fox News",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "free_press",
+   "nome": "The Free Press",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "ft",
+   "nome": "Financial Times",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "g1_globo",
+   "nome": "G1 e O Globo",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "gazeta_do_povo",
+   "nome": "Gazeta do Povo",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "gb_news",
+   "nome": "GB News",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "global_times",
+   "nome": "Global Times",
+   "idiomas": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "id": "google_deepmind",
+   "nome": "Google DeepMind (blog)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "guardian",
+   "nome": "The Guardian",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "haaretz",
+   "nome": "Haaretz",
+   "idiomas": [
+    "en",
+    "he"
+   ]
+  },
+  {
+   "id": "import_ai",
+   "nome": "Import AI",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "infobae",
+   "nome": "Infobae",
+   "idiomas": [
+    "es"
+   ]
+  },
+  {
+   "id": "intercept_brasil",
+   "nome": "The Intercept Brasil",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "interfax",
+   "nome": "Interfax",
+   "idiomas": [
+    "ru",
+    "en"
+   ]
+  },
+  {
+   "id": "irna",
+   "nome": "IRNA (Agência de Notícias da República Islâmica)",
+   "idiomas": [
+    "fa",
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "israel_hayom",
+   "nome": "Israel Hayom",
+   "idiomas": [
+    "he",
+    "en"
+   ]
+  },
+  {
+   "id": "isw",
+   "nome": "ISW (Instituto para o Estudo da Guerra)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "itamaraty",
+   "nome": "Itamaraty (Ministério das Relações Exteriores do Brasil)",
+   "idiomas": [
+    "pt",
+    "en"
+   ]
+  },
+  {
+   "id": "jerusalem_post",
+   "nome": "The Jerusalem Post",
+   "idiomas": [
+    "en",
+    "he"
+   ]
+  },
+  {
+   "id": "jovem_pan",
+   "nome": "Jovem Pan",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "kcna",
+   "nome": "KCNA (Agência Central de Notícias da Coreia)",
+   "idiomas": [
+    "ko",
+    "en"
+   ]
+  },
+  {
+   "id": "kcna_watch",
+   "nome": "KCNA Watch",
+   "idiomas": [
+    "en",
+    "ko"
+   ]
+  },
+  {
+   "id": "kremlin",
+   "nome": "Kremlin (Presidência da Rússia)",
+   "idiomas": [
+    "ru",
+    "en"
+   ]
+  },
+  {
+   "id": "kyiv_independent",
+   "nome": "The Kyiv Independent",
+   "idiomas": [
+    "en",
+    "uk"
+   ]
+  },
+  {
+   "id": "la_nacion",
+   "nome": "La Nación (Argentina)",
+   "idiomas": [
+    "es"
+   ]
+  },
+  {
+   "id": "lemonde",
+   "nome": "Le Monde",
+   "idiomas": [
+    "fr",
+    "en"
+   ]
+  },
+  {
+   "id": "meduza",
+   "nome": "Meduza",
+   "idiomas": [
+    "ru",
+    "en"
+   ]
+  },
+  {
+   "id": "meta_ai",
+   "nome": "Meta AI (blog)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "microsoft_source",
+   "nome": "Microsoft Source",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "middle_east_eye",
+   "nome": "Middle East Eye",
+   "idiomas": [
+    "en",
+    "ar",
+    "fr"
+   ]
+  },
+  {
+   "id": "mistral",
+   "nome": "Mistral AI (notícias)",
+   "idiomas": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": "mit_tech_review",
+   "nome": "MIT Technology Review",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "moscow_times",
+   "nome": "The Moscow Times",
+   "idiomas": [
+    "en",
+    "ru"
+   ]
+  },
+  {
+   "id": "mre_china",
+   "nome": "Ministério das Relações Exteriores da China",
+   "idiomas": [
+    "zh",
+    "en"
+   ]
+  },
+  {
+   "id": "ndtv",
+   "nome": "NDTV",
+   "idiomas": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "new_york_post",
+   "nome": "New York Post",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "newsmax",
+   "nome": "Newsmax",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "nikkei_asia",
+   "nome": "Nikkei Asia",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "nist_caisi",
+   "nome": "NIST / CAISI",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "nk_news",
+   "nome": "NK News",
+   "idiomas": [
+    "en",
+    "ko"
+   ]
+  },
+  {
+   "id": "nvidia_blog",
+   "nome": "Nvidia (blog)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "nyt",
+   "nome": "The New York Times",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "onu_news",
+   "nome": "ONU News",
+   "idiomas": [
+    "en",
+    "pt",
+    "es",
+    "fr",
+    "ar",
+    "ru",
+    "zh"
+   ]
+  },
+  {
+   "id": "openai_news",
+   "nome": "OpenAI (sala de imprensa)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "opep",
+   "nome": "OPEP (Organização dos Países Exportadores de Petróleo)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "otan",
+   "nome": "OTAN",
+   "idiomas": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": "people_daily",
+   "nome": "People's Daily (Diário do Povo)",
+   "idiomas": [
+    "en",
+    "zh",
+    "pt"
+   ]
+  },
+  {
+   "id": "planalto",
+   "nome": "Planalto (Presidência do Brasil)",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "platformer",
+   "nome": "Platformer",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "poder360",
+   "nome": "Poder360",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "politico",
+   "nome": "Politico",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "press_tv",
+   "nome": "Press TV",
+   "idiomas": [
+    "en",
+    "fr",
+    "ur"
+   ]
+  },
+  {
+   "id": "reuters",
+   "nome": "Reuters",
+   "idiomas": [
+    "en",
+    "pt",
+    "es",
+    "fr",
+    "de",
+    "ar",
+    "ja",
+    "zh"
+   ]
+  },
+  {
+   "id": "revista_forum",
+   "nome": "Revista Fórum",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "revista_oeste",
+   "nome": "Revista Oeste",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "ria",
+   "nome": "RIA Novosti",
+   "idiomas": [
+    "ru"
+   ]
+  },
+  {
+   "id": "rt",
+   "nome": "RT (Russia Today)",
+   "idiomas": [
+    "en",
+    "ru",
+    "es",
+    "fr",
+    "ar",
+    "de"
+   ]
+  },
+  {
+   "id": "rumble",
+   "nome": "Rumble (RUM Group)",
+   "idiomas": [
+    "multi"
+   ]
+  },
+  {
+   "id": "scmp",
+   "nome": "South China Morning Post",
+   "idiomas": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "id": "semafor",
+   "nome": "Semafor",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "sipri",
+   "nome": "SIPRI (Instituto Internacional de Pesquisa para a Paz de Estocolmo)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "sputnik",
+   "nome": "Sputnik",
+   "idiomas": [
+    "en",
+    "ru",
+    "es",
+    "pt",
+    "zh",
+    "ar"
+   ]
+  },
+  {
+   "id": "straits_times",
+   "nome": "The Straits Times",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "stratechery",
+   "nome": "Stratechery",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "tasnim",
+   "nome": "Tasnim News Agency",
+   "idiomas": [
+    "fa",
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tass",
+   "nome": "TASS",
+   "idiomas": [
+    "ru",
+    "en",
+    "es",
+    "fr",
+    "ar",
+    "zh"
+   ]
+  },
+  {
+   "id": "techcrunch",
+   "nome": "TechCrunch",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "telegraph",
+   "nome": "The Daily Telegraph",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "telesur",
+   "nome": "Telesur",
+   "idiomas": [
+    "es",
+    "pt",
+    "en"
+   ]
+  },
+  {
+   "id": "the_decoder",
+   "nome": "The Decoder",
+   "idiomas": [
+    "en",
+    "de"
+   ]
+  },
+  {
+   "id": "the_hindu",
+   "nome": "The Hindu",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "the_information",
+   "nome": "The Information",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "the_verge",
+   "nome": "The Verge",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "times_of_india",
+   "nome": "The Times of India",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "times_of_israel",
+   "nome": "The Times of Israel",
+   "idiomas": [
+    "en",
+    "he",
+    "ar",
+    "fr"
+   ]
+  },
+  {
+   "id": "trt_world",
+   "nome": "TRT World",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "truth_social",
+   "nome": "Truth Social",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "tucker_carlson_network",
+   "nome": "Tucker Carlson Network",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "uk_aisi",
+   "nome": "Instituto de Segurança de IA do Reino Unido (AI Security Institute, AISI)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "ukrinform",
+   "nome": "Ukrinform",
+   "idiomas": [
+    "en",
+    "uk",
+    "pt"
+   ]
+  },
+  {
+   "id": "unherd",
+   "nome": "UnHerd",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "valor",
+   "nome": "Valor Econômico",
+   "idiomas": [
+    "pt"
+   ]
+  },
+  {
+   "id": "venturebeat",
+   "nome": "VentureBeat",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "wapo",
+   "nome": "The Washington Post",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "wired",
+   "nome": "Wired",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "wsj",
+   "nome": "The Wall Street Journal",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "x_plataforma",
+   "nome": "X (plataforma)",
+   "idiomas": [
+    "multi"
+   ]
+  },
+  {
+   "id": "xai",
+   "nome": "SpaceX Super Intelligence (antiga xAI)",
+   "idiomas": [
+    "en"
+   ]
+  },
+  {
+   "id": "xinhua",
+   "nome": "Xinhua (Agência de Notícias Xinhua)",
+   "idiomas": [
+    "en",
+    "zh",
+    "pt",
+    "es",
+    "ru",
+    "fr",
+    "ar"
+   ]
+  },
+  {
+   "id": "yonhap",
+   "nome": "Yonhap",
+   "idiomas": [
+    "en",
+    "ko"
+   ]
+  },
+  {
+   "id": "zerohedge",
+   "nome": "ZeroHedge",
+   "idiomas": [
+    "en"
+   ]
+  }
+ ]
+}

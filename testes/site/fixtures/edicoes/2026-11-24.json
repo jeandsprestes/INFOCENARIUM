@@ -1,0 +1,572 @@
+{
+ "versao": 1,
+ "data": "2026-11-24",
+ "gerada_em": "2026-11-24T21:32:10Z",
+ "estado": "completa",
+ "resumo": "Texto fictício de teste: um dia sem gatilho em nenhum dos cinco domínios.",
+ "alerta": {
+  "nivel": 1,
+  "tendencia": "descendo",
+  "motivo": "Texto fictício de teste. Nenhum gatilho cumprido hoje; a energia voltou ao nível 1 depois de duas edições calmas.",
+  "dominios": [
+   {
+    "id": "energia",
+    "nivel": 1,
+    "tendencia": "descendo",
+    "desde": "2026-11-24",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: nada novo no caminho até o Brasil.",
+    "vigiar": "Texto fictício de teste: o sinal que mudaria o nível."
+   },
+   {
+    "id": "alimentos",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: nada novo no caminho até o Brasil.",
+    "vigiar": "Texto fictício de teste: o sinal que mudaria o nível."
+   },
+   {
+    "id": "cambio",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: nada novo no caminho até o Brasil.",
+    "vigiar": "Texto fictício de teste: o sinal que mudaria o nível."
+   },
+   {
+    "id": "suprimentos",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: nada novo no caminho até o Brasil.",
+    "vigiar": "Texto fictício de teste: o sinal que mudaria o nível."
+   },
+   {
+    "id": "conflito",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: nada novo no caminho até o Brasil.",
+    "vigiar": "Texto fictício de teste: o sinal que mudaria o nível."
+   },
+   {
+    "id": "cyber_ia",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: nada novo no caminho até o Brasil.",
+    "vigiar": "Texto fictício de teste: o sinal que mudaria o nível."
+   }
+  ]
+ },
+ "indicadores": [
+  {
+   "id": "brent",
+   "nome": "Petróleo Brent",
+   "dominio": "energia",
+   "valor": 71.2,
+   "unidade": "US$ por barril",
+   "variacao_pct": 0.4,
+   "variacao_7d_pct": -1.1,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "wti",
+   "nome": "Petróleo WTI (EUA)",
+   "dominio": "energia",
+   "valor": 67.9,
+   "unidade": "US$ por barril",
+   "variacao_pct": 0.3,
+   "variacao_7d_pct": -1.4,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "gas_natural",
+   "nome": "Gás natural nos EUA",
+   "dominio": "energia",
+   "valor": 3.12,
+   "unidade": "US$ por milhão de BTU",
+   "variacao_pct": -0.6,
+   "variacao_7d_pct": 2.0,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NG=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "trigo",
+   "nome": "Trigo",
+   "dominio": "alimentos",
+   "valor": 209.4,
+   "unidade": "US$ por tonelada",
+   "variacao_pct": 0.1,
+   "variacao_7d_pct": 0.8,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "milho",
+   "nome": "Milho",
+   "dominio": "alimentos",
+   "valor": 171.3,
+   "unidade": "US$ por tonelada",
+   "variacao_pct": -0.2,
+   "variacao_7d_pct": 0.5,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "soja",
+   "nome": "Soja",
+   "dominio": "alimentos",
+   "valor": 386.0,
+   "unidade": "US$ por tonelada",
+   "variacao_pct": 0.0,
+   "variacao_7d_pct": -0.9,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZS=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "fao_ffpi",
+   "nome": "Índice de preços de alimentos da FAO",
+   "dominio": "alimentos",
+   "valor": 127.4,
+   "unidade": "pontos",
+   "variacao_pct": null,
+   "variacao_7d_pct": null,
+   "data": "2026-11-07",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "FAO (agência da ONU para a alimentação)",
+    "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+   }
+  },
+  {
+   "id": "usd_brl",
+   "nome": "Dólar em reais",
+   "dominio": "cambio",
+   "valor": 5.3412,
+   "unidade": "R$ por US$",
+   "variacao_pct": 0.2,
+   "variacao_7d_pct": 0.6,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Banco Central do Brasil",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+   }
+  },
+  {
+   "id": "dxy",
+   "nome": "Índice do dólar contra outras moedas",
+   "dominio": "cambio",
+   "valor": 99.8,
+   "unidade": "pontos",
+   "variacao_pct": -0.1,
+   "variacao_7d_pct": 0.2,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "ouro",
+   "nome": "Ouro",
+   "dominio": "cambio",
+   "valor": 2650.5,
+   "unidade": "US$ por onça (31,1 g)",
+   "variacao_pct": 0.5,
+   "variacao_7d_pct": 1.2,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "vix",
+   "nome": "Índice de medo da bolsa americana (VIX)",
+   "dominio": "cambio",
+   "valor": 14.2,
+   "unidade": "pontos",
+   "variacao_pct": -3.1,
+   "variacao_7d_pct": -6.0,
+   "data": "2026-11-24",
+   "defasado": false,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1mo&interval=1d"
+   }
+  },
+  {
+   "id": "frete_seco",
+   "nome": "Frete marítimo de grãos e minério",
+   "dominio": "suprimentos",
+   "valor": 11.4,
+   "unidade": "US$ por cota",
+   "variacao_pct": 1.1,
+   "variacao_7d_pct": 2.3,
+   "data": "2026-11-19",
+   "defasado": true,
+   "confirmado": false,
+   "fonte": {
+    "nome": "Yahoo Finance",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+   }
+  }
+ ],
+ "principais": [
+  {
+   "id": "p1",
+   "categoria": "geopolitica",
+   "titulo": "Texto fictício de teste: reunião de chanceleres termina sem anúncio",
+   "fato": "Texto fictício de teste. Em 24/11, o fato 1 aconteceu como descrito pelas fontes.",
+   "ataques": [],
+   "realmente": "Texto fictício de teste. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia.",
+   "na_pratica": [
+    "Texto fictício de teste: nada mudou de forma medida."
+   ],
+   "placar": [],
+   "sem_placar": "Sem placar fictício na notícia 1.",
+   "vetores": [],
+   "dominios": [],
+   "vigiar": [
+    "Texto fictício de teste: a pergunta 1 terá resposta até 08/12?"
+   ],
+   "confianca": "alta",
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious test headline 1",
+     "url": "https://exemplo.invalid/teste/p1-a",
+     "publicado_em": "2026-11-24"
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Manchete fictícia de teste 1",
+     "url": "https://exemplo.invalid/teste/p1-b",
+     "publicado_em": "2026-11-24"
+    },
+    {
+     "veiculo": "outro",
+     "titulo": "Comunicado fictício 1",
+     "url": "https://exemplo.invalid/teste/p1-c",
+     "publicado_em": "2026-11-24",
+     "nome": "Ministério fictício",
+     "primaria": true
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "categoria": "ia",
+   "titulo": "Texto fictício de teste: laboratório de IA publica relatório de segurança",
+   "fato": "Texto fictício de teste. Em 24/11, o fato 2 aconteceu como descrito pelas fontes.",
+   "ataques": [],
+   "realmente": "Texto fictício de teste. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia.",
+   "na_pratica": [
+    "Texto fictício de teste: nada mudou de forma medida."
+   ],
+   "placar": [],
+   "sem_placar": "Sem placar fictício na notícia 2.",
+   "vetores": [],
+   "dominios": [],
+   "vigiar": [
+    "Texto fictício de teste: a pergunta 2 terá resposta até 08/12?"
+   ],
+   "confianca": "media",
+   "conflito_de_interesse": true,
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious test headline 2",
+     "url": "https://exemplo.invalid/teste/p2-a",
+     "publicado_em": "2026-11-24"
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Manchete fictícia de teste 2",
+     "url": "https://exemplo.invalid/teste/p2-b",
+     "publicado_em": "2026-11-24"
+    },
+    {
+     "veiculo": "outro",
+     "titulo": "Comunicado fictício 2",
+     "url": "https://exemplo.invalid/teste/p2-c",
+     "publicado_em": "2026-11-24",
+     "nome": "Ministério fictício",
+     "primaria": true
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "categoria": "geopolitica",
+   "titulo": "Texto fictício de teste: porto do Báltico volta a operar no horário normal",
+   "fato": "Texto fictício de teste. Em 24/11, o fato 3 aconteceu como descrito pelas fontes.",
+   "ataques": [],
+   "realmente": "Texto fictício de teste. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia. Leitura do dossiê, sem nada que mude o dia.",
+   "na_pratica": [
+    "Texto fictício de teste: nada mudou de forma medida."
+   ],
+   "placar": [],
+   "sem_placar": "Sem placar fictício na notícia 3.",
+   "vetores": [],
+   "dominios": [],
+   "vigiar": [
+    "Texto fictício de teste: a pergunta 3 terá resposta até 08/12?"
+   ],
+   "confianca": "alta",
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious test headline 3",
+     "url": "https://exemplo.invalid/teste/p3-a",
+     "publicado_em": "2026-11-24"
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Manchete fictícia de teste 3",
+     "url": "https://exemplo.invalid/teste/p3-b",
+     "publicado_em": "2026-11-24"
+    },
+    {
+     "veiculo": "outro",
+     "titulo": "Comunicado fictício 3",
+     "url": "https://exemplo.invalid/teste/p3-c",
+     "publicado_em": "2026-11-24",
+     "nome": "Ministério fictício",
+     "primaria": true
+    }
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "id": "r1",
+   "categoria": "ia",
+   "titulo": "Texto fictício de teste: item 1 do radar",
+   "fato": "Texto fictício de teste. O item 1 do radar, em poucas linhas.",
+   "ataque": {
+    "veiculo": "reuters",
+    "lado": "ordem_global",
+    "alvo": "nenhum",
+    "enquadramento": "Enquadramento fictício do radar 1.",
+    "url": "https://exemplo.invalid/teste/r1"
+   },
+   "placar": [],
+   "sem_placar": "Sem placar fictício no radar 1.",
+   "vetores": [],
+   "dominios": [],
+   "confianca": "media",
+   "conflito_de_interesse": true,
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious radar item 1",
+     "url": "https://exemplo.invalid/teste/r1",
+     "publicado_em": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "categoria": "ia",
+   "titulo": "Texto fictício de teste: item 2 do radar",
+   "fato": "Texto fictício de teste. O item 2 do radar, em poucas linhas.",
+   "ataque": {
+    "veiculo": "reuters",
+    "lado": "ordem_global",
+    "alvo": "nenhum",
+    "enquadramento": "Enquadramento fictício do radar 2.",
+    "url": "https://exemplo.invalid/teste/r2"
+   },
+   "placar": [],
+   "sem_placar": "Sem placar fictício no radar 2.",
+   "vetores": [],
+   "dominios": [],
+   "confianca": "media",
+   "conflito_de_interesse": true,
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious radar item 2",
+     "url": "https://exemplo.invalid/teste/r2",
+     "publicado_em": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "categoria": "ia",
+   "titulo": "Texto fictício de teste: item 3 do radar",
+   "fato": "Texto fictício de teste. O item 3 do radar, em poucas linhas.",
+   "ataque": {
+    "veiculo": "reuters",
+    "lado": "ordem_global",
+    "alvo": "nenhum",
+    "enquadramento": "Enquadramento fictício do radar 3.",
+    "url": "https://exemplo.invalid/teste/r3"
+   },
+   "placar": [],
+   "sem_placar": "Sem placar fictício no radar 3.",
+   "vetores": [],
+   "dominios": [],
+   "confianca": "media",
+   "conflito_de_interesse": true,
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious radar item 3",
+     "url": "https://exemplo.invalid/teste/r3",
+     "publicado_em": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "categoria": "geopolitica",
+   "titulo": "Texto fictício de teste: item 4 do radar",
+   "fato": "Texto fictício de teste. O item 4 do radar, em poucas linhas.",
+   "ataque": {
+    "veiculo": "reuters",
+    "lado": "ordem_global",
+    "alvo": "nenhum",
+    "enquadramento": "Enquadramento fictício do radar 4.",
+    "url": "https://exemplo.invalid/teste/r4"
+   },
+   "placar": [],
+   "sem_placar": "Sem placar fictício no radar 4.",
+   "vetores": [],
+   "dominios": [],
+   "confianca": "media",
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious radar item 4",
+     "url": "https://exemplo.invalid/teste/r4",
+     "publicado_em": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "categoria": "geopolitica",
+   "titulo": "Texto fictício de teste: item 5 do radar",
+   "fato": "Texto fictício de teste. O item 5 do radar, em poucas linhas.",
+   "ataque": {
+    "veiculo": "reuters",
+    "lado": "ordem_global",
+    "alvo": "nenhum",
+    "enquadramento": "Enquadramento fictício do radar 5.",
+    "url": "https://exemplo.invalid/teste/r5"
+   },
+   "placar": [],
+   "sem_placar": "Sem placar fictício no radar 5.",
+   "vetores": [],
+   "dominios": [],
+   "confianca": "media",
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious radar item 5",
+     "url": "https://exemplo.invalid/teste/r5",
+     "publicado_em": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "categoria": "geopolitica",
+   "titulo": "Texto fictício de teste: item 6 do radar",
+   "fato": "Texto fictício de teste. O item 6 do radar, em poucas linhas.",
+   "ataque": {
+    "veiculo": "reuters",
+    "lado": "ordem_global",
+    "alvo": "nenhum",
+    "enquadramento": "Enquadramento fictício do radar 6.",
+    "url": "https://exemplo.invalid/teste/r6"
+   },
+   "placar": [],
+   "sem_placar": "Sem placar fictício no radar 6.",
+   "vetores": [],
+   "dominios": [],
+   "confianca": "media",
+   "fontes": [
+    {
+     "veiculo": "reuters",
+     "titulo": "Fictitious radar item 6",
+     "url": "https://exemplo.invalid/teste/r6",
+     "publicado_em": "2026-11-24"
+    }
+   ]
+  }
+ ],
+ "placar_do_dia": [],
+ "novos_players": [],
+ "errata": [],
+ "respostas": [],
+ "bastidores": {
+  "modo": "feeds",
+  "veiculos_consultados": 2,
+  "feeds_ok": 120,
+  "feeds_falhos": 2,
+  "paginas_lidas": 18,
+  "buscas": 3,
+  "minutos": 32,
+  "injecoes_ignoradas": 1,
+  "candidatos": [],
+  "veiculos_sugeridos": [],
+  "limites": "Texto fictício de teste: o que não deu para conferir hoje."
+ }
+}

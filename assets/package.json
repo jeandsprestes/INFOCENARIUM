@@ -1,0 +1,6 @@
+{
+  "name": "info-app",
+  "private": true,
+  "description": "Os módulos do INFO são módulos ES. Este arquivo só diz isso ao Node, para os testes.",
+  "type": "module"
+}

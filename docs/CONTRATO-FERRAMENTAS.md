@@ -573,7 +573,7 @@ python3 ferramentas/valida.py --edicao ARQ [--anterior ARQ]
 
 | Modo | Lê | Confere |
 |---|---|---|
-| `--dados` | `dados/regua.json`, `players.json`, `veiculos.json`, `vetores.json`, `indicadores.json`; `edicoes/indice.json` se existir | estrutura e referências de cada um: ids únicos; partidos, times, tipos e temas que existem; DNA válido; 5 domínios, cada um com `canal`, e 5 níveis com códigos `dominio.nivel`; `campos`, `forcas`, `evidencias`, `times_avanco`, `conflito` e `sites_oficiais` da régua, com ids que existem; campos do mapa de veículos (regras M1 e M2); catálogo de indicadores (regras C1 e C2, `leitor` da lista, `faixa` e `fator` válidos; C5 como aviso); vetores e anulações bem formados; URLs; com git na raiz, nenhum arquivo que dá ordem a agente (`AGENTE`, `ESQUEMA.md`, seção 10) |
+| `--dados` | `dados/regua.json`, `players.json`, `veiculos.json`, `vetores.json`, `indicadores.json`; `edicoes/indice.json` se existir | estrutura e referências de cada um: ids únicos; partidos, times, tipos e temas que existem; DNA válido; os 5 domínios de origem e depois `cyber_ia`, cada um com `canal`, e 5 níveis com códigos `dominio.nivel`; `campos`, `forcas`, `evidencias`, `times_avanco`, `conflito` e `sites_oficiais` da régua, com ids que existem; campos do mapa de veículos (regras M1 e M2); catálogo de indicadores (regras C1 e C2, `leitor` da lista, `faixa` e `fator` válidos; C5 como aviso); vetores e anulações bem formados; URLs; com git na raiz, nenhum arquivo que dá ordem a agente (`AGENTE`, `ESQUEMA.md`, seção 10) |
 | `--edicao ARQ` | o arquivo, `dados/*.json` | todas as regras R, inclusive as marcadas **(dia)**. Arquivo dentro de `edicoes/`: também as regras H, contra as outras edições. Arquivo fora: H1 sem histórico. `--anterior ARQ` força a edição anterior (testes): o histórico passa a ser só ela; a H2 confere o que aponta para ela e não acusa as outras datas; `anula_vetor` é conferido contra `dados/vetores.json`. Os dados só barram a conferência quando não servem de base (arquivo ilegível, lista essencial que falta); os avisos C5 não aparecem neste modo |
 | `--tudo` | tudo acima e todos os `edicoes/*.json`, `*.md`, `feed.xml` | `--dados`; as regras R e H em cada edição, sendo que as **(dia)** só na edição de `--dia`, se existir; índice igual aos arquivos; cada edição com seu `.md` (basta o arquivo existir: o texto não é comparado; `.md` com nome de data e sem a edição é erro); `feed.xml` bem formado. Com edições, sem `indice.json` é erro; sem `feed.xml`, só aviso. Arquivo `.json` ou `.md` de nome estranho em `edicoes/` (nem data, nem `indice.json`) só avisa (`ARQUIVO`): pode ser do dono, e a rotina não consegue criar um (G4). Com `--base REF`, também as regras G1 a G4 |
 
@@ -722,7 +722,7 @@ Edição com `exemplo: true` é ignorada em tudo.
 | `janela_horas` | 36 se `anterior.data` é a véspera de `dia`, ou se não há `anterior`; senão 60. A coleta usa como `--horas`: depois de um dia de `falha`, a janela cobre o buraco (a regra R09 não aceita fonte com mais de 2 dias) |
 | `edicao_do_dia` | `null`, ou `{"estado": …, "gerada_em": …}` se `edicoes/DIA.json` já existe |
 | `anterior` | a edição anterior: a mais recente antes de `--dia` que não é `falha`, sem limite de dias; `null` se não há |
-| `alerta_anterior` | níveis de `anterior`, com os 5 domínios. Sem `anterior`: tudo em 1, `desde` = `--dia`, contadores em 0, `origem` `null` |
+| `alerta_anterior` | níveis de `anterior`, com os domínios da régua (domínio que faltava na anterior vem em 1). Sem `anterior`: tudo em 1, `desde` = `--dia`, contadores em 0, `origem` `null` |
 | `edicoes_sem_gatilho` | o `S` da regra R13 (edição `falha` e edição cega não contam) |
 | `desce_hoje_sem_gatilho` | `true` se `S` ≥ 2 e `nivel` > 1: sem gatilho hoje, e com o preço medido, o domínio desce 1 |
 | `origem` | a origem do nível (`ESQUEMA.md`, seção 0): `edicao`, `criterio` e `texto` do gatilho, mais `"preco": true` se ele é de preço e `"alivio": true` se é de alívio; `null` no nível 1 |
@@ -788,7 +788,7 @@ validador usa. Tirando as linhas de comentário, é JSON válido. O texto é est
   "alerta": {
     // o que explica o nível geral: o gatilho mais alto de hoje, ou a origem do nível mantido. Não descreva a regra de descida
     "motivo": "400",
-    // os 5 domínios, nesta ordem: energia, alimentos, cambio, suprimentos, conflito
+    // os 6 domínios, nesta ordem: energia, alimentos, cambio, suprimentos, conflito, cyber_ia
     "dominios": [
       {
         "id": "energia",
@@ -891,7 +891,7 @@ validador usa. Tirando as linhas de comentário, é JSON válido. O texto é est
           "url": "https://…"
         }
       ],
-      // 0 a 5 domínios que a notícia toca
+      // 0 a 6 domínios que a notícia toca
       "dominios": ["energia"],
       // 1 a 3 perguntas de sim ou não, cada uma com "?" e data limite DD/MM. A data limite é a última DD/MM
       // do texto: ponha-a por último, em até 30 dias.

@@ -1,0 +1,191 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-11-26T21:14:03Z",
+ "edicoes": [
+  {
+   "data": "2026-11-26",
+   "arquivo": "edicoes/2026-11-26.json",
+   "texto": "edicoes/2026-11-26.md",
+   "estado": "completa",
+   "nivel": 3,
+   "tendencia": "subindo",
+   "niveis": {
+    "energia": 3,
+    "alimentos": 1,
+    "cambio": 2,
+    "suprimentos": 2,
+    "conflito": 3,
+    "cyber_ia": 2
+   },
+   "saldos": {
+    "ordem_global": 4,
+    "independentes": 2,
+    "soberanistas": 0,
+    "eixo_revisionista": 0,
+    "centrao": -1,
+    "centro_atlantico": -2,
+    "bancada_talento": -2
+   },
+   "eixos": {
+    "clima": {
+     "azul": 0,
+     "vermelho": 1
+    },
+    "ia_depois": {
+     "azul": 2,
+     "vermelho": 0
+    }
+   },
+   "indicadores": {
+    "brent": 78.4,
+    "wti": 74.1,
+    "trigo": 216.9,
+    "milho": 179.3,
+    "soja": 383.1,
+    "fao_ffpi": 126.4,
+    "usd_brl": 5.4321,
+    "dxy": 103.2,
+    "ouro": 2650.0,
+    "vix": 18.4
+   },
+   "resumo": "Edição fictícia: um ataque inventado a um terminal de petróleo leva energia e risco de conflito ao nível 3.",
+   "gerada_em": "2026-11-26T21:14:03Z",
+   "exemplo": false,
+   "corrigida_em": []
+  },
+  {
+   "data": "2026-11-25",
+   "arquivo": "edicoes/2026-11-25.json",
+   "texto": "edicoes/2026-11-25.md",
+   "estado": "falha",
+   "nivel": 1,
+   "tendencia": "estavel",
+   "niveis": {
+    "energia": 1,
+    "alimentos": 1,
+    "cambio": 1,
+    "suprimentos": 1,
+    "conflito": 1
+   },
+   "saldos": {},
+   "eixos": {},
+   "indicadores": {},
+   "resumo": "Sem edição hoje. Texto fictício de teste: a coleta e a busca falharam.",
+   "gerada_em": "2026-11-25T22:40:00Z",
+   "exemplo": false,
+   "corrigida_em": []
+  },
+  {
+   "data": "2026-11-24",
+   "arquivo": "edicoes/2026-11-24.json",
+   "texto": "edicoes/2026-11-24.md",
+   "estado": "completa",
+   "nivel": 1,
+   "tendencia": "descendo",
+   "niveis": {
+    "energia": 1,
+    "alimentos": 1,
+    "cambio": 1,
+    "suprimentos": 1,
+    "conflito": 1,
+    "cyber_ia": 1
+   },
+   "saldos": {},
+   "eixos": {},
+   "indicadores": {
+    "brent": 71.2,
+    "wti": 67.9,
+    "gas_natural": 3.12,
+    "trigo": 209.4,
+    "milho": 171.3,
+    "soja": 386.0,
+    "fao_ffpi": 127.4,
+    "usd_brl": 5.3412,
+    "dxy": 99.8,
+    "ouro": 2650.5,
+    "vix": 14.2
+   },
+   "resumo": "Texto fictício de teste: um dia sem gatilho em nenhum dos cinco domínios.",
+   "gerada_em": "2026-11-24T21:32:10Z",
+   "exemplo": false,
+   "corrigida_em": []
+  },
+  {
+   "data": "2026-11-23",
+   "arquivo": "edicoes/2026-11-23.json",
+   "texto": "edicoes/2026-11-23.md",
+   "estado": "reduzida",
+   "nivel": 2,
+   "tendencia": "estavel",
+   "niveis": {
+    "energia": 2,
+    "alimentos": 1,
+    "cambio": 1,
+    "suprimentos": 1,
+    "conflito": 1
+   },
+   "saldos": {
+    "bancada_talento": 2,
+    "eixo_revisionista": -4
+   },
+   "eixos": {},
+   "indicadores": {},
+   "resumo": "De 21 a 23/11: petroleiros atingidos em Ormuz, ataque do Irã ao Bahrein e nova sanção dos Estados Unidos ao Irã; a COP31 acabou sem acordo sobre combustíveis fósseis; a Nvidia trouxe Jensen Huang de volta.",
+   "gerada_em": "2026-11-24T17:05:12Z",
+   "exemplo": false,
+   "corrigida_em": [
+    "2026-11-26"
+   ]
+  },
+  {
+   "data": "2026-11-19",
+   "arquivo": "edicoes/2026-11-19.json",
+   "texto": "edicoes/2026-11-19.md",
+   "estado": "completa",
+   "nivel": 3,
+   "tendencia": "subindo",
+   "niveis": {
+    "energia": 3,
+    "alimentos": 1,
+    "cambio": 2,
+    "suprimentos": 2,
+    "conflito": 3
+   },
+   "saldos": {
+    "ordem_global": 4,
+    "independentes": 2,
+    "soberanistas": 0,
+    "eixo_revisionista": 0,
+    "centrao": -1,
+    "centro_atlantico": -2,
+    "bancada_talento": -2
+   },
+   "eixos": {
+    "clima": {
+     "azul": 0,
+     "vermelho": 1
+    },
+    "ia_depois": {
+     "azul": 2,
+     "vermelho": 0
+    }
+   },
+   "indicadores": {
+    "brent": 78.4,
+    "wti": 74.1,
+    "trigo": 216.9,
+    "milho": 179.3,
+    "soja": 383.1,
+    "fao_ffpi": 126.4,
+    "usd_brl": 5.4321,
+    "dxy": 103.2,
+    "ouro": 2650.0,
+    "vix": 18.4
+   },
+   "resumo": "[EXEMPLO] Edição fictícia: um ataque inventado a um terminal de petróleo leva energia e risco de conflito ao nível 3.",
+   "gerada_em": "2026-11-19T21:14:03Z",
+   "exemplo": true,
+   "corrigida_em": []
+  }
+ ]
+}

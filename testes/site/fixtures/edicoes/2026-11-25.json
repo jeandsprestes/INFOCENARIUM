@@ -1,0 +1,84 @@
+{
+ "versao": 1,
+ "data": "2026-11-25",
+ "gerada_em": "2026-11-25T22:40:00Z",
+ "estado": "falha",
+ "resumo": "Sem edição hoje. Texto fictício de teste: a coleta e a busca falharam.",
+ "alerta": {
+  "nivel": 1,
+  "tendencia": "estavel",
+  "motivo": "Texto fictício de teste: níveis repetidos da edição anterior.",
+  "dominios": [
+   {
+    "id": "energia",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-24",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: sem edição, a leitura repete a anterior.",
+    "vigiar": "Texto fictício de teste: o próximo sinal."
+   },
+   {
+    "id": "alimentos",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: sem edição, a leitura repete a anterior.",
+    "vigiar": "Texto fictício de teste: o próximo sinal."
+   },
+   {
+    "id": "cambio",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: sem edição, a leitura repete a anterior.",
+    "vigiar": "Texto fictício de teste: o próximo sinal."
+   },
+   {
+    "id": "suprimentos",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: sem edição, a leitura repete a anterior.",
+    "vigiar": "Texto fictício de teste: o próximo sinal."
+   },
+   {
+    "id": "conflito",
+    "nivel": 1,
+    "tendencia": "estavel",
+    "desde": "2026-11-23",
+    "sem_preco": [],
+    "gatilhos": [],
+    "leitura": "Texto fictício de teste: sem edição, a leitura repete a anterior.",
+    "vigiar": "Texto fictício de teste: o próximo sinal."
+   }
+  ]
+ },
+ "indicadores": [],
+ "principais": [],
+ "radar": [],
+ "placar_do_dia": [],
+ "novos_players": [],
+ "errata": [],
+ "respostas": [],
+ "bastidores": {
+  "modo": "feeds",
+  "veiculos_consultados": 0,
+  "feeds_ok": 0,
+  "feeds_falhos": 0,
+  "paginas_lidas": 0,
+  "buscas": 0,
+  "minutos": 0,
+  "injecoes_ignoradas": 0,
+  "candidatos": [],
+  "veiculos_sugeridos": [],
+  "limites": "Texto fictício de teste: a rotina parou antes de fechar a edição."
+ }
+}

@@ -45,7 +45,7 @@ Listas fechadas usadas abaixo:
 |---|---|
 | estado | `completa`, `reduzida`, `falha` |
 | categoria | `geopolitica`, `ia` |
-| domínio | `energia`, `alimentos`, `cambio`, `suprimentos`, `conflito` (de `regua.json`, chave `dominios`) |
+| domínio | `energia`, `alimentos`, `cambio`, `suprimentos`, `conflito`, `cyber_ia` (de `regua.json`, chave `dominios`; `cyber_ia`, Cyber/IA, entrou em 30/11/2026) |
 | tendência | `subindo`, `estavel`, `descendo` |
 | efeito | `ganha`, `perde` |
 | evidência | `preco`, `tropa`, `contrato`, `lei`, `voto`, `sancao`, `narrativa` (de `regua.json`, chave `evidencias`) |
@@ -119,7 +119,7 @@ Termos usados nas regras:
 | `nivel` | inteiro | sim | 1 a 5; o maior nível entre os domínios | — | publica |
 | `tendencia` | texto | sim | lista tendência; compara `nivel` com o da edição anterior | — | publica |
 | `motivo` | texto | sim | o que explica o nível geral: o gatilho mais alto de hoje, ou a origem do nível mantido. Não descreve a regra de descida | 400 | agente |
-| `dominios` | lista | sim | exatamente 5, na ordem da lista domínio | — | misto |
+| `dominios` | lista | sim | exatamente os da régua (hoje 6), na ordem da lista domínio; edição de antes de 30/11/2026 tem os 5 de origem, sem `cyber_ia` | — | misto |
 
 Cada item de `alerta.dominios`:
 
@@ -183,7 +183,7 @@ do catálogo (`dados/indicadores.json`, seção 14).
 | `placar` | lista | sim | 0 a 4; no máximo uma linha por partido | — | agente |
 | `sem_placar` | texto | só se `placar` é vazia | por que ninguém ganha nem perde ainda, e o que teria de acontecer para haver ganhador | 160 | agente |
 | `vetores` | lista | sim | 0 a 2 | — | agente |
-| `dominios` | lista de texto | sim | 0 a 5 ids da lista domínio, sem repetir | — | agente |
+| `dominios` | lista de texto | sim | 0 a 6 ids da lista domínio, sem repetir | — | agente |
 | `vigiar` | lista de texto | sim | 1 a 3 perguntas de sim ou não, com data limite (R21); a primeira é a que derruba a leitura do dossiê | 200 cada | agente |
 | `confianca` | texto | sim | `alta` ou `media` | — | agente |
 | `conflito_de_interesse` | booleano | não | `true` nos casos da regra R19; o `publica.py` liga sozinho, e o agente também pode ligar | — | misto |
@@ -255,7 +255,7 @@ Cada item de `fontes`:
 | `placar` | lista | sim | 0 a 2; mesmos campos | — | agente |
 | `sem_placar` | texto | só se `placar` é vazia | como nas principais | 160 | agente |
 | `vetores` | lista | sim | 0 ou 1; mesmos campos | — | agente |
-| `dominios` | lista de texto | sim | 0 a 5 ids, sem repetir | — | agente |
+| `dominios` | lista de texto | sim | 0 a 6 ids, sem repetir | — | agente |
 | `confianca` | texto | sim | lista confiança | — | agente |
 | `conflito_de_interesse` | booleano | não | como nas principais | — | misto |
 | `continuacao_de` | texto | não | como nas principais | 14 | agente |
@@ -612,7 +612,7 @@ Traz o bastante para o site desenhar arquivo e histórico sem abrir cada ediçã
 | `data` | data | única; ordem decrescente |
 | `arquivo`, `texto` | texto | caminhos relativos à raiz do site; os dois arquivos existem |
 | `estado`, `nivel`, `tendencia`, `resumo`, `gerada_em` | — | cópia fiel da edição |
-| `niveis` | objeto | os 5 domínios, na ordem da régua, com o `nivel` de cada um |
+| `niveis` | objeto | os domínios da edição, na ordem da régua, com o `nivel` de cada um |
 | `saldos` | objeto | partido → `saldo`, copiado de `placar_do_dia` (sem narrativa); vazio se não houve placar |
 | `eixos` | objeto | tema → quantos itens do dia têm `eixo` nesse tema, por `sentido` (os dois sentidos, com 0 no que não apareceu); só os temas que apareceram, na ordem em que aparecem na edição (principais, depois radar); vazio se nenhum |
 | `indicadores` | objeto | id → `valor`, só dos indicadores com valor e não defasados |

@@ -1,28 +1,31 @@
 # INFOCENARIUM
 
 INFOCENARIUM é um monitor diário de geopolítica e de IA (inteligência artificial), em português do Brasil. Todo dia,
-pouco depois das 18h de Brasília, sai uma **edição** com as notícias do dia lidas por uma régua fixa: quem são os
-grandes jogadores do mundo, de que lado está cada veículo que deu a notícia, quem ganha e quem perde na prática,
-e o que isso muda para quem se prepara para crises (energia, alimentos, câmbio, cadeias de suprimento e risco de
-conflito).
+pouco depois das 18h de Brasília, sai uma **edição** com as notícias do dia: o que aconteceu de fato, o que está
+realmente acontecendo e o que isso muda para quem se prepara para crises. O site é, desde 30/11/2026, o app novo,
+na Estética LOOMB, com seis domínios de alerta (energia, alimentos, câmbio, cadeias de suprimento, risco de conflito
+e Cyber/IA). Em dia calmo, a edição é curta.
 
-O site é uma página só, aberta, sem cadastro, sem rastreador e sem nada de fora: `index.html` e `assets/`, que
-leem os arquivos JSON deste repositório. É publicado pelo GitHub Pages a partir da branch `main`.
+O site é uma página só, aberta, sem cadastro, sem rastreador e sem nada de fora: `index.html` e os módulos de
+`assets/`, em JavaScript puro, sem biblioteca e sem etapa de montagem, que leem os arquivos JSON deste repositório.
+Instala no celular; `sw.js` guarda o app e as edições lidas no aparelho, para abrir sem rede, e não guarda nada do
+leitor. É publicado pelo GitHub Pages a partir da branch `main`.
 
 ## O que o INFOCENARIUM é, e o que não é
 
-- **É** uma leitura editorial. Cada notícia é tratada como um ataque lançado por um veículo: o INFOCENARIUM diz o fato
-  que os dois lados confirmam, separa o enquadramento, e mostra a quem o fato serve.
+- **É** uma leitura selecionada. Em cada notícia, o INFOCENARIUM separa o fato confirmado do que ainda não é, diz o
+  que já mudou na prática e o que pode mudar para quem se prepara.
 - **É** um nível de alerta de 1 (ROTINA) a 5 (EMERGÊNCIA) por domínio, que só muda com motivo concreto e citado.
 - **Não é** agência de notícias: não apura no local, só lê o que foi publicado e cita a fonte de cada fato.
 - **Não é** conselho. O INFOCENARIUM nunca manda comprar, vender, estocar, sacar ou tomar remédio. Diz o que tende a
   encarecer, faltar ou atrasar, e por qual caminho.
-- **Não é** neutro no método: a régua e o mapa de veículos são escolhas (veja abaixo). O método está todo
-  escrito e o site o mostra na página "Método".
+- **Não é** neutro no método: a tabela de critérios e o mapa de veículos são escolhas (veja abaixo). O método está
+  todo escrito e o site o mostra na página "Como ler".
 
 ## Quem fez
 
-O INFOCENARIUM foi construído entre 20 e 24/11/2026 pelos modelos Claude Fable e Claude Opus, da Anthropic. Desde 24/11/2026 é
+A rotina e as ferramentas do INFOCENARIUM foram construídas entre 20 e 24/11/2026 pelos modelos Claude Fable e Claude Opus, da
+Anthropic. O site atual foi construído em 30/11/2026 pelo Claude Opus, na Estética LOOMB. Desde 24/11/2026 o projeto é
 mantido pelo GLM, da Z.ai, que também escreve as edições do dia.
 
 ## Aviso de conflito de interesse
@@ -96,11 +99,11 @@ quando a empresa é parte, o item precisa de fontes de dois partidos, e o canal 
 ## Estrutura do repositório
 
 ```
-index.html                 a página única: Painel, Arquivo, Régua e Método
-assets/app.js              a lógica do site (JavaScript puro, sem biblioteca e sem etapa de build)
-assets/estilo.css          o visual
-assets/icone-*.png         os ícones: da aba e do app instalado no celular
-manifest.webmanifest       o manifesto: deixa o navegador do celular instalar o site como app (sem gravar nada no aparelho)
+index.html                 a página única: a edição do dia, o Arquivo e o "Como ler"
+assets/                    o app: app.js, vistas.js, nucleo.js, textos.js e dom.js (módulos de JavaScript puro, sem
+                           biblioteca e sem etapa de montagem), estilo.css (a Estética LOOMB), as fontes e os ícones
+sw.js                      o service worker: guarda o app e as edições lidas no aparelho, para abrir sem rede
+manifest.webmanifest       o manifesto: deixa o navegador do celular instalar o site como app
 dados/regua.json           temas, partidos, times, níveis de alerta e domínios
 dados/players.json         os players (partido fixo, posições); a rotina só acrescenta
 dados/veiculos.json        o mapa de veículos por lado, com os feeds
@@ -116,10 +119,11 @@ ferramentas/valida.py      valida a edição e os dados (sem rede; nunca grava)
 ferramentas/publica.py     contexto do dia, publicação da edição, índice, .md e feed (sem rede)
 ferramentas/comum.py       o que as quatro ferramentas dividem
 ferramentas/rede.py        o código de rede da coleta e dos indicadores
-testes/                    os testes, as fixtures e a cópia congelada dos dados
+testes/                    os testes das ferramentas, de contrato e do site (em testes/site/), com as fixtures e a
+                           cópia congelada dos dados
 docs/ESQUEMA.md            o formato dos dados e as regras que o validador confere
 docs/CONTRATO-FERRAMENTAS.md  a linha de comando das quatro ferramentas
-docs/ESPEC-SITE.md         o desenho do site
+docs/ESPEC-SITE.md         o desenho do site antigo (histórico desde 30/11/2026)
 ROTINA.md                  o manual que o agente diário lê e executa
 .github/workflows/         publica-edicao.yml, sinal-edicao.yml, valida.yml e vigia.yml
 .nojekyll                  o Pages serve os arquivos como estão
