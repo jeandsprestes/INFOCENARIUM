@@ -1,7 +1,55 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-25T21:31:22Z",
+  "atualizado_em": "2026-12-01T00:04:17Z",
   "edicoes": [
+    {
+      "data": "2026-11-30",
+      "arquivo": "edicoes/2026-11-30.json",
+      "texto": "edicoes/2026-11-30.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 1
+      },
+      "saldos": {
+        "centro_atlantico": 3,
+        "soberanistas": 1,
+        "bancada_talento": 0,
+        "ordem_global": -1
+      },
+      "eixos": {
+        "imigracao": {
+          "azul": 0,
+          "vermelho": 1
+        },
+        "ia_depois": {
+          "azul": 1,
+          "vermelho": 0
+        }
+      },
+      "indicadores": {
+        "brent": 95.44,
+        "wti": 83.08,
+        "gas_natural": 3.49,
+        "trigo": 217.2,
+        "milho": 182.3,
+        "soja": 465.3,
+        "fao_ffpi": 133.9,
+        "usd_brl": 5.5501,
+        "ouro": 3639.6,
+        "vix": 23.81
+      },
+      "resumo": "Em 30/11: direita vence a eleição da Espanha e o Vox cresce; hutitas atingem planta de gás saudita; Kim Jong Un viaja à China; EUA dizem ter destruído drone iraniano que tentava minar Ormuz; Anthropic adia modelo e pede lei.",
+      "gerada_em": "2026-12-01T00:04:17Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-11-25",
       "arquivo": "edicoes/2026-11-25.json",

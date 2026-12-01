@@ -1,0 +1,1074 @@
+{
+  "versao": 1,
+  "data": "2026-11-30",
+  "gerada_em": "2026-12-01T00:04:17Z",
+  "estado": "completa",
+  "resumo": "Em 30/11: direita vence a eleição da Espanha e o Vox cresce; hutitas atingem planta de gás saudita; Kim Jong Un viaja à China; EUA dizem ter destruído drone iraniano que tentava minar Ormuz; Anthropic adia modelo e pede lei.",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Nível 2 (atenção) pela energia: em 29/11, drone naval da Guarda Revolucionária do Irã tentou lançar minas no estreito de Ormuz e avião dos EUA o destruiu, segundo o Comando Central dos EUA; em 30/11, drone hutita causou fogo em planta de gás da Arábia Saudita, sem parada da operação. No conflito, sem frente nova: segue desde 24/11, aviões russos à beira do espaço aéreo da Coreia do Sul.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "r1",
+            "texto": "Em 29/11, drone naval da Guarda Revolucionária do Irã tentou lançar minas no estreito de Ormuz, rota de petróleo, e um avião dos EUA o destruiu antes, segundo o Comando Central dos EUA."
+          },
+          {
+            "criterio": "energia.2",
+            "ref": "p2",
+            "texto": "Em 30/11, drone hutita causou fogo limitado em planta de gás de Khamis Mushait, na Arábia Saudita, grande exportador de petróleo e gás; a coalizão disse que a operação não parou."
+          }
+        ],
+        "leitura": "Em 30/11, EUA dizem ter destruído drone que minaria Ormuz; hutitas atingiram planta de gás saudita. Brent a 95,44 dólares, 3,1% acima em 7 dias. Petróleo mais caro lá fora encarece diesel e gasolina importados; o repasse depende da Petrobras e dos importadores. Diesel caro encarece frete e comida.",
+        "vigiar": "Estreito de Ormuz fechado à navegação, navio-tanque atingido com parada de operação, ou Brent com alta de 10% ou mais em 7 dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 30/11, trigo 0,2% abaixo em 7 dias, milho 3,2% e soja 3,7% acima, sem alta de 5% e sem restrição nova na mesa. Trigo e fertilizante o Brasil compra de fora: alta ou falta lá chega ao pão e à safra seguinte. Soja e milho o Brasil vende: alta lá fora encarece ração, carne e óleo aqui.",
+        "vigiar": "Trigo, milho ou soja com alta de 5% ou mais em 7 dias, ou restrição nova de exportador de grão ou fertilizante."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 30/11, o dólar ficou em 5,5501 reais, 0,1% acima no dia e 7,0% abaixo em 7 dias; Lula anunciou Trabuco para a Fazenda, sem medida nova. Dólar mais caro encarece o que é importado: combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "Dólar com alta de 1,5% ou mais no dia, decisão de juros diferente do esperado, ou tarifa ou sanção anunciada contra o Brasil."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Hutitas atingiram planta de gás saudita em 30/11, e o Irã ordenou à Marinha apertar dia a dia as restrições em Ormuz, segundo a TASS; sem porto parado nem rota desviada confirmada. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante, e encarece o frete.",
+        "vigiar": "Porto saudita parado, navio atingido em rota, ou estreito fechado à navegação, confirmado por fonte fora das partes."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-24",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Desde 24/11: aviões russos à beira do espaço aéreo da Coreia do Sul, que deu alerta aéreo. Em 30/11, sem frente nova: os EUA destruíram drone iraniano em Ormuz, e hutitas e coalizão saudita trocam ataques. Guerra longe chega ao Brasil pelos outros quatro domínios: petróleo, grãos, dólar e rotas.",
+        "vigiar": "Avião russo no espaço aéreo da Coreia do Sul, frente nova em guerra em curso, ou ultimato com prazo."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-30",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 30/11, College Board confirmou invasão com ferramenta de IA, e a Alemanha investiga rumor de criptografia quebrada, sem confirmação. Ataque ou pane em banco, nuvem, operadora ou governo para serviços que o brasileiro usa todo dia. IA que erra, engana ou serve a golpe chega pelo celular.",
+        "vigiar": "Falha grave já explorada em sistema muito usado, com alerta de agência de cibersegurança, ou ataque que pare banco, nuvem ou operadora."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 95.44,
+      "unidade": "US$ por barril",
+      "variacao_pct": -1.2,
+      "variacao_7d_pct": 3.1,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 83.08,
+      "unidade": "US$ por barril",
+      "variacao_pct": -0.7,
+      "variacao_7d_pct": -1.1,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.49,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": 6.8,
+      "variacao_7d_pct": 2.3,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 217.2,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.6,
+      "variacao_7d_pct": -0.2,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 182.3,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 1.4,
+      "variacao_7d_pct": 3.2,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 465.3,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 1.8,
+      "variacao_7d_pct": 3.7,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 133.9,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-10-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.5501,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.1,
+      "variacao_7d_pct": -7.0,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3639.6,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": 2.9,
+      "variacao_7d_pct": 3.5,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 23.81,
+      "unidade": "pontos",
+      "variacao_pct": -11.2,
+      "variacao_7d_pct": -33.7,
+      "data": "2026-11-27",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Espanha: Partido Popular e Vox somam 184 das 350 cadeiras e Sánchez deixa a liderança do PSOE após derrota",
+      "fato": "Em 29/11, a Espanha elegeu o Congresso dos Deputados: o Partido Popular (PP), conservador, ficou com 132 das 350 cadeiras, com 32,5% dos votos, e o Vox, de extrema-direita, com 52; os dois somam 184, acima dos 176 de maioria, segundo a DW e a TASS. O Partido Socialista (PSOE) do primeiro-ministro Pedro Sánchez ficou com 116 cadeiras, segundo a TASS. Em 30/11, Sánchez confirmou que deixa a liderança do PSOE, e Alberto Núñez Feijóo, do PP, ainda precisa ser eleito primeiro-ministro pelo Congresso.",
+      "nao_confirmado": [],
+      "ataques": [
+        {
+          "veiculo": "nyt",
+          "lado": "ordem_global",
+          "alvo": "outro",
+          "alvo_nome": "Pedro Sánchez",
+          "enquadramento": "No título: dá Sánchez como derrotado e deixando o comando do partido socialista, e põe a extrema-direita diante da decisão de entrar no governo; no resumo, credita ao Vox a queda do primeiro-ministro.",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+        },
+        {
+          "veiculo": "dw",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Promove Alberto Núñez Feijóo como mão segura que terá de equilibrar o Vox; no texto, diz que ele saiu do ramo moderado para posições mais radicais, com imigração como eixo, e dá a frase de Trump sobre Sánchez.",
+          "omite": "Não traz quantas cadeiras ficou o PSOE nem a data em que o Congresso elege o primeiro-ministro.",
+          "url": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "lado": "soberanistas",
+          "alvo": "lula",
+          "enquadramento": "No título: dá a direita como conquistando a maioria e derrubando Sánchez; no resumo, estende a derrota a Lula, dizendo que Sánchez seguia estratégia inspirada nele.",
+          "url": "https://www.gazetadopovo.com.br/mundo/direita-conquista-maioria-na-espanha-e-derruba-planos-de-pedro-sanchez/"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "nenhum",
+          "enquadramento": "Só relata: lista 132, 116 e 52 cadeiras e reúne reações; traz o Kremlin dizendo que receberia bem postura mais pragmática de Madri e especialistas ligando a vitória à queda do poder de compra.",
+          "omite": "Não traz a saudação da presidente da Comissão Europeia nem as de Le Pen e da AfD, que a DW reporta.",
+          "url": "https://tass.com/world/2227023"
+        }
+      ],
+      "realmente": "Manchete e chão: os títulos dão a Espanha como virada à direita, Sánchez como derrubado e Feijóo como novo primeiro-ministro. O chão: em 29/11 o Partido Popular ficou com 132 das 350 cadeiras e 32,5% dos votos, longe dos 176 da maioria; o Vox elegeu 52; e o primeiro-ministro ainda será eleito pelo Congresso. O que o chão mostra e ninguém pôs na manchete: a conta da governabilidade. Partido Popular e Vox somam 184 cadeiras, 8 acima da maioria. Pela DW, Feijóo, saído do ramo moderado, endureceu o discurso contra a imigração e promete expulsões; o Vox quer habitação social só para espanhóis. Quem levou o quê: Feijóo levou a maior bancada; o Vox levou 52 cadeiras e vira sócio da maioria; Sánchez perdeu a eleição e a liderança do PSOE e segue primeiro-ministro em exercício; Lula parabenizou Feijóo, segundo a Agência Brasil. Fora da mesa ficam os 116 deputados do PSOE. Ninguém cedeu nada que se possa medir: por enquanto é foto. O desenho na assembleia é o de costume na Europa: centro-direita e direita radical juntos contra os socialistas, cuja estratégia a Gazeta do Povo liga a Lula; Trump, a líder do Reagrupamento Nacional da França, Marine Le Pen, a AfD alemã e a primeira-ministra da Itália, Giorgia Meloni, comemoraram, e o Kremlin espera postura mais pragmática. Muda o peso: a direita radical vira sócio necessário do governo. Se o Congresso eleger Feijóo primeiro-ministro até 30/12, ou se o Vox ficar fora do governo, cai esta leitura, a de um governo refém do parceiro radical.",
+      "na_pratica": [
+        "Em 29/11, o Partido Popular venceu com 132 de 350 cadeiras e o Vox elegeu 52; juntos somam 184, acima dos 176 de maioria, segundo a DW.",
+        "Em 30/11, Sánchez confirmou que deixa a liderança do PSOE depois da derrota, segundo a TASS e o NYT; segue primeiro-ministro em exercício."
+      ],
+      "eixo": {
+        "tema": "imigracao",
+        "sentido": "vermelho",
+        "porque": "Em 29/11, o Vox, que quer habitação social só para espanhóis, elegeu 52 deputados e virou sócio necessário da maioria, com o PP, que promete expulsões."
+      },
+      "placar": [
+        {
+          "partido": "ordem_global",
+          "efeito": "perde",
+          "forca": 3,
+          "evidencia": "voto",
+          "porque": "Pedro Sánchez, cuja estratégia a Gazeta do Povo liga a Lula: perdeu a eleição de 29/11 com 116 cadeiras contra 132 do PP, segundo a TASS, e deixou a liderança do PSOE."
+        },
+        {
+          "partido": "centro_atlantico",
+          "efeito": "ganha",
+          "forca": 3,
+          "evidencia": "voto",
+          "porque": "Partido Popular, centro-direita europeia: maior bancada da Espanha em 29/11, com 132 de 350 cadeiras e 32,5% dos votos, segundo a DW; Feijóo ainda precisa ser eleito primeiro-ministro."
+        },
+        {
+          "partido": "soberanistas",
+          "efeito": "ganha",
+          "forca": 3,
+          "evidencia": "voto",
+          "porque": "Vox, partido contra a imigração: elegeu 52 deputados em 29/11, segundo a TASS e a DW, e passa a sócio necessário de qualquer governo de direita."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "vigiar": [
+        "O Congresso da Espanha elegerá Alberto Núñez Feijóo primeiro-ministro até 30/12?",
+        "O Vox entrará com ministros no governo da Espanha até 30/12?",
+        "O novo governo da Espanha anunciará mudança na política de imigração até 30/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "dw",
+          "titulo": "Spain's new PM Feijoo: A steady hand with a balancing act",
+          "url": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-xml-mrss",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "FACTBOX: Results of Spain’s snap general election",
+          "url": "https://tass.com/world/2227023",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Direita conquista maioria na Espanha e derruba planos de Pedro Sánchez",
+          "url": "https://www.gazetadopovo.com.br/mundo/direita-conquista-maioria-na-espanha-e-derruba-planos-de-pedro-sanchez/",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "agencia_brasil",
+          "titulo": "Lula parabeniza Alberto Nuñez Jeijóo após vitória da direita espanhola",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
+          "url": "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "wapo",
+          "titulo": "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election",
+          "url": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
+          "publicado_em": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "geopolitica",
+      "titulo": "Arábia Saudita: drone hutita causa fogo limitado em planta de gás, e reino anuncia 136 bilhões de dólares em acordos",
+      "fato": "Em 30/11, a coalizão liderada pela Arábia Saudita disse que um drone lançado pelo grupo hutita do Iêmen atacou uma planta de gás em Khamis Mushait, no sudoeste da Arábia Saudita, e causou fogo limitado, sem feridos e sem efeito na capacidade operacional. Os hutitas confirmaram o ataque. No mesmo dia, segundo o Wall Street Journal, a Arábia Saudita anunciou 136 bilhões de dólares em acordos de energia, indústria e mineração, com contratos vinculantes e acordos de exportação e reexportação.",
+      "nao_confirmado": [
+        "Segundo o porta-voz militar hutita Yahya Saree, citado pela TASS, o impacto foi direto e causou grandes incêndios; segundo a coalizão saudita, o fogo foi limitado e não afetou a operação."
+      ],
+      "ataques": [
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "outro",
+          "alvo_nome": "Arábia Saudita",
+          "enquadramento": "Abre pelo ataque hutita e pelo fogo na instalação saudita; em seguida, na voz da coalizão, diz que o fogo foi limitado, sem feridos e sem efeito operacional; no fim, dá a versão hutita de impacto direto e grandes incêndios.",
+          "omite": "Não traz os 136 bilhões de dólares em acordos anunciados pelo reino no mesmo dia.",
+          "url": "https://tass.com/world/2227195"
+        },
+        {
+          "veiculo": "wsj",
+          "lado": "centrao",
+          "alvo": "nenhum",
+          "enquadramento": "No título: promove a Arábia Saudita, com o anúncio de 136 bilhões de dólares em acordos de energia, indústria e mineração; no resumo, destaca contratos vinculantes e acordos de exportação e reexportação.",
+          "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97?mod=rss_worldnews"
+        },
+        {
+          "veiculo": "foreign_affairs",
+          "lado": "ordem_global",
+          "alvo": "outro",
+          "alvo_nome": "Arábia Saudita",
+          "enquadramento": "No título: diz que o reino não consegue se defender; no resumo, que a Arábia Saudita precisa de um acordo e de um exército melhor.",
+          "url": "https://www.foreignaffairs.com/united-states/why-saudi-arabia-cant-defend-itself"
+        }
+      ],
+      "realmente": "Manchete e chão: os títulos do campo da contestação dão fogo em instalação de gás saudita depois de ataque hutita, e os hutitas falam em grandes incêndios. O chão, na voz da coalizão, que nenhuma das fontes lidas contradiz com número, é um fogo limitado, nenhum ferido e operação intacta. O que o chão mostra e ninguém pôs na manchete: no mesmo dia a Arábia Saudita anunciou 136 bilhões de dólares em acordos de energia, indústria e mineração, com contratos vinculantes, segundo o Wall Street Journal; o país que leva drone em casa está fechando contrato lá fora. Quem levou o quê: os hutitas atingiram uma planta de gás e ficaram com o título; a coalizão liderada pela Arábia Saudita ficou com a versão que minimiza o dano; a Arábia Saudita levou os acordos. Ninguém cedeu nada que se possa medir: por enquanto é foto, porque nenhuma operação parou. Fora da mesa ficam os importadores de petróleo e gás, que não aparecem em nenhuma fonte. O desenho na assembleia é o mesmo desde 23/11: hutitas contra a coalizão saudita, sem player da régua a agir; só veículos do campo da contestação e o Wall Street Journal, do Centrão, deram o ataque, e do campo da ordem só o Foreign Affairs aparece, com a análise de que o reino não se defende sozinho. Se uma instalação de exportação parar, ou se a Arábia Saudita anunciar operação militar nova contra os hutitas, cai esta leitura, a de um desgaste sem parada de rota.",
+      "na_pratica": [
+        "Em 30/11, drone hutita causou fogo limitado em planta de gás de Khamis Mushait, sem feridos e sem parada, segundo a coalizão citada pela TASS.",
+        "Em 30/11, a Arábia Saudita anunciou 136 bilhões de dólares em acordos de energia, indústria e mineração, com contratos vinculantes, segundo o Wall Street Journal."
+      ],
+      "no_brasil": "Se ataque hutita paralisar planta de gás ou porto saudita, sobem frete e atraso de peça, chip, remédio e fertilizante; se atingir terminal de petróleo, o Brent sobe e chega ao diesel e à gasolina. Sem parada em 30/11, sem prazo com fonte.",
+      "placar": [],
+      "sem_placar": "Arábia Saudita e hutitas não têm ficha na régua. Haveria placar com ato de player da régua, como sanção, envio de tropa ou compra.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "suprimentos",
+        "conflito"
+      ],
+      "vigiar": [
+        "Ataque hutita parará a operação de instalação de energia saudita até 30/12?",
+        "A Arábia Saudita anunciará operação militar nova contra os hutitas até 30/12?",
+        "Os hutitas atingirão terminal de exportação de petróleo saudita até 30/12?"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-11-25/p1",
+      "fontes": [
+        {
+          "veiculo": "tass",
+          "titulo": "Fire breaks out at gas facility in Saudi Arabia after Houthi drone attack",
+          "url": "https://tass.com/world/2227195",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
+          "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97?mod=rss_worldnews",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "foreign_affairs",
+          "titulo": "Why Saudi Arabia Can’t Defend Itself",
+          "url": "https://www.foreignaffairs.com/united-states/why-saudi-arabia-cant-defend-itself",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Houthis claim responsibility for attack on gas facility in Saudi Arabia",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Coreia do Norte: Kim Jong Un parte de trem para primeira visita de Estado à China, a convite de Xi Jinping",
+      "fato": "Em 30/11, as agências oficiais da Coreia do Norte (KCNA) e da China anunciaram que o líder Kim Jong Un fará visita de Estado à China a convite do presidente Xi Jinping, a primeira dele; sem data nem pauta nos anúncios. Segundo a BBC, citando a KCNA, Kim partiu de trem de Pyongyang na terça-feira, 01/12, com altos funcionários, e deve voltar na quinta-feira. Segundo a TASS, Xi fez visita de Estado a Pyongyang em 8 e 9 de junho, quando os dois acordaram fortalecer a parceria estratégica.",
+      "nao_confirmado": [
+        "Segundo a BBC, que cita fonte própria, houve tentativa de marcar encontro entre Donald Trump e Kim em Shenzhen, em novembro, que não se concretizou; as demais fontes não trazem isso."
+      ],
+      "ataques": [
+        {
+          "veiculo": "nyt",
+          "lado": "ordem_global",
+          "alvo": "trump",
+          "enquadramento": "No título: só anuncia a visita; no resumo, põe Kim como quem recusou ofertas de Trump e aceitou o convite de Xi Jinping.",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+        },
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "No título: atribui o anúncio às agências oficiais; no texto, liga a viagem à cúpula do G20 na Flórida, onde Xi encontra Trump, e diz que a China dá à Coreia do Norte mais reconhecimento como aliada.",
+          "omite": "Não traz o acordo de parceria estratégica saído da visita de Xi a Pyongyang em junho, citado pela TASS.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "china",
+          "enquadramento": "Veículo aliado de Trump, que aparece na notícia: no título, dá a viagem como movimento raro de Kim com o maior rival dos EUA, semanas antes de cúpula no quintal de Trump; no resumo, diz que ela vem dias depois da viagem de Trump.",
+          "url": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "nenhum",
+          "enquadramento": "Só relata: reproduz o anúncio da KCNA e o do Comitê Central do Partido Comunista da China e lembra a visita de Xi a Pyongyang em junho.",
+          "url": "https://tass.com/world/2226761"
+        }
+      ],
+      "realmente": "Manchete e chão: os títulos dão a viagem como movimento raro de Kim e como aceno ao rival dos EUA dias depois de Trump. O chão é um anúncio de duas agências oficiais, sem data nem pauta, e um trem que partiu de Pyongyang; pela BBC, Kim volta na quinta-feira. O que o chão mostra e ninguém pôs na manchete: a hierarquia do protocolo. É a primeira visita de Estado de Kim à China; as anteriores eram visitas de trabalho, em geral em segredo até ele voltar; e o convite responde à visita de Estado que Xi fez a Pyongyang em 8 e 9 de junho, quando os dois acordaram fortalecer a parceria estratégica em comércio, economia e pesquisa, segundo a TASS. Quem levou o quê: Xi levou o líder vizinho à China duas semanas antes de encontrar Trump na cúpula do G20 (grupo das 20 maiores economias) na Flórida; Kim levou o reconhecimento como aliado, segundo a BBC; Trump fica fora da mesa, com o encontro que a BBC diz ter sido tentado em Shenzhen e não acontecido. Ninguém cedeu nada que se possa medir: por enquanto é foto. O desenho na assembleia é o de costume: os dois players do Eixo Revisionista da Ásia do mesmo lado, depois de Xi encontrar Trump e o presidente russo, Vladimir Putin, em Shenzhen, em novembro, segundo a BBC; a Fox News, dos Soberanistas, dá a China como rival que atrai Kim, e o New York Times, do Partido da Ordem Global, dá Trump como recusado. Se Kim e Xi saírem com acordo numerado, ou se Trump encontrar Kim até 30/12, cai esta leitura, a de uma visita de protocolo sem entrega.",
+      "na_pratica": [
+        "Em 30/11, a KCNA e o Partido Comunista da China anunciaram visita de Estado de Kim Jong Un à China a convite de Xi Jinping, sem data nem pauta; segundo a BBC, ele partiu de trem em 01/12."
+      ],
+      "placar": [],
+      "sem_placar": "Visita anunciada em 30/11, sem acordo nem comunicado conjunto: ninguém cedeu nada medido. Haveria placar com acordo de comércio ou investimento do encontro.",
+      "vetores": [],
+      "dominios": [],
+      "vigiar": [
+        "Xi Jinping e Kim Jong Un anunciarão acordo com número em comunicado conjunto até 30/12?",
+        "Donald Trump se encontrará com Kim Jong Un até 30/12?",
+        "A China anunciará investimento ou ajuda nova à Coreia do Norte até 30/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Kim Jong Un to visit China, says state media",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "North Korea’s Kim to visit China at Xi’s invitation — KCNA",
+          "url": "https://tass.com/world/2226761",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "North Korean Leader Kim Jong Un to Visit China",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
+          "url": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "wapo",
+          "titulo": "Kim Jong Un to make first state visit to China",
+          "url": "https://www.washingtonpost.com/world/2026/11/30/kim-jong-un-make-first-state-visit-china/",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "EUA dizem ter destruído drone naval iraniano que tentava lançar minas no estreito de Ormuz",
+      "fato": "Em 29/11, um avião dos EUA destruiu veículo naval não tripulado da Guarda Revolucionária do Irã que tentava lançar minas em Ormuz, antes de qualquer mina, segundo o Comando Central dos EUA (CENTCOM), citado pela Fox News e pela TASS. Pela Tasnim, a Guarda diz controlar todo o estreito.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "ira",
+        "enquadramento": "Veículo aliado de Trump, que é parte: no título, dá a versão militar dos EUA, de drone destruído antes de lançar minas; no texto, cita o Comando Central: rotas livres de minas e 4 mil navios mercantes sob proteção americana.",
+        "omite": "Não traz a versão iraniana: pela Tasnim, a Guarda Revolucionária diz que o estreito está fechado sem autorização e que navio sem coordenação terá incidente.",
+        "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says"
+      },
+      "placar": [],
+      "sem_placar": "Versão só do Comando Central dos EUA, sem confirmação iraniana e sem navio atingido. Haveria placar com navio-tanque atingido ou rota fechada.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito",
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-11-25/r1",
+      "fontes": [
+        {
+          "veiculo": "fox_news",
+          "titulo": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
+          "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "US forces destroy Iranian sea drone attempting to lay mines in Hormuz",
+          "url": "https://tass.com/world/2226767",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "tasnim",
+          "titulo": "IRGC Navy: Entire Strait of Hormuz Under Absolute Iranian Control",
+          "url": "https://www.tasnimnews.ir/en/news/2026/11/30/3761590/irgc-navy-entire-strait-of-hormuz-under-absolute-iranian-control",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "irna",
+          "titulo": "IRGC Navy chief: Persian Gulf trio islands ‘beating heart’ of Iran’s identity",
+          "url": "https://en.irna.ir/news/86336966/IRGC-Navy-chief-Persian-Gulf-trio-islands-beating-heart-of",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "ia",
+      "titulo": "Anthropic adia seis semanas o próximo modelo, muda 100 funcionários para segurança e pede limite de velocidade para a IA",
+      "fato": "Em 30/11, Dario Amodei, presidente-executivo da Anthropic, laboratório de IA (inteligência artificial), publicou ensaio dizendo que a empresa adiou de novembro para janeiro, por ao menos seis semanas, o pré-treinamento do próximo modelo e passa mais de 100 funcionários para segurança e alinhamento.",
+      "ataque": {
+        "veiculo": "techcrunch",
+        "lado": "bancada_talento",
+        "alvo": "anthropic",
+        "enquadramento": "No título: dá o adiamento de seis semanas e o pedido de leis para frear a fronteira; no resumo, traz críticos que apontam o lobby da empresa e o rascunho de projeto de lei vazado.",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      },
+      "eixo": {
+        "tema": "ia_depois",
+        "sentido": "azul",
+        "porque": "Em 30/11, a Anthropic adiou o próximo modelo e pediu lei com avaliação de risco, auditoria e espera de 60 a 90 dias entre modelos mais capazes."
+      },
+      "placar": [],
+      "sem_placar": "Adiamento voluntário de 30/11, sem lei votada nem adesão de outro laboratório. Haveria placar com lei aprovada ou rival seguindo o mesmo limite.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "the_information",
+          "titulo": "Anthropic CEO Dario Amodei Calls for a ‘Speed Limit’ to AI Development",
+          "url": "https://www.theinformation.com/briefings/anthropic-ceo-dario-amodei-calls-speed-limit-ai-development",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "semafor",
+          "titulo": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+          "url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "outro",
+          "nome": "Dario Amodei (site pessoal)",
+          "titulo": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "ia",
+      "titulo": "Nvidia: deputados dos EUA preparam depoimento a portas fechadas de Jensen Huang, e Trump o chama de gênio a proteger",
+      "fato": "Em 30/11, a BBC antecipou as perguntas a Jensen Huang, da Nvidia, fabricante de chips para IA (inteligência artificial), antes de depoimento a deputados dos EUA a portas fechadas; a Fox News disse que Donald Trump o comparou a gênio a proteger; o TechCrunch, que a Nvidia considera mudar o conselho.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove Jensen Huang e Donald Trump, com Trump comparando o presidente-executivo da Nvidia a gênio do beisebol que se quer proteger.",
+        "url": "https://www.foxnews.com/politics/trump-compares-nvidia-jensen-huang-baseball-great-protect-geniuses"
+      },
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Fox News: Trump disse em 30/11 que quer proteger Jensen Huang, presidente-executivo da Nvidia, a favor da bancada da big tech."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-11-25/r2",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Trump compares Nvidia's Jensen Huang to baseball great: 'We wanna protect our geniuses'",
+          "url": "https://www.foxnews.com/politics/trump-compares-nvidia-jensen-huang-baseball-great-protect-geniuses",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "ars_technica",
+          "titulo": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "ia",
+      "titulo": "Apple fecha acordos com veículos de imprensa, entre eles AP, BBC, CNN e Washington Post, para alimentar a Siri com IA",
+      "fato": "Em 30/11, a Apple fechou acordos com vários veículos de imprensa para usar o jornalismo deles nas respostas da Siri, assistente com IA (inteligência artificial), pagando os editores num fundo comum de receita, segundo The Information; pelo Poder360, os parceiros são AP, BBC, CNN e Washington Post.",
+      "ataque": {
+        "veiculo": "poder360",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "No título: dá os acordos da Apple com veículos de imprensa para alimentar a IA da Siri; no resumo, nomeia Associated Press, BBC, CNN e Washington Post.",
+        "url": "https://www.poder360.com.br/poder-tech/apple-fecha-acordos-com-veiculos-de-imprensa-para-alimentar-ia-da-siri/"
+      },
+      "placar": [
+        {
+          "partido": "ordem_global",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "contrato",
+          "porque": "Apple: fechou em 30/11 acordos com veículos de imprensa, entre eles AP, BBC, CNN e Washington Post, para alimentar as respostas da Siri, segundo o Poder360."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "the_information",
+          "titulo": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
+          "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "poder360",
+          "titulo": "Apple fecha acordos com veículos de imprensa para alimentar IA da Siri",
+          "url": "https://www.poder360.com.br/poder-tech/apple-fecha-acordos-com-veiculos-de-imprensa-para-alimentar-ia-da-siri/",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "ia",
+      "titulo": "Rumores ligam a Anthropic a falha em criptografia pós-quântica; Alemanha investiga se RSA-2048 foi quebrado",
+      "fato": "Em 30/11, correram rumores de que a Anthropic usou o modelo Claude, de IA (inteligência artificial), para achar falha em criptografia que resiste a computadores quânticos, segundo o The Decoder; pela NDTV, faria anúncio sobre isso; pelo ZeroHedge, a Alemanha investiga se o RSA-2048 foi quebrado.",
+      "ataque": {
+        "veiculo": "wired",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: tranquiliza, dizendo que a Anthropic provavelmente não quebrou a criptografia, e alerta para ameaça pós-quântica; no resumo, que a pesquisa deve afetar sistemas que apoiarão a criptografia do futuro.",
+        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+      },
+      "placar": [],
+      "sem_placar": "Rumor de 30/11 sem confirmação: a Wired diz que a Anthropic provavelmente não quebrou a criptografia, e a Alemanha só investiga.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "baixa",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "wired",
+          "titulo": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "Anthropic To Make Announcement On Post-Quantum Encryption Security: Report",
+          "url": "https://www.ndtv.com/world-news/anthropic-to-make-announcement-on-post-quantum-encryption-security-report-12398723",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "zerohedge",
+          "titulo": "After Musk Says He Has \"Heard This From A Few People,\" Germany Investigates Whether RSA-2048 Has Been Cracked",
+          "url": "https://www.zerohedge.com/ai/after-musk-says-he-has-heard-few-people-germany-investigates-whether-rsa-2048-has-been-cracked",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "geopolitica",
+      "titulo": "Líbano prende ex-general sírio procurado pela França por ataques com armas químicas de 2013",
+      "fato": "Em 30/11, o Líbano prendeu um ex-general sírio acusado de atacar com armas químicas, procurado pela França em mandado circulado pela Interpol, segundo o New York Times, a BBC e o Times of Israel; segundo o Times of Israel, as autoridades libanesas decidem se o entregam.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Ex-general sírio acusado de ataques químicos",
+        "enquadramento": "No título: dá a prisão do general sírio acusado de ataques com armas químicas; no resumo, diz que ele fugiu da Síria após a queda do regime de Bashar al-Assad.",
+        "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+      },
+      "placar": [],
+      "sem_placar": "Prisão de 30/11 por mandado da Interpol, sem player da régua a agir. Haveria placar com extradição decidida.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+          "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "bbc",
+          "titulo": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Lebanon arrests Assad-era Syrian general wanted by France over 2013 chemical attack",
+          "url": "https://www.timesofisrael.com/lebanon-arrests-assad-era-syrian-general-wanted-by-france-over-2013-chemical-attack/",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "geopolitica",
+      "titulo": "Israel: Eisenkot diz que negociações para formar governo com Netanyahu estão rompidas",
+      "fato": "Em 30/11, Gadi Eisenkot, ex-comandante militar e político de oposição de Israel, disse que as negociações para formar governo com o primeiro-ministro Benjamin Netanyahu estão rompidas, após encontro dos dois, segundo o G1 e o Estadão; pela CGTN, o Likud nega rodízio de poder.",
+      "ataque": {
+        "veiculo": "cgtn",
+        "lado": "eixo_revisionista",
+        "alvo": "nenhum",
+        "enquadramento": "No título: só relata a negativa do Likud à notícia de que Netanyahu propôs rodízio de poder com Eisenkot.",
+        "url": "https://news.cgtn.com/news/2026-11-30/Likud-denies-Netanyahu-proposed-power-sharing-rotation-with-Eisenkot-1Su9R0Lgq2I/p.html"
+      },
+      "placar": [],
+      "sem_placar": "Ruptura de negociação de coalizão em 30/11, sem player da régua a agir. Haveria placar com governo formado ou eleição nova.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Israel: Eisenkot diz que negociações para formar governo com Netanyahu estão rompidas",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "estadao",
+          "titulo": "Netanyahu e Eisenkot encerram negociações sem acordo para governo de unidade em Israel",
+          "url": "https://www.estadao.com.br/internacional/netanyahu-e-eisenkot-encerram-negociacoes-sem-acordo-para-governo-de-unidade-em-israel-npr/",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "cgtn",
+          "titulo": "Likud denies Netanyahu proposed power-sharing rotation with Eisenkot",
+          "url": "https://news.cgtn.com/news/2026-11-30/Likud-denies-Netanyahu-proposed-power-sharing-rotation-with-Eisenkot-1Su9R0Lgq2I/p.html",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "wapo",
+          "titulo": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
+          "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
+          "publicado_em": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "STF forma maioria para manter passaportes do senador Flávio Bolsonaro cancelados",
+      "fato": "Em 30/11, a Primeira Turma do STF (Supremo Tribunal Federal) formou maioria para manter as cautelares do senador Flávio Bolsonaro, entre elas o cancelamento dos passaportes, rejeitando recurso da defesa; pela Jovem Pan, Dino e Cármen Lúcia acompanharam o relator Alexandre de Moraes.",
+      "ataque": {
+        "veiculo": "jovem_pan",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "Senador Flávio Bolsonaro",
+        "enquadramento": "Veículo aliado de Bolsonaro: no título, dá a maioria formada para manter os passaportes cancelados; no resumo, diz que Dino e Cármen Lúcia acompanharam o voto do relator, que rejeitou recurso da defesa do senador.",
+        "url": "https://jovempan.com.br/politica/stf-forma-maioria-para-manter-passaportes-de-flavio-cancelados/"
+      },
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "lei",
+          "porque": "Bancada de Jair Bolsonaro: a Primeira Turma do STF formou maioria em 30/11 para manter os passaportes do senador Flávio Bolsonaro cancelados, rejeitando recurso da defesa."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "jovem_pan",
+          "titulo": "STF forma maioria para manter passaportes de Flávio cancelados",
+          "url": "https://jovempan.com.br/politica/stf-forma-maioria-para-manter-passaportes-de-flavio-cancelados/",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "poder360",
+          "titulo": "STF tem maioria para manter passaportes de Flávio cancelados",
+          "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-passaportes-de-flavio-cancelados/",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "College Board diz que hackers usaram ferramenta de IA para acessar contas de estudantes",
+      "fato": "Em 30/11, o College Board, entidade dos EUA que aplica os exames SAT e Advanced Placement, disse que hackers usaram ferramenta de IA (inteligência artificial) para acessar contas de estudantes, numa invasão que atingiu sistema que os alunos usam, segundo o New York Times.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "College Board",
+        "enquadramento": "No título: atribui à entidade a confirmação e aos hackers o uso de ferramenta de IA para acessar contas de estudantes; no resumo, localiza a invasão no sistema que os alunos usam.",
+        "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html"
+      },
+      "placar": [],
+      "sem_placar": "Invasão confirmada em 30/11 por entidade sem ficha na régua, sem serviço essencial parado. Haveria placar com ação de player da régua.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+          "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Lula escolhe Luiz Carlos Trabuco, de carreira no Bradesco, para ministro da Fazenda",
+      "fato": "Em 30/11, Lula escolheu Luiz Carlos Trabuco, que fez carreira no Bradesco, para ministro da Fazenda, segundo o G1 e a BBC News Brasil; a BBC compara a escolha à de Joaquim Levy por Dilma na crise de 2015.",
+      "ataque": {
+        "veiculo": "bbc_brasil",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título: compara a escolha de Trabuco para o Ministério da Fazenda à de Joaquim Levy por Dilma na crise de 2015; no resumo, lembra a carreira dele no Bradesco.",
+        "url": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Escolha anunciada em 30/11, sem posse nem medida. Haveria placar com primeira medida econômica do ministro.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Valdemar Costa Neto diz que pode remarcar encontro com Lula e elogia escolha de Trabuco para Fazenda",
+          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml",
+          "publicado_em": "2026-11-30"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+          "url": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "centro_atlantico",
+      "saldo": 3,
+      "narrativa": 0,
+      "frase": "Ganhou na Espanha: o Partido Popular teve a maior bancada, com 132 de 350 cadeiras, e Feijóo deve ser o próximo primeiro-ministro."
+    },
+    {
+      "partido": "soberanistas",
+      "saldo": 1,
+      "narrativa": 0,
+      "frase": "Ganhou na Espanha, com o Vox elegendo 52 deputados, e perdeu no STF, que manteve os passaportes de Flávio Bolsonaro cancelados."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": 0,
+      "narrativa": 1,
+      "frase": "Só narrativa: Trump disse querer proteger Jensen Huang, da Nvidia, e a Nvidia considera mudanças amplas no conselho."
+    },
+    {
+      "partido": "ordem_global",
+      "saldo": -1,
+      "narrativa": 0,
+      "frase": "Perdeu na Espanha: Sánchez caiu com a estratégia que a Gazeta do Povo liga a Lula; ganhou com os acordos da Apple com veículos de imprensa para a Siri."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 28,
+    "feeds_ok": 116,
+    "feeds_falhos": 19,
+    "paginas_lidas": 12,
+    "buscas": 10,
+    "minutos": 17,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "espanha",
+        "nome": "Espanha",
+        "motivo": "Eleição de 29/11 deu 184 de 350 cadeiras ao PP e ao Vox; muda o governo de país da OTAN e da UE; sem ficha na régua."
+      },
+      {
+        "id": "vox",
+        "nome": "Vox (Espanha)",
+        "motivo": "Partido de extrema-direita contra a imigração elegeu 52 deputados em 29/11 e avalia entrar no governo; sem ficha na régua."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Planta de gás de Khamis Mushait atingida por drone hutita e 136 bilhões de dólares em acordos em 30/11; sem ficha na régua."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutitas (Ansar Allah)",
+        "motivo": "Confirmaram em 30/11 ataque de drone a planta de gás saudita de Khamis Mushait; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "The Hill (thehill.com)",
+      "Forbes (forbes.com)",
+      "Business Insider (businessinsider.com)"
+    ],
+    "limites": "Hormuz ficou sem fonte forte (403 no Comando Central dos EUA e no Guardian; nenhum veículo do campo da ordem na mesa) e desceu ao radar, levando o gatilho de energia. Al Arabiya bloqueou a leitura. A Espanha entrou como principal por reação de 4 países, sem player da régua a agir. A Anthropic ficou no radar: os veículos do mapa que a cobriram são de lado incerto. Sem página para DNA: nenhum player novo. Manchete da TASS sobre o fim da OPEP+ não foi aberta, por falta de teto."
+  }
+}
