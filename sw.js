@@ -12,7 +12,7 @@
 // VERSAO é o resumo (sha256, 12 letras) do conteúdo dos arquivos do app. Mudou um arquivo do app, muda
 // a VERSAO: o teste testes/site/sw.test.mjs calcula o valor certo e avisa.
 
-const VERSAO = 'info-aa5db158d368';
+const VERSAO = 'info-5f0fcaa858f8';
 const CAIXA_APP = `${VERSAO}-app`;
 const CAIXA_DADOS = 'info-dados';
 const ESPERA_DA_REDE_MS = 4000;

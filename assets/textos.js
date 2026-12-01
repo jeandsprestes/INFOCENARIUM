@@ -18,10 +18,8 @@ export const MARCA = 'INFO';
 /** Explicações dos termos técnicos: uma frase, até 15 palavras. */
 export const GLOSSARIO = {
   nivel: 'De 1 a 5: quanto o mundo de hoje pode mexer na sua rotina.',
-  nivel_geral: 'O maior nível entre os domínios.',
   dominios: 'As áreas por onde o mundo chega ao seu dia a dia.',
   tendencia: 'Compara o nível de hoje com o da edição anterior.',
-  tendencia_primeira: 'Primeira edição: ainda não há com o que comparar.',
   confianca: 'Quanto as fontes lidas confirmam o fato: alta, média ou baixa.',
   confianca_alta: 'Fontes de lados opostos e uma fonte forte confirmam o fato.',
   confianca_media: 'Duas fontes independentes, ou uma fonte forte, confirmam o fato.',
@@ -29,7 +27,7 @@ export const GLOSSARIO = {
   nao_confirmado: 'Versão de uma das partes que ninguém de fora confirmou ainda.',
   fonte_primaria: 'Documento da própria origem: lei, comunicado oficial ou dado de mercado.',
   pergunta_chave: 'A pergunta que derruba esta leitura; o INFO responde quando a data vencer.',
-  gatilho: 'Fato ou preço da tabela de critérios que faz um nível subir.',
+  gatilho: 'Fato ou preço que cumpre a tabela de critérios e faz o alerta subir.',
   proximo_sinal: 'O que faria o nível deste domínio mudar.',
   excecao: 'Fato fora da tabela, tratado como equivalente a este nível.',
   alivio: 'Acabou o que sustentava o nível alto, por isso ele desce um degrau.',
@@ -47,6 +45,7 @@ export const GLOSSARIO = {
   radar: 'Notícias menores do dia, em poucas linhas.',
   continuacao: 'Esta notícia continua uma história de edição anterior.',
   resposta: 'Resposta a uma pergunta-chave cuja data já venceu.',
+  boa_noticia: 'Fato consumado que melhora a vida das pessoas ou reduz um risco.',
   ator_global: 'Um dos grandes atores globais que o sistema acompanha: governos, instituições e empresas.',
 };
 
@@ -114,7 +113,7 @@ export const T = {
   // avisos
   avisoExemplo: 'Edição de exemplo: dados fictícios. Nada aqui aconteceu.',
   avisoFalha: (data) => `A rotina de ${data} não conseguiu fechar a edição.`,
-  avisoFalhaNiveis: (data) => `Os níveis abaixo repetem os de ${data}.`,
+  avisoFalhaNiveis: (data) => `Os níveis repetem os de ${data}.`,
   avisoFalhaSemBase: 'Ainda não houve edição: os níveis ficam em 1.',
   verUltima: (data) => `Ler a última edição, de ${data}`,
   avisoAtrasadaUma: (data) => `A edição de ${data} ainda não chegou.`,
@@ -126,7 +125,10 @@ export const T = {
   avisoArquivo: (data) => `Esta é a edição de ${data}, guardada no`,
   noArquivo: 'arquivo',
   irParaHoje: 'Ir para a mais recente',
-  avisoCorrigida: 'Houve correção a esta edição depois que ela saiu:',
+  // "Houve correção a esta edição depois que ela saiu:", com "correção" explicada no toque
+  avisoCorrigidaAntes: 'Houve',
+  avisoCorrigida: 'correção',
+  avisoCorrigidaDepois: 'a esta edição depois que ela saiu:',
   avisoErrata: (n) => (n === 1
     ? 'Esta edição corrige 1 ponto de edição anterior.'
     : `Esta edição corrige ${n} pontos de edições anteriores.`),
@@ -135,8 +137,6 @@ export const T = {
   carregarNova: 'Abrir a edição nova',
 
   // seções
-  secaoNivel: 'O nível de hoje',
-  secaoNivelOutroDia: 'O nível neste dia',
   secaoDominios: 'Os domínios',
   secaoIndicadores: 'Indicadores',
   secaoPrincipais: 'As principais',
@@ -147,22 +147,15 @@ export const T = {
 
   // nível
   rotuloNivel: 'Nível de alerta',
-  antes: (n, rotulo, data) => `Antes: ${n} ${rotulo}, em ${data}.`,
-  mudouDesde: (data) => `Desde ${data}:`,
-  nadaMudou: (data) => `Desde ${data}, nenhum domínio mudou de nível.`,
   motivo: 'Por quê',
-  niveisRepetidos: (data) => `Níveis repetidos de ${data}.`,
 
   // domínios
   era: (n) => `era ${n}`,
-  semPrecoDe: 'sem dado de preço de:',
+  semPrecoDe: 'sem preço de',
   leitura: 'Como chega ao Brasil',
-  gatilhosDeHoje: 'Gatilhos desta edição',
-  nenhumGatilho: 'Nenhum gatilho nesta edição.',
+  oQuePesou: 'O que pesou',
   mantidoDesde: (data) => `mantido desde ${data}`,
-  nesteNivelDesde: (data) => `Neste nível desde ${data}.`,
   proximoSinal: 'Próximo sinal',
-  gatilhoNivel: (n) => `nível ${n}`,
   excecao: 'exceção',
   alivio: 'alívio',
   verNoticia: (n) => `ver a notícia ${n}`,
@@ -174,11 +167,12 @@ export const T = {
   deData: (data) => `de ${data}`,
   noDia: 'no dia',
   emSeteDias: 'em 7 dias',
+  seteDias: '7 dias',
   fonte: 'Fonte:',
   fontePrevista: 'Fonte prevista:',
   nenhumPreco: 'Os preços não foram medidos nesta edição.',
   quaisFaltaram: 'Quais faltaram',
-  gatilhoDePreco: 'gatilho',
+  gatilhoDePreco: 'pesou no alerta',
   nenhumIndicador: 'Nenhum indicador nesta edição.',
 
   // principais e radar
@@ -194,9 +188,11 @@ export const T = {
   publicadaEm: (data) => `publicada em ${data}`,
   continuacaoDe: (data) => `continuação de ${data}`,
   conflitoRotulo: 'conflito de interesse',
+  boaNoticia: 'boa notícia',
+  pesaEm: 'Pesa em:',
   conflitoAviso: `Aviso: o INFO é escrito por IA (${AUTORIA.modelo}, da ${AUTORIA.empresa}). Empresas de IA podem ser parte ou concorrentes nesta notícia. Por isso a confiança não passa de média.`,
   semPrincipais: 'Nenhuma notícia principal nesta edição.',
-  semItens: 'Sem notícias: a rotina não fechou a edição deste dia.',
+  semItens: 'Sem notícias neste dia.',
   radarVazio: 'Nenhum item no radar nesta edição.',
   abreEmNovaAba: '(abre em nova aba)',
 
@@ -206,7 +202,7 @@ export const T = {
   restoDaEdicao: 'O que vigiar, o radar e como a edição foi feita.',
 
   // o que vigiar
-  sinaisPorDominio: 'Os sinais que mudariam o nível',
+  sinaisPorDominio: 'Sinais a acompanhar',
   perguntasDoDia: 'As perguntas das notícias',
   perguntaDaNoticia: (n) => `Notícia ${n}`,
   respostas: 'Perguntas antigas que venceram',

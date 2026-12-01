@@ -139,6 +139,7 @@ test('textos fixos: nenhum com exclamação nem palavra de pânico', () => {
 const PALETA = {
   '#05060B': 'vazio', '#0C0E18': 'superfície', '#131628': 'superfície alta', '#1E2238': 'linha', '#E6E8F0': 'texto',
   '#8A90A6': 'apagado', '#9DA9FF': 'portal', '#3ECF8E': 'feito', '#E3AA52': 'A', '#74ADF5': 'B', '#F2705F': 'S',
+  '#209774': 'verde LOOMB', // a cor da marca desde 10/11/2026 (Estética): a luz da página
 };
 // Fora da tela: papel (impressão) e o modo de contraste alto do sistema.
 const FORA_DA_TELA = ['#fff', '#111', '#999', '#444', '#B3B8C8', '#3A4060'];
@@ -167,7 +168,7 @@ function contraste(a, b) {
 
 test('contraste: texto de 4,5 para 1 ou mais; cor de nível de 3 para 1 ou mais, nos três fundos', () => {
   for (const fundo of ['#05060B', '#0C0E18', '#131628']) {
-    for (const texto of ['#E6E8F0', '#8A90A6', '#9DA9FF']) {
+    for (const texto of ['#E6E8F0', '#8A90A6', '#9DA9FF', '#209774']) {
       assert.ok(contraste(texto, fundo) >= 4.5, `${texto} sobre ${fundo}: ${contraste(texto, fundo).toFixed(2)}`);
     }
     for (const nivel of ['#3ECF8E', '#74ADF5', '#E3AA52', '#F2705F']) {
@@ -176,12 +177,77 @@ test('contraste: texto de 4,5 para 1 ou mais; cor de nível de 3 para 1 ou mais,
   }
 });
 
-test('estilo: quem pede menos movimento não vê movimento nenhum', () => {
-  assert.match(CSS, /@media \(prefers-reduced-motion: reduce\) \{\s*\*, \*::before, \*::after \{ transition: none !important; animation: none !important;/);
-  assert.ok(!/@keyframes/.test(CSS), 'nenhuma animação');
-  const transicoes = [...CSS.matchAll(/transition: ([^;]+);/g)].map((m) => m[1]);
-  for (const t of transicoes) {
-    if (t.startsWith('none')) continue;
-    assert.match(t, /^(box-shadow|padding|, | |0\.2s|ease)+$/, `movimento além do anel do portal: ${t}`);
+/** O bloco `@media (...) { ... }` que começa em `abertura`, com as chaves casadas. */
+function blocoDe(css, abertura) {
+  const inicio = css.indexOf(abertura);
+  if (inicio < 0) return null;
+  let fundo = 0;
+  for (let i = css.indexOf('{', inicio); i < css.length; i++) {
+    if (css[i] === '{') fundo++;
+    if (css[i] === '}' && --fundo === 0) return { inicio, fim: i + 1, texto: css.slice(inicio, i + 1) };
+  }
+  return null;
+}
+
+test('movimento: só para quem não pediu menos movimento, curto, e nada pisca', () => {
+  const css = CSS.replace(/\/\*[\s\S]*?\*\//g, '');
+  // quem pede menos movimento não vê nenhum
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\) \{\s*\*, \*::before, \*::after \{ transition: none !important; animation: none !important;/);
+  // tudo que se mexe mora num bloco só
+  const bloco = blocoDe(css, '@media (prefers-reduced-motion: no-preference)');
+  assert.ok(bloco, 'falta o bloco do movimento');
+  const reduz = blocoDe(css, '@media (prefers-reduced-motion: reduce)');
+  const papel = blocoDe(css, '@media print');
+  let fora = css.slice(0, bloco.inicio) + css.slice(bloco.fim);
+  for (const b of [reduz, papel]) fora = fora.replace(b.texto, '');
+  assert.ok(!/\b(animation|transition)(-[a-z-]+)?\s*:/.test(fora), 'animação ou transição fora do bloco do movimento');
+  // transições: só de cor, sombra e da setinha, em até 0,3 s
+  for (const m of bloco.texto.matchAll(/transition: ([^;]+);/g)) {
+    for (const parte of m[1].split(',').map((x) => x.trim())) {
+      assert.match(parte, /^(border-color|box-shadow|background-color|text-decoration-color|transform) 0\.(1|2|25|3)s ease$/, `transição: ${parte}`);
+    }
+  }
+  // animações: uma vez e em até 1,2 s; a única que continua é a aurora, devagar (10 s ou mais)
+  const animacoes = [...bloco.texto.matchAll(/animation: ([^;]+);/g)].map((m) => m[1]).filter((a) => a !== 'none');
+  assert.ok(animacoes.length >= 3);
+  const nomes = new Set([...css.matchAll(/@keyframes ([a-z]+)/g)].map((m) => m[1]));
+  for (const a of animacoes) {
+    const [nome, duracao] = a.split(' ');
+    assert.ok(nomes.has(nome), `animação sem desenho: ${nome}`);
+    if (nome === 'entra') { // ligada à rolagem: não tem relógio, anda com o dedo
+      assert.equal(a, 'entra linear both');
+      continue;
+    }
+    const segundos = Number(duracao.replace('s', ''));
+    if (a.includes('infinite')) {
+      assert.equal(nome, 'respira', `só a aurora continua: ${a}`);
+      assert.ok(segundos >= 10, 'a aurora respira devagar');
+    } else {
+      assert.ok(segundos <= 1.2, `animação longa: ${a}`);
+    }
+  }
+  // a animação da rolagem só existe onde o navegador sabe ligá-la à rolagem, e parte de meia-luz
+  const rolagem = blocoDe(bloco.texto, '@supports (animation-timeline: view())');
+  assert.ok(rolagem && rolagem.texto.includes('animation-timeline: view();'));
+  assert.equal(css.split('animation-timeline').length - 1, 2, 'a rolagem só anima dentro do @supports');
+  // nenhum cartão que abre (notícia, domínio, radar) entra nela: ao crescer, voltaria a esmaecer no meio da leitura
+  const alvos = rolagem.texto.slice(rolagem.texto.indexOf('{') + 1, rolagem.texto.indexOf('animation:')).trim();
+  assert.equal(alvos, '.ind, .linha-edicao, .escala__nivel {');
+  // e parte de bastante luz: o texto de apoio, o mais fraco da ficha, continua acima de 3 para 1 sobre o cartão
+  const de = Number(css.match(/@keyframes entra \{\s*from \{ opacity: ([\d.]+);/)[1]);
+  assert.ok(de >= 0.6, `a ficha entra com ${de} de luz`);
+  for (const fundo of ['#0C0E18', '#131628']) {
+    const mistura = '#' + [1, 3, 5].map((i) => Math.round(parseInt('#8A90A6'.slice(i, i + 2), 16) * de + parseInt(fundo.slice(i, i + 2), 16) * (1 - de)).toString(16).padStart(2, '0')).join('');
+    assert.ok(contraste(mistura, fundo) >= 3, `texto de apoio a ${de} sobre ${fundo}: ${contraste(mistura, fundo).toFixed(2)}`);
+  }
+  // espaço entre peças de linha flexível é margem: o Safari 14.0 não desenha `gap` em flex
+  for (const m of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    if (/display: (inline-)?flex/.test(m[2])) assert.ok(!/(^|[\s;])(column-|row-)?gap:/.test(m[2]), `gap em flex: ${m[1].trim()}`);
+  }
+  // o sublinhado do termo vai em partes, que o Safari antigo entende
+  assert.ok(!/text-decoration: underline (dotted|dashed|solid)/.test(css));
+  // nenhum desenho pisca: opacidade só sobe até 1, e ninguém gira
+  for (const m of css.matchAll(/@keyframes ([a-z]+) \{([\s\S]*?)\n\}/g)) {
+    assert.ok(!/rotate|hue-rotate|blink/.test(m[2]), `${m[1]} gira ou pisca`);
   }
 });

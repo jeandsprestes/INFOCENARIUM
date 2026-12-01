@@ -216,6 +216,44 @@ export function resumoSemMarca(e) {
   return t.trim();
 }
 
+/** Uma manchete tem no máximo este tanto de tópicos; resumo com mais pedaços fica inteiro, numa frase só. */
+export const MAXIMO_DE_TOPICOS = 5;
+
+/** Parêntese, colchete ou aspa que abre e não fecha no mesmo pedaço: sinal de que o corte caiu no meio de uma frase. */
+function semPar(texto) {
+  let fundo = 0;
+  for (const letra of texto) {
+    if (letra === '(' || letra === '[') fundo++;
+    if (letra === ')' || letra === ']') fundo--;
+    if (fundo < 0) return true;
+  }
+  if (fundo !== 0) return true;
+  if ((texto.match(/"/g) ?? []).length % 2) return true;
+  return (texto.match(/“/g) ?? []).length !== (texto.match(/”/g) ?? []).length;
+}
+
+/** Maiúscula no começo, só quando a primeira palavra é toda minúscula: "a COP31" sobe, "xAI" e "iPhone" ficam. */
+function comInicialMaiuscula(texto) {
+  const primeira = /^[^\s,.:;!?()]+/.exec(texto)?.[0] ?? '';
+  if (!/^[a-zà-öø-ÿ]+$/.test(primeira)) return texto;
+  return texto[0].toLocaleUpperCase('pt-BR') + texto.slice(1);
+}
+
+/**
+ * A manchete em tópicos: o resumo do dia, que a rotina escreve numa frase com os assuntos separados
+ * por ponto e vírgula, vira uma lista curta. Cada tópico começa com maiúscula e perde o ponto final.
+ * Fica como está, num tópico só, o resumo sem ponto e vírgula, com pedaço vazio, com mais pedaços que
+ * o máximo, ou com ponto e vírgula dentro de parênteses ou de aspas (o corte cairia no meio da frase).
+ */
+export function topicosDoResumo(texto) {
+  if (!ehTexto(texto)) return [];
+  const inteiro = texto.trim();
+  const partes = inteiro.split(';').map((p) => p.trim().replace(/\.$/, ''));
+  if (partes.length < 2 || partes.length > MAXIMO_DE_TOPICOS) return [inteiro];
+  if (partes.some((p) => p.length < 3 || semPar(p))) return [inteiro];
+  return partes.map(comInicialMaiuscula);
+}
+
 /** A edição que a página Hoje mostra: a mais nova que não é de exemplo; só havendo exemplo, ele. */
 export function maisRecente(indice) {
   const todas = entradas(indice);
@@ -251,18 +289,6 @@ export function caminhoDaEdicao(entrada, extensao = 'json') {
   return ehData(entrada?.data) ? certo : null;
 }
 
-/** Os níveis dos domínios que mudaram desde a edição anterior: [{id, de, para}]. */
-export function mudancasDeNivel(edicao, anterior) {
-  const antes = ehObjeto(anterior?.niveis) ? anterior.niveis : null;
-  if (!antes) return [];
-  const saida = [];
-  for (const d of lista(edicao?.alerta?.dominios)) {
-    if (!ehObjeto(d) || !nivelValido(d.nivel) || !nivelValido(antes[d.id])) continue;
-    if (antes[d.id] !== d.nivel) saida.push({ id: d.id, de: antes[d.id], para: d.nivel });
-  }
-  return saida;
-}
-
 /** Entradas do histórico: os `dias` corridos que terminam em `ate`, sem exemplo, da mais velha à mais nova. */
 export function historico(indice, ate, dias = DIAS_DE_HISTORICO) {
   if (!ehData(ate)) return [];
@@ -294,12 +320,6 @@ export function diaCalmo(edicao, limite = NIVEL_DIA_CALMO) {
   if (!ehObjeto(edicao) || ehFalha(edicao)) return false;
   const n = edicao.alerta?.nivel;
   return nivelValido(n) && n <= limite;
-}
-
-/** "energia.2" → 2. */
-export function nivelDoCriterio(criterio) {
-  const m = /^[a-z_]+\.([1-5])$/.exec(typeof criterio === 'string' ? criterio : '');
-  return m ? Number(m[1]) : null;
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -401,6 +421,16 @@ export function formataVariacao(p) {
 export function sentidoDaVariacao(p) {
   if (typeof p !== 'number' || !Number.isFinite(p) || Math.abs(p) < 0.05) return 'igual';
   return p > 0 ? 'sobe' : 'desce';
+}
+
+/** A variação que enche o fio do indicador até a ponta, em pontos percentuais: o limiar mais alto da tabela. */
+export const VARIACAO_DO_FIO_CHEIO = 10;
+
+/** O tamanho do fio da variação, de 0 a 10: 1 passo por ponto percentual, até VARIACAO_DO_FIO_CHEIO. */
+export function passoDaVariacao(p) {
+  if (typeof p !== 'number' || !Number.isFinite(p)) return 0;
+  const passo = Math.ceil((Math.abs(p) / VARIACAO_DO_FIO_CHEIO) * 10 - 1e-9);
+  return Math.max(0, Math.min(10, sentidoDaVariacao(p) === 'igual' ? 0 : passo));
 }
 
 /** Casas decimais do indicador no catálogo; sem catálogo, 2. */

@@ -102,7 +102,7 @@ test('o limite do dia calmo é uma constante só: com 2, a edição de nível 2 
 test('dia tenso: manchete é o resumo; tudo à vista, sem botão', () => {
   const d = dados();
   const v = diaTenso();
-  assert.equal(textoDe(porId(v, 'manchete')), d.ed.tensa.resumo);
+  assert.equal(textoDe(porId(v, 'manchete')), d.ed.tensa.resumo.replace(/^\[EXEMPLO\] /, ''));
   assert.equal(um(v, (n) => n.attrs['data-acao'] === 'edicao-inteira'), null);
   for (const id of ['nivel', 'dominios', 'indicadores', 'principais', 'vigiar', 'radar', 'errata', 'bastidores']) {
     assert.ok(porId(v, id), `falta a seção ${id}`);
@@ -110,35 +110,80 @@ test('dia tenso: manchete é o resumo; tudo à vista, sem botão', () => {
   assert.equal(todos(v, (n) => n.attrs.hidden === true && n.attrs.class !== 'termo__explica').length, 0);
 });
 
-test('dia tenso: o nível, o que mudou desde a anterior e o motivo', () => {
+test('o nível aparece uma vez só, no alto: número, nome, medidor e tendência', () => {
   const v = diaTenso();
   const nivel = porId(v, 'nivel');
+  assert.ok(dentroDe(porClasse(v, 'capa')[0], nivel), 'o nível mora na capa, antes da manchete');
   assert.equal(textoDe(porClasse(nivel, 'nivel__num')[0]), '3');
-  assert.ok(textoDe(nivel).includes('TENSÃO'));
-  assert.ok(textoDe(nivel).includes('subindo'));
-  assert.ok(textoDe(nivel).includes('Antes: 1 ROTINA, em 24/11.'));
-  assert.ok(textoDe(nivel).includes('Desde 24/11: energia, de 1 para 3; câmbio, de 1 para 2; cadeias de suprimento, de 1 para 2; risco de conflito, de 1 para 3; Cyber/IA, de 1 para 2.'));
-  assert.ok(textoDe(nivel).includes('Por quê'));
+  // o rótulo dá nome à região e não é título: o primeiro título da página é a manchete
+  assert.equal(textoDe(porId(nivel, 't-nivel')), 'Nível de alerta');
+  assert.equal(porId(nivel, 't-nivel').tag, 'p');
+  assert.equal(nivel.attrs['aria-labelledby'], 't-nivel');
+  assert.equal(todos(v, (n) => /^h[1-6]$/.test(n.tag))[0].attrs.id, 'manchete');
+  assert.equal(textoDe(porClasse(nivel, 'alerta__linha')[0]), '3 Nível 3 de 5, TENSÃO subindo');
+  // nome e tendência moram na mesma linha: a explicação de cada um abre embaixo dela, e não dentro de uma pílula
+  const cabeca = porClasse(nivel, 'alerta__cabeca')[0];
+  assert.deepEqual(termosDe(cabeca).map((t) => t.termo), ['TENSÃO', 'subindo']);
+  assert.equal(porClasse(nivel, 'medidor__seg--aceso').length, 3);
+  // o nome do nível geral não se repete pela página: só o título da aba e a capa o dizem
+  assert.equal(textoDe(v).split('TENSÃO').length - 1, 1 + 2, 'uma vez no alto e uma em cada domínio de nível 3');
+  assert.equal(porClasse(v, 'so-leitor').filter((n) => textoDe(n).includes('TENSÃO')).length, 2, 'nos domínios, o nome é só para o leitor de tela');
+  // a página não explica a conta: nada de "antes", "desde" nem "de 1 para 3"
+  const t = textoDe(v);
+  for (const conta of ['Antes:', 'Desde 24/11', 'de 1 para 3', 'Neste nível desde', 'nível geral', 'sem comparação']) {
+    assert.ok(!t.includes(conta), `a página ainda explica a conta: "${conta}"`);
+  }
 });
 
-test('dia tenso: domínios acima de 1 vêm abertos; os calmos, fechados', () => {
+test('o porquê do nível fica com os domínios, numa frase da rotina', () => {
+  const d = dados();
+  const dominios = porId(diaTenso(), 'dominios');
+  assert.equal(textoDe(porClasse(dominios, 'motivo')[0]), `Por quê ${d.ed.tensa.alerta.motivo}`);
+  assert.ok(termosDe(dominios).some((t) => t.termo === 'Os domínios' && t.explica === GLOSSARIO.dominios));
+});
+
+test('a ordem é a do leitor: capa com o nível, manchete, avisos, notícias, painel e o resto', () => {
   const v = diaTenso();
-  const abertos = porClasse(porId(v, 'dominios'), 'dominio').map((li) => [li.attrs.id, !!um(li, (n) => n.tag === 'details').attrs.open]);
-  assert.deepEqual(abertos, [['dominio-energia', true], ['dominio-alimentos', false], ['dominio-cambio', true],
-    ['dominio-suprimentos', true], ['dominio-conflito', true], ['dominio-cyber_ia', true]]);
-  // Cyber/IA: nome, explicação da régua, gatilho que leva à notícia de IA
+  assert.deepEqual(v.filhos.map((n) => String(n.attrs.class).split(' ')[0]), ['capa', 'manchete', 'avisos', 'edicao__corpo', 'pe-edicao']);
+  const corpo = porClasse(v, 'edicao__corpo')[0];
+  assert.deepEqual(corpo.filhos.map((n) => n.attrs.class), ['edicao__noticias', 'edicao__painel', 'edicao__resto']);
+  const ids = (no) => todos(no, (n) => n.tag === 'section').map((n) => n.attrs.id);
+  assert.deepEqual(ids(corpo.filhos[0]), ['principais']);
+  assert.deepEqual(ids(corpo.filhos[1]), ['dominios', 'indicadores']);
+  assert.deepEqual(ids(corpo.filhos[2]), ['vigiar', 'radar', 'errata', 'bastidores']);
+});
+
+test('domínios: uma luz com o número por linha, fechados; o toque abre o que pesou e o próximo sinal', () => {
+  const v = diaTenso();
+  const linhas = porClasse(porId(v, 'dominios'), 'dominio');
+  assert.deepEqual(linhas.map((li) => [li.attrs.id, li.attrs.class, !!um(li, (n) => n.tag === 'details').attrs.open]), [
+    ['dominio-energia', 'dominio dominio--n3', false], ['dominio-alimentos', 'dominio dominio--n1', false],
+    ['dominio-cambio', 'dominio dominio--n2', false], ['dominio-suprimentos', 'dominio dominio--n2', false],
+    ['dominio-conflito', 'dominio dominio--n3', false], ['dominio-cyber_ia', 'dominio dominio--n2', false]]);
+  // a linha fechada: a luz, o nome e de onde o nível veio; nada clicável dentro dela
+  const resumo = um(linhas[0], (n) => n.tag === 'summary');
+  assert.equal(textoDe(resumo), 'Nível 3 de 5, TENSÃO: Energia era 1');
+  assert.equal(textoDe(porClasse(resumo, 'dominio__luz')[0]).replace(/\D/g, ''), '35');
+  assert.equal(todos(resumo, (n) => n.tag === 'button' || n.tag === 'a').length, 0);
+  assert.equal(porClasse(resumo, 'medidor').length, 0, 'o medidor fica só no alto');
+  assert.equal(textoDe(um(linhas[1], (n) => n.tag === 'summary')), 'Nível 1 de 5, ROTINA: Alimentos');
+  // Cyber/IA: nome, explicação da régua, o que pesou leva à notícia de IA
   const cyber = porId(v, 'dominio-cyber_ia');
-  assert.ok(textoDe(cyber).startsWith('Cyber/IA'));
+  assert.ok(textoDe(cyber).includes('Cyber/IA'));
   assert.ok(textoDe(cyber).includes('Ataques hackers, vazamentos, panes de sistemas'));
   assert.ok(todos(cyber, (n) => n.tag === 'a' && /#\/edicao\/2026-11-26\/[pr]\d/.test(n.attrs.href)).length >= 1);
   const energia = porId(v, 'dominio-energia');
-  assert.ok(textoDe(energia).includes('era 1'));
+  assert.ok(termosDe(energia).some((t) => t.termo === 'O que pesou' && t.explica === GLOSSARIO.gatilho));
   assert.ok(textoDe(energia).includes('ver o indicador Petróleo Brent'));
   assert.ok(textoDe(energia).includes('ver a notícia 1'));
+  assert.ok(!/nível \d/i.test(textoDe(porClasse(energia, 'gatilhos')[0]).replace(/Texto fictício\.[^.]*\./g, '')), 'o gatilho não leva etiqueta de nível');
   const suprimentos = porId(v, 'dominio-suprimentos');
   assert.ok(termosDe(suprimentos).some((t) => t.termo === 'exceção'));
+  // domínio calmo: sem "o que pesou"; a falta de preço fica numa nota, dentro da dobra
   const alimentos = porId(v, 'dominio-alimentos');
-  assert.ok(textoDe(alimentos).includes('sem dado de preço de: Milho'));
+  assert.ok(!textoDe(alimentos).includes('O que pesou'));
+  assert.equal(textoDe(porClasse(alimentos, 'dominio__notas')[0]), 'sem preço de Milho');
+  assert.ok(termosDe(alimentos).some((t) => t.termo === 'sem preço de' && t.explica === GLOSSARIO.sem_preco));
 });
 
 test('dia tenso: fichas de indicador com número brasileiro, variação e fonte', () => {
@@ -147,11 +192,38 @@ test('dia tenso: fichas de indicador com número brasileiro, variação e fonte'
   assert.match(textoDe(brent), /78,40 US\$ por barril/);
   assert.match(textoDe(brent), /\+1,3% no dia/);
   assert.match(textoDe(brent), /\+6,1% em 7 dias/);
-  assert.ok(termosDe(brent).some((t) => t.termo === 'gatilho'));
+  assert.ok(termosDe(brent).some((t) => t.termo === 'pesou no alerta' && t.explica === GLOSSARIO.gatilho));
   const gas = porId(v, 'indicador-gas_natural');
   assert.ok(textoDe(gas).includes('sem dado'));
   assert.ok(textoDe(gas).includes('Fonte prevista:'));
   assert.equal(todos(gas, (n) => n.tag === 'a').length, 0, 'sem dado, a fonte prevista não vira link');
+});
+
+test('fichas: a luz diz o sentido do dia, e o fio desenha a variação de 7 dias', () => {
+  const v = diaTenso();
+  const classe = (id) => porId(v, `indicador-${id}`).attrs.class;
+  assert.equal(classe('brent'), 'ind ind--sobe ind--pesou', 'subiu no dia e pesou no alerta');
+  assert.equal(classe('milho'), 'ind ind--desce');
+  assert.equal(classe('gas_natural'), 'ind ind--sem-dado');
+  const fio = (id) => porClasse(porId(v, `indicador-${id}`), 'ind__fio')[0];
+  assert.equal(fio('brent').attrs.class, 'ind__fio ind__fio--sobe ind__fio--p7', '+6,1% em 7 dias: 7 passos de 10');
+  assert.equal(fio('frete_seco').attrs.class, 'ind__fio ind__fio--desce ind__fio--p4', '−3,8% em 7 dias');
+  // a luz do alto é a do dia e o fio é o dos 7 dias: o fio diz o prazo ao lado
+  const prazo = porClasse(porId(v, 'indicador-brent'), 'ind__prazo')[0];
+  assert.equal(textoDe(prazo), '7 dias');
+  assert.equal(prazo.attrs['aria-hidden'], 'true', 'o fio repete o número escrito: o leitor de tela não o lê');
+  assert.ok(dentroDe(prazo, fio('brent')));
+  assert.equal(fio('milho'), undefined, 'sem variação de 7 dias, sem fio');
+  assert.equal(fio('gas_natural'), undefined);
+  // a seta leva a cor do sentido; o número fica na cor do texto
+  const itens = porClasse(porId(v, 'indicador-ouro'), 'ind__var-item').map((n) => n.attrs.class);
+  assert.deepEqual(itens, ['ind__var-item ind__var-item--desce', 'ind__var-item ind__var-item--sobe']);
+  // a linha de baixo junta só o que existe, sem separador sobrando
+  assert.equal(textoDe(porClasse(porId(v, 'indicador-brent'), 'ind__meta')[0]), 'Energia · pesou no alerta');
+  const d = dados();
+  delete d.ed.tensa.indicadores[0].dominio;
+  const semDominio = vistaEdicao(contextoDe(d.ed.tensa, { d }));
+  assert.equal(textoDe(porClasse(porId(semDominio, 'indicador-brent'), 'ind__meta')[0]), 'pesou no alerta');
 });
 
 test('fichas: a vírgula do número grande cola nos algarismos, e "(31,1 g)" não quebra no meio', () => {
@@ -170,28 +242,63 @@ test('separador " · ": espaço fixo antes do ponto, para ele nunca abrir a linh
   for (const sep of seps) assert.equal(sep.filhos.join(''), '\u00A0· ');
 });
 
-test('manchete: diminui com o resumo comprido; a da edição de exemplo não repete "[EXEMPLO]"', () => {
+test('manchete em tópicos: o resumo com ponto e vírgula vira uma lista, num título só', () => {
   const d = dados();
   const real = vistaEdicao(contextoDe(d.ed.real, { d, indice: indiceAte(d.indice, '2026-11-23'), agora: brasilia('2026-11-23', 22, 0) }));
-  assert.ok(d.ed.real.resumo.length > 160);
-  assert.equal(porId(real, 'manchete').attrs.class, 'manchete manchete--muito-longa');
+  const h1 = porId(real, 'manchete');
+  assert.equal(h1.tag, 'h1');
+  assert.equal(h1.attrs.class, 'manchete manchete--topicos');
+  assert.deepEqual(porClasse(h1, 'topico__texto').map(textoDe), [
+    'De 21 a 23/11: petroleiros atingidos em Ormuz, ataque do Irã ao Bahrein e nova sanção dos Estados Unidos ao Irã',
+    'A COP31 acabou sem acordo sobre combustíveis fósseis',
+    'A Nvidia trouxe Jensen Huang de volta']);
+  // cada tópico tem a sua luz, e não um número: os números da página são os das notícias, logo abaixo
+  const luzes = porClasse(h1, 'topico__luz');
+  assert.equal(luzes.length, 3);
+  for (const n of luzes) assert.equal(n.attrs['aria-hidden'], 'true');
+  assert.ok(!/\d\d/.test(textoDe(h1).replace('21 a 23/11', '').replace('COP31', '')), 'sem "01, 02, 03" na manchete');
+  assert.deepEqual(porClasse(real, 'noticia__num').map(textoDe), ['01']);
+  // o leitor de tela ouve uma frase: os tópicos com "; " entre eles e ponto no fim
+  const ouvido = todos(h1, (n) => n.attrs['aria-hidden'] !== 'true' && n.filhos.every((f) => typeof f === 'string')).map((n) => n.filhos.join('')).join('');
+  assert.equal(ouvido, 'De 21 a 23/11: petroleiros atingidos em Ormuz, ataque do Irã ao Bahrein e nova sanção dos Estados Unidos ao Irã; '
+    + 'A COP31 acabou sem acordo sobre combustíveis fósseis; A Nvidia trouxe Jensen Huang de volta.');
+  assert.equal(todos(real, (n) => n.tag === 'h1').length, 1);
+});
+
+test('manchete de uma frase: diminui com o resumo comprido; a do dia calmo vem acesa; a de exemplo não repete "[EXEMPLO]"', () => {
+  const d = dados();
   assert.equal(porId(diaTenso(), 'manchete').attrs.class, 'manchete manchete--longa');
-  assert.equal(porId(diaCalmo(), 'manchete').attrs.class, 'manchete');
+  assert.equal(porId(diaCalmo(), 'manchete').attrs.class, 'manchete manchete--calma');
+  const comprida = { ...d.ed.tensa, resumo: 'Texto fictício de teste, sem ponto e vírgula, '.repeat(4).trim() };
+  assert.ok(comprida.resumo.length > 160);
+  assert.equal(porId(vistaEdicao(contextoDe(comprida, { d })), 'manchete').attrs.class, 'manchete manchete--muito-longa');
   const exemplo = vistaEdicao(contextoDe(d.ed.exemplo, { d }));
   assert.match(textoDe(porId(exemplo, 'manchete')), /^Edição fictícia: /);
 });
 
-test('dia tenso: notícia principal com fato à vista e o resto na dobra', () => {
+test('dia tenso: notícia principal com o fato e o "No Brasil" à vista, e o resto na dobra', () => {
+  const d = dados();
   const v = diaTenso();
   const p1 = porId(v, 'item-p1');
   assert.equal(p1.tag, 'article');
+  assert.equal(p1.attrs.class, 'noticia noticia--abre conf-alta', 'a primeira abre a página');
+  assert.equal(porId(v, 'item-p2').attrs.class, 'noticia conf-media');
   assert.ok(porClasse(p1, 'noticia__fato').length >= 1);
   const dobra = porClasse(p1, 'noticia__mais')[0];
   assert.equal(textoDe(um(dobra, (n) => n.tag === 'summary')), 'Ler a notícia inteira');
+  // "No Brasil" é o que a notícia muda para quem lê: fica fora da dobra, e não se repete dentro dela
+  const brasil = porClasse(p1, 'noticia__brasil');
+  assert.equal(brasil.length, 1);
+  assert.equal(textoDe(brasil[0]), `No Brasil ${d.ed.tensa.principais[0].no_brasil}`);
+  assert.equal(dentroDe(dobra, brasil[0]), false);
+  assert.equal(textoDe(p1).split(d.ed.tensa.principais[0].no_brasil).length - 1, 1);
+  assert.equal(porClasse(porId(v, 'item-p2'), 'noticia__brasil').length, 0, 'sem o campo, sem a caixa');
   const corpo = textoDe(dobra);
-  for (const parte of ['O que está realmente acontecendo', 'Na prática', 'No Brasil', 'O que vigiar nesta notícia', 'Fontes (']) {
+  for (const parte of ['Não confirmado', 'O que está realmente acontecendo', 'Na prática', 'O que vigiar nesta notícia', 'Fontes (', 'Pesa em: energia, risco de conflito']) {
     assert.ok(corpo.includes(parte), parte);
   }
+  // os domínios da notícia levam ao painel
+  assert.equal(todos(dobra, (n) => n.tag === 'a' && n.attrs.href === '#/edicao/2026-11-26/energia').length, 1);
   // a primeira pergunta é a pergunta-chave
   const perguntas = porClasse(dobra, 'pergunta');
   assert.ok(porClasse(perguntas[0], 'termo').length === 1);
@@ -234,6 +341,35 @@ test('"mantido desde" só quando o nível começou antes desta edição', () => 
   assert.ok(termosDe(porId(v2, 'dominio-cambio')).some((t) => t.termo === 'mantido desde 17/11'));
 });
 
+// ------------------------------------------------------------------ boa notícia
+
+test('boa notícia: o item que a rotina marca ganha a luz e a etiqueta; sem a marca, nada muda', () => {
+  const d = dados();
+  // nas edições de teste, a rotina marcou o r6 do dia tenso e a p3 do dia calmo
+  assert.deepEqual([...d.ed.tensa.principais, ...d.ed.tensa.radar].filter((i) => i.boa_noticia === true).map((i) => i.id), ['r6']);
+  const tensa = diaTenso();
+  assert.deepEqual(porClasse(tensa, 'noticia--boa').map((n) => um(n, (x) => /^titulo-/.test(String(x.attrs.id))).attrs.id), ['titulo-r6']);
+  // na linha do radar, a marca é texto (a linha inteira é o botão da dobra) e vem antes do título
+  const linha = um(porId(tensa, 'item-r6'), (n) => n.tag === 'summary');
+  assert.match(textoDe(linha), /^Geopolítica boa notícia País fictício assina acordo/);
+  assert.equal(todos(linha, (n) => n.tag === 'button').length, 0);
+  // aberta, a notícia explica a etiqueta no toque
+  assert.equal(termosDe(porId(tensa, 'item-r6')).find((t) => t.termo === 'boa notícia').explica, GLOSSARIO.boa_noticia);
+  // dia calmo: a linha da principal também
+  assert.match(textoDe(porClasse(porId(diaCalmo(), 'principais'), 'curtas__item')[2]), /^Geopolítica boa notícia Texto fictício de teste: porto do Báltico/);
+  // numa principal de dia tenso, o cartão acende e a etiqueta é termo explicado
+  const ed = d.ed.tensa;
+  ed.principais[2].boa_noticia = true;
+  ed.radar[4].boa_noticia = 'sim'; // só `true` vale
+  const v = vistaEdicao(contextoDe(ed, { d }));
+  assert.equal(porId(v, 'item-p3').attrs.class, 'noticia conf-alta noticia--boa');
+  assert.equal(termosDe(porId(v, 'item-p3')).find((t) => t.termo === 'boa notícia').explica, GLOSSARIO.boa_noticia);
+  assert.equal(porClasse(v, 'noticia--boa').length, 2);
+  // sem a marca, nada muda: a edição real de 23/11 não tem luz nenhuma
+  const real = vistaEdicao(contextoDe(d.ed.real, { d }));
+  assert.equal(porClasse(real, 'noticia--boa').length + porClasse(real, 'boa').length + porClasse(real, 'etiqueta--boa').length, 0);
+});
+
 // ------------------------------------------------------------------ CENARIUM fica de fora
 
 test('nada da análise de cenário: sem placar, sem ataques, sem vetores, sem eixo, sem players', () => {
@@ -270,13 +406,17 @@ test('falha: a faixa vermelha, a manchete, os níveis repetidos e o link para a 
   const faixas = porClasse(v, 'aviso--falta');
   assert.equal(faixas.length, 1);
   const faixa = textoDe(faixas[0]);
-  assert.ok(faixa.startsWith('A rotina de 25/11 não conseguiu fechar a edição. Texto fictício de teste: a coleta e a busca falharam.'));
+  // a faixa diz o motivo que a rotina deu, sem repetir o que a capa e a manchete já dizem
+  assert.deepEqual(todos(faixas[0], (n) => n.tag === 'p').map((n) => textoDe(n)),
+    ['Texto fictício de teste: a coleta e a busca falharam.', 'Os níveis repetem os de 24/11.', 'Ler a última edição, de 24/11']);
   assert.ok(!faixa.includes('Sem edição hoje.'), 'o começo repetido sai');
-  assert.ok(faixa.includes('Os níveis abaixo repetem os de 24/11.'));
+  assert.equal(textoDe(v).split('não conseguiu fechar').length - 1, 0);
+  assert.equal(textoDe(v).split('24/11').length - 1, 3, 'os níveis repetidos são ditos uma vez (mais o link e o portal da anterior)');
+  assert.ok(!textoDe(v).includes('abaixo'), 'o nível mora no alto: nada de "abaixo"');
   assert.ok(todos(faixas[0], (n) => n.tag === 'a' && n.attrs.href === '#/edicao/2026-11-24').length === 1);
   // sem notícias, a seção das principais diz por quê (e a frase não fica solta embaixo dos indicadores)
   assert.equal(textoDe(porClasse(porId(v, 'principais'), 'nota')[0]), T.semItens);
-  assert.ok(textoDe(porId(v, 'nivel')).includes('Níveis repetidos de 24/11.'));
+  assert.equal(textoDe(porClasse(porId(v, 'nivel'), 'alerta__linha')[0]), '1 Nível 1 de 5, ROTINA', 'sem edição, sem tendência');
   assert.ok(textoDe(porId(v, 'bastidores')).includes('a rotina parou antes de fechar'));
   assert.equal(tituloDaAba('edicao', d.ed.falha, d.regua), 'INFO · 25/11 · sem edição');
 });
@@ -335,6 +475,7 @@ test('edição de arquivo: aviso, link para a mais recente e aviso de correção
   assert.equal(arquivo.explica, GLOSSARIO.arquivo);
   assert.ok(todos(v, (n) => n.tag === 'a' && n.attrs.href === '#/').length >= 1);
   assert.ok(t.includes('Houve correção a esta edição depois que ela saiu: errata de 26/11.'));
+  assert.ok(termosDe(porClasse(v, 'avisos')[0]).some((x) => x.termo === 'correção' && x.explica === GLOSSARIO.corrigida));
   assert.ok(todos(v, (n) => n.tag === 'a' && n.attrs.href === '#/edicao/2026-11-26/errata').length === 1);
   assert.equal(porClasse(v, 'aviso--falta').length, 0, 'arquivo não é atraso');
   assert.equal(porClasse(v, 'capa__proxima').length, 0, 'edição de arquivo não diz quando sai a próxima');
@@ -350,7 +491,7 @@ test('edição real de 23/11: reduzida, preços sem medida numa linha só', () =
   assert.ok(textoDe(inds).includes('Os preços não foram medidos nesta edição.'));
   assert.equal(porClasse(inds, 'ind').length, 0, 'sem doze fichas vazias');
   assert.equal(todos(inds, (n) => n.tag === 'li').length, 12, 'a lista do que faltou');
-  assert.ok(textoDe(porId(v, 'nivel')).includes('sem comparação'), 'primeira edição: sem comparação');
+  assert.equal(porClasse(porId(v, 'nivel'), 'tendencia').length, 0, 'primeira edição: sem tendência, e sem explicar por quê');
   assert.match(textoDe(porClasse(v, 'capa__linha')[0]), /^Edição nº 1 · segunda-feira, 23\/11\/2026 · reduzida$/);
   assert.match(textoDe(porId(v, 'carimbo')), /^Fechou às 14h05 de 24\/11\./);
 });
@@ -399,8 +540,8 @@ test('vocabulário: os termos da lista do dono aparecem explicados onde são usa
   const termos = (nome) => new Set(termosDe(vistas[nome]).map((t) => t.termo));
   const tensa = termos('tensa');
   for (const t of ['Nível de alerta', 'TENSÃO', 'subindo', 'confiança alta', 'confiança média', 'não confirmado'.replace(/^./, 'N'),
-    'fonte primária', 'pergunta-chave', 'Gatilhos desta edição', 'O que é errata', 'conflito de interesse', 'completa',
-    'Próximo sinal']) {
+    'fonte primária', 'pergunta-chave', 'O que pesou', 'pesou no alerta', 'O que é errata', 'conflito de interesse', 'completa',
+    'Próximo sinal', 'Os domínios', 'Sinais a acompanhar']) {
     assert.ok(tensa.has(t), `dia tenso sem o termo "${t}"`);
   }
   assert.ok(termos('real').has('reduzida'));
@@ -414,6 +555,7 @@ test('vocabulário: os termos da lista do dono aparecem explicados onde são usa
   // cada domínio aberto mostra a explicação dele antes de tudo
   const energia = porId(vistas.tensa, 'dominio-energia');
   assert.equal(textoDe(porClasse(energia, 'dominio__explica')[0]), 'Petróleo, gás, combustíveis e eletricidade: preço e risco de falta.');
+  assert.equal(porClasse(energia, 'dominio__corpo')[0].filhos[0], porClasse(energia, 'dominio__explica')[0]);
 });
 
 /** Uma frase só: começa com maiúscula, termina em ponto e não tem outro fim de frase no meio. */
@@ -479,6 +621,36 @@ test('endereço ruim vindo da edição vira texto, nunca link', () => {
   const hrefs = todos(v, (n) => n.tag === 'a').map((a) => a.attrs.href);
   assert.ok(!hrefs.some((h) => /javascript:|usuario@/.test(h)));
   assert.ok(textoDe(porId(v, 'item-p1')).includes(ed.principais[0].fontes[0].titulo));
+});
+
+test('edição sem resumo da falha: a faixa diz que a rotina não fechou', () => {
+  const d = dados();
+  const ed = { ...d.ed.falha, resumo: 'Sem edição hoje.' };
+  const v = vistaEdicao(contextoDe(ed, { d, indice: indiceAte(d.indice, '2026-11-25'), agora: brasilia('2026-11-25', 21, 0) }));
+  assert.deepEqual(todos(porClasse(v, 'aviso--falta')[0], (n) => n.tag === 'p').map((n) => textoDe(n)).slice(0, 2),
+    ['A rotina de 25/11 não conseguiu fechar a edição.', 'Os níveis repetem os de 24/11.']);
+});
+
+test('títulos em escada: h1, h2 das seções, h3 e h4 só dentro de quem tem o degrau de cima', () => {
+  for (const [nome, v] of todasAsVistas()) {
+    const niveis = todos(v, (n) => /^h[1-6]$/.test(n.tag)).map((n) => Number(n.tag[1]));
+    assert.equal(niveis[0], 1, `${nome}: a página abre no h1`);
+    niveis.forEach((n, i) => assert.ok(i === 0 || n <= niveis[i - 1] + 1, `${nome}: pulo de h${niveis[i - 1]} para h${n}`));
+  }
+});
+
+test('peças tortas: nível fora de 1 a 5 não acende nada; domínio sem id fica de fora; principal sem id mantém as perguntas', () => {
+  const d = dados();
+  const ed = d.ed.tensa;
+  ed.alerta.nivel = 7;
+  ed.alerta.dominios.push({ nivel: 2 }, { id: 'tem espaço', nivel: 2 });
+  delete ed.principais[0].id;
+  const v = vistaEdicao(contextoDe(ed, { d }));
+  assert.equal(porClasse(porId(v, 'nivel'), 'medidor__seg--aceso').length, 0);
+  assert.equal(textoDe(porClasse(porId(v, 'nivel'), 'nivel__num')[0]), '—');
+  assert.equal(porClasse(porId(v, 'dominios'), 'dominio').length, 6);
+  assert.ok(!textoDe(v).includes('undefined'));
+  assert.ok(textoDe(porClasse(v, 'principais__item')[0]).includes('O que vigiar nesta notícia'));
 });
 
 test('edição torta não derruba a página: campos faltando ou de tipo errado', () => {

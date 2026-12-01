@@ -7,9 +7,9 @@ import {
   DIAS_DE_HISTORICO, DOMINIOS, NIVEL_DIA_CALMO, anteriorA, caminhoDaEdicao, casasDoIndicador, dataCurta, dataLonga,
   diaCalmo, diaDaSemana, ehData, ehExemplo, ehFalha, ehId, ehObjeto, ehTexto, entradas,
   explicacaoCurta, formataNumero, formataVariacao, historico, indicadoresComGatilho, lerDataHora,
-  lista, maisRecente, mesPorExtenso, mudancasDeNivel, nivelDoCriterio, nivelValido, noFuso,
-  numeroDaEdicao, proximaEdicao, resumoSemMarca, rotaDaEdicao, rotuloDoNivel, sentidoDaVariacao, siteDe,
-  somaDias, textoFechou, unidadeInteira, urlSegura, vizinhas, horaCurta,
+  lista, maisRecente, mesPorExtenso, nivelValido, noFuso, numeroDaEdicao, passoDaVariacao, proximaEdicao,
+  resumoSemMarca, rotaDaEdicao, rotuloDoNivel, sentidoDaVariacao, siteDe, somaDias, textoFechou,
+  topicosDoResumo, unidadeInteira, urlSegura, vizinhas, horaCurta,
 } from './nucleo.js';
 import {
   AUTORIA, DOMINIOS_RESERVA, GLOSSARIO, MARCA, NIVEIS_RESERVA, ROTULOS, T,
@@ -134,32 +134,20 @@ function nomeDoIndicador(edicao, catalogo, id) {
   return ehTexto(doCatalogo) ? doCatalogo : String(id);
 }
 
-function seloNivel(seq, regua, n, { comTermo = true } = {}) {
-  if (!nivelValido(n)) return h('span', { class: 'selo' }, '—');
-  const r = rotuloDoNivel(regua, n);
-  return h('span', { class: `selo selo--n${n}` },
-    icone(`nivel-${n}`, 'ic ic--nivel'),
-    so('Nível '),
-    h('span', { class: 'selo__num' }, String(n)),
-    so(' de 5,'),
-    ' ',
-    comTermo ? termo(seq, r, explicaNivel(regua, n), 'selo__rotulo') : h('span', { class: 'selo__rotulo' }, r));
-}
-
 function medidor(n) {
+  const aceso = nivelValido(n) ? n : 0; // nível torto não acende nada
   const segs = [];
   for (let i = 1; i <= 5; i++) {
-    segs.push(h('span', { class: i <= n ? 'medidor__seg medidor__seg--aceso' : 'medidor__seg' }));
+    segs.push(h('span', { class: i <= aceso ? 'medidor__seg medidor__seg--aceso' : 'medidor__seg' }));
   }
-  return h('span', { class: `medidor medidor--n${nivelValido(n) ? n : 0}`, 'aria-hidden': 'true' }, segs);
+  return h('span', { class: `medidor medidor--n${aceso}`, 'aria-hidden': 'true' }, segs);
 }
 
 const ICONE_TENDENCIA = { subindo: 'sobe', estavel: 'estavel', descendo: 'desce' };
 
-function tendencia(seq, valor, { semAnterior = false } = {}) {
-  if (semAnterior) return h('span', { class: 'tendencia' }, termo(seq, 'sem comparação', GLOSSARIO.tendencia_primeira));
+function tendencia(seq, valor) {
   if (!ICONE_TENDENCIA[valor]) return null;
-  return h('span', { class: 'tendencia' },
+  return h('span', { class: `tendencia tendencia--${valor}` },
     icone(ICONE_TENDENCIA[valor], 'ic ic--tendencia'),
     termo(seq, rotulo(ROTULOS.tendencia, valor), GLOSSARIO.tendencia));
 }
@@ -171,6 +159,16 @@ function etiquetaConfianca(seq, valor) {
 
 function etiquetaCategoria(valor) {
   return h('span', { class: 'categoria' }, rotulo(ROTULOS.categoria, valor));
+}
+
+/** Boa notícia: a marca que a rotina põe no item (`boa_noticia: true`). É a luz verde da página. */
+function ehBoa(item) {
+  return item?.boa_noticia === true;
+}
+
+function etiquetaBoa(seq) {
+  if (!seq) return h('span', { class: 'boa' }, T.boaNoticia);
+  return termo(seq, T.boaNoticia, GLOSSARIO.boa_noticia, 'etiqueta etiqueta--boa');
 }
 
 /** Um aviso de largura total. `tipo` "falta" é a faixa vermelha: só para edição que faltou. */
@@ -252,15 +250,11 @@ export function vistaEdicao(contexto) {
   const partesDoResto = [secaoVigiar(c), secaoRadar(c), secaoErrata(c), secaoBastidores(c)].filter(Boolean);
   const classe = ['edicao', c.calmo ? 'edicao--calma' : null, c.falha ? 'edicao--falha' : null,
     ehExemplo(ed) ? 'edicao--exemplo' : null].filter(Boolean).join(' ');
-  return h('article', { class: classe, 'aria-labelledby': 'manchete', 'data-edicao': ed.data },
-    capa(c),
-    manchete(c),
-    avisos(c),
-    blocoNivel(c),
-    secaoDominios(c),
-    secaoIndicadores(c),
-    c.falha ? secao('principais', T.secaoPrincipais, h('p', { class: 'nota' }, T.semItens)) : secaoPrincipais(c),
-    c.falha ? secaoBastidores(c) : c.calmo ? [
+  let resto;
+  if (c.falha) {
+    resto = secaoBastidores(c);
+  } else if (c.calmo) {
+    resto = [
       h('div', { class: 'inteira' },
         h('button', {
           type: 'button', class: 'botao botao--portal', 'data-acao': 'edicao-inteira',
@@ -269,7 +263,21 @@ export function vistaEdicao(contexto) {
         }, T.verEdicaoInteira),
         h('p', { class: 'inteira__nota' }, T.restoDaEdicao)),
       h('div', { class: 'edicao-inteira', id: 'edicao-inteira', hidden: true }, partesDoResto),
-    ] : partesDoResto,
+    ];
+  } else {
+    resto = partesDoResto;
+  }
+  // A ordem é a do leitor: o nível uma vez, no alto; a manchete; as notícias; depois o painel
+  // (domínios e indicadores) e o resto. No computador, o painel vira a coluna da direita.
+  return h('article', { class: classe, 'aria-labelledby': 'manchete', 'data-edicao': ed.data },
+    capa(c),
+    manchete(c),
+    avisos(c),
+    h('div', { class: 'edicao__corpo' },
+      h('div', { class: 'edicao__noticias' },
+        c.falha ? secao('principais', T.secaoPrincipais, h('p', { class: 'nota' }, T.semItens)) : secaoPrincipais(c)),
+      h('div', { class: 'edicao__painel' }, secaoDominios(c), secaoIndicadores(c)),
+      h('div', { class: 'edicao__resto' }, resto)),
     pe(c));
 }
 
@@ -286,15 +294,38 @@ function capa(c) {
     : null;
   const fechou = textoFechou(ed);
   return h('header', { class: 'capa' },
-    h('p', { class: 'capa__linha' },
-      h('span', { class: 'capa__numero' }, marca),
-      sep('capa__sep'),
-      ehData(ed.data) ? h('time', { class: 'capa__data', datetime: ed.data }, `${diaDaSemana(ed.data)}, ${dataLonga(ed.data)}`) : null,
-      estado ? [sep('capa__sep'), estado] : null),
-    h('p', { class: 'capa__carimbo', id: 'carimbo' },
-      fechou ? h('span', null, fechou) : null,
-      c.prox?.texto ? [' ', h('span', { class: 'capa__proxima' }, c.prox.texto)] : null,
-      fechou || c.prox?.texto ? [' ', h('span', { class: 'capa__fuso' }, T.fusoNota)] : null));
+    h('div', { class: 'capa__texto' },
+      h('p', { class: 'capa__linha' },
+        h('span', { class: 'capa__numero' }, marca),
+        sep('capa__sep'),
+        ehData(ed.data) ? h('time', { class: 'capa__data', datetime: ed.data }, `${diaDaSemana(ed.data)}, ${dataLonga(ed.data)}`) : null,
+        estado ? [sep('capa__sep'), estado] : null),
+      h('p', { class: 'capa__carimbo', id: 'carimbo' },
+        fechou ? h('span', null, fechou) : null,
+        c.prox?.texto ? [' ', h('span', { class: 'capa__proxima' }, c.prox.texto)] : null,
+        fechou || c.prox?.texto ? [' ', h('span', { class: 'capa__fuso' }, T.fusoNota)] : null)),
+    faixaDoNivel(c));
+}
+
+/**
+ * O nível do dia, dito uma vez só, no alto: a luz com o número, o nome, a tendência e o medidor. O
+ * porquê fica com os domínios, mais abaixo; a página não repete o nível nem explica a conta. O rótulo
+ * não é título: o primeiro título da página é a manchete.
+ */
+function faixaDoNivel(c) {
+  const alerta = ehObjeto(c.edicao.alerta) ? c.edicao.alerta : {};
+  const n = alerta.nivel;
+  const valido = nivelValido(n);
+  return h('section', { class: `alerta alerta--n${valido ? n : 0}`, id: 'nivel', 'aria-labelledby': 't-nivel' },
+    h('p', { class: 'alerta__rotulo', id: 't-nivel' }, termo(c.seq, T.rotuloNivel, GLOSSARIO.nivel)),
+    h('div', { class: 'alerta__linha' },
+      h('span', { class: 'alerta__luz nivel__num', 'aria-hidden': 'true' }, valido ? String(n) : '—'),
+      ' ',
+      h('div', { class: 'alerta__texto' },
+        h('p', { class: 'alerta__cabeca' },
+          valido ? [so(`Nível ${n} de 5, `), termo(c.seq, rotuloDoNivel(c.regua, n), explicaNivel(c.regua, n), 'alerta__nome')] : null,
+          c.falha || !c.anterior ? null : [' ', tendencia(c.seq, alerta.tendencia)]),
+        medidor(n))));
 }
 
 function avisos(c) {
@@ -305,7 +336,7 @@ function avisos(c) {
   if (c.falha) {
     const resumo = resumoSemMarca(ed);
     lista_.push(aviso('falta',
-      h('p', null, T.avisoFalha(dataCurta(ed.data)), resumo ? ` ${resumo}` : null),
+      h('p', null, resumo || T.avisoFalha(dataCurta(ed.data))),
       h('p', null, c.anterior ? T.avisoFalhaNiveis(dataCurta(c.anterior.data)) : T.avisoFalhaSemBase),
       c.anterior ? h('p', null, linkInterno(rotaDaEdicao(c.anterior.data), T.verUltima(dataCurta(c.anterior.data)))) : null));
   }
@@ -334,7 +365,7 @@ function avisos(c) {
       if (i) links.push(i === corrigidaEm.length - 1 ? ' e ' : ', ');
       links.push(linkInterno(rotaDaEdicao(d, 'errata'), `errata de ${dataCurta(d)}`));
     });
-    lista_.push(aviso('info', h('p', null, termo(c.seq, T.avisoCorrigida, GLOSSARIO.corrigida), ' ', links, '.')));
+    lista_.push(aviso('info', h('p', null, T.avisoCorrigidaAntes, ' ', termo(c.seq, T.avisoCorrigida, GLOSSARIO.corrigida), ' ', T.avisoCorrigidaDepois, ' ', links, '.')));
   }
   const errata = lista(ed.errata).filter(ehObjeto);
   if (errata.length) {
@@ -346,121 +377,95 @@ function avisos(c) {
   return lista_.length ? h('div', { class: 'avisos' }, lista_) : null;
 }
 
-/** A manchete diminui com o tamanho do resumo, que pode ter até 240 letras (ESQUEMA). */
+/** A manchete de uma frase só diminui com o tamanho do resumo, que pode ter até 240 letras (ESQUEMA). */
 const MANCHETE_LONGA = 90;
 const MANCHETE_MUITO_LONGA = 160;
 
+/**
+ * A manchete. Dia calmo e dia sem edição têm a frase deles. Nos outros, é o resumo do dia: quando a
+ * rotina separa os assuntos com ponto e vírgula, cada um vira um tópico com a sua luz; senão, uma frase.
+ * Os tópicos não levam número: os números da página são os das notícias.
+ * O título continua um só (um `h1`): o leitor de tela ouve os tópicos em sequência.
+ */
 function manchete(c) {
   const ed = c.edicao;
   let texto;
   if (c.falha) texto = T.mancheteFalha(dataCurta(ed.data));
   else if (c.calmo) texto = c.ehHoje ? T.diaCalmo : T.diaCalmoOutroDia(dataCurta(ed.data));
   else texto = resumoSemMarca(ed) || `Edição de ${dataLonga(ed.data)}`;
-  let classe = 'manchete';
-  if (!c.calmo && !c.falha && texto.length > MANCHETE_MUITO_LONGA) classe += ' manchete--muito-longa';
-  else if (!c.calmo && !c.falha && texto.length > MANCHETE_LONGA) classe += ' manchete--longa';
-  return h('h1', { class: classe, id: 'manchete', tabindex: '-1' }, texto);
-}
-
-function blocoNivel(c) {
-  const ed = c.edicao;
-  const alerta = ehObjeto(ed.alerta) ? ed.alerta : {};
-  const n = alerta.nivel;
-  const ant = c.anterior;
-  const mudancas = mudancasDeNivel(ed, ant);
-  // em minúsculas no meio da frase, menos nome com sigla ("Cyber/IA")
-  const nomes = (id) => { const n = infoDominio(c.regua, id).nome; return /[A-Z]/.test(n.slice(1)) ? n : n.toLowerCase(); };
-  let linhaMudancas = null;
-  if (ant && !c.falha) {
-    linhaMudancas = mudancas.length
-      ? h('p', { class: 'nivel__mudancas' }, T.mudouDesde(dataCurta(ant.data)), ' ',
-        mudancas.map((m, i) => [i ? '; ' : '', `${nomes(m.id)}, de ${m.de} para ${m.para}`]), '.')
-      : h('p', { class: 'nivel__mudancas' }, T.nadaMudou(dataCurta(ant.data)));
+  const topicos = c.calmo || c.falha ? [texto] : topicosDoResumo(texto);
+  if (topicos.length > 1) {
+    return h('h1', { class: 'manchete manchete--topicos', id: 'manchete', tabindex: '-1' },
+      topicos.map((t, i) => [
+        h('span', { class: 'topico' },
+          h('span', { class: 'topico__luz', 'aria-hidden': 'true' }),
+          h('span', { class: 'topico__texto' }, t)),
+        so(i < topicos.length - 1 ? '; ' : '.'),
+      ]));
   }
-  const antes = ant && nivelValido(ant.nivel)
-    ? h('span', { class: 'nivel__antes' }, T.antes(ant.nivel, rotuloDoNivel(c.regua, ant.nivel), dataCurta(ant.data)))
-    : null;
-  return h('section', { class: `secao secao--nivel nivel nivel--n${nivelValido(n) ? n : 0}`, id: 'nivel', 'aria-labelledby': 't-nivel' },
-    h('h2', { class: 'secao__titulo', id: 't-nivel' }, c.ehHoje || c.falha ? T.secaoNivel : T.secaoNivelOutroDia),
-    h('p', { class: 'nivel__rotulo-geral' }, termo(c.seq, T.rotuloNivel, GLOSSARIO.nivel)),
-    h('div', { class: 'nivel__linha' },
-      h('span', { class: 'nivel__num', 'aria-hidden': 'true' }, nivelValido(n) ? String(n) : '—'),
-      h('span', { class: 'nivel__resto' },
-        nivelValido(n) ? [icone(`nivel-${n}`, 'ic ic--nivel ic--grande'), so(`Nível ${n} de 5, `),
-          termo(c.seq, rotuloDoNivel(c.regua, n), explicaNivel(c.regua, n), 'nivel__nome')] : null,
-        medidor(n))),
-    h('p', { class: 'nivel__tendencia' },
-      c.falha ? null : tendencia(c.seq, alerta.tendencia, { semAnterior: !ant }),
-      antes ? [c.falha ? null : sep(), antes] : null),
-    linhaMudancas,
-    c.falha ? h('p', { class: 'nota' }, ant ? T.niveisRepetidos(dataCurta(ant.data)) : T.avisoFalhaSemBase) : null,
-    !c.falha && ehTexto(alerta.motivo) ? h('p', { class: 'nivel__motivo' },
-      h('span', { class: 'rotulo' }, T.motivo), ' ', alerta.motivo) : null);
+  let classe = 'manchete';
+  if (c.calmo) classe += ' manchete--calma';
+  else if (!c.falha && texto.length > MANCHETE_MUITO_LONGA) classe += ' manchete--muito-longa';
+  else if (!c.falha && texto.length > MANCHETE_LONGA) classe += ' manchete--longa';
+  return h('h1', { class: classe, id: 'manchete', tabindex: '-1' }, texto);
 }
 
 // ------------------------------------------------------------------ domínios
 
 function secaoDominios(c) {
   const ed = c.edicao;
-  const doms = lista(ed.alerta?.dominios).filter(ehObjeto);
+  const alerta = ehObjeto(ed.alerta) ? ed.alerta : {};
+  const doms = lista(alerta.dominios).filter((d) => ehObjeto(d) && ehId(d.id)); // domínio sem id não tem nome nem lugar
   const porId = new Map(doms.map((d) => [d.id, d]));
   const ordem = [...DOMINIOS.filter((id) => porId.has(id)), ...doms.map((d) => d.id).filter((id) => !DOMINIOS.includes(id))];
-  return secao('dominios', T.secaoDominios,
-    h('p', { class: 'secao__intro' }, termo(c.seq, 'domínio', GLOSSARIO.dominios),
-      sep(), termo(c.seq, 'nível geral', GLOSSARIO.nivel_geral)),
+  return secao('dominios', termo(c.seq, T.secaoDominios, GLOSSARIO.dominios),
+    !c.falha && ehTexto(alerta.motivo) ? h('p', { class: 'motivo' }, h('span', { class: 'rotulo' }, T.motivo), ' ', alerta.motivo) : null,
     ordem.length
       ? h('ul', { class: 'dominios' }, ordem.map((id) => linhaDominio(c, porId.get(id))))
       : h('p', { class: 'nota' }, '—'));
 }
 
+/**
+ * Um domínio: a luz com o número, o nome e, se o nível mudou, de onde veio. Fechado, é uma linha; o
+ * toque abre o que chega ao Brasil, o que pesou e o próximo sinal. O nome do nível fica só no alto.
+ */
 function linhaDominio(c, d) {
   const info = infoDominio(c.regua, d.id);
   const n = d.nivel;
+  const valido = nivelValido(n);
   const nivelAntes = c.anterior?.niveis?.[d.id];
-  const mudou = nivelValido(nivelAntes) && nivelValido(n) && nivelAntes !== n && !c.falha;
-  const gatilhos = lista(d.gatilhos).filter(ehObjeto);
+  const mudou = nivelValido(nivelAntes) && valido && nivelAntes !== n && !c.falha;
+  const gatilhos = c.falha ? [] : lista(d.gatilhos).filter(ehObjeto);
   const semPreco = lista(d.sem_preco).filter(ehTexto);
-  const mantido = !gatilhos.length && nivelValido(n) && n > 1 && ehData(d.desde) && d.desde < c.edicao.data && !c.falha;
-  const aberto = !c.calmo && !c.falha && ((nivelValido(n) && n >= 2) || gatilhos.length > 0);
+  const mantido = !gatilhos.length && valido && n > 1 && ehData(d.desde) && d.desde < c.edicao.data && !c.falha;
   const elementoId = ehId(d.id) ? `dominio-${d.id}` : null;
-  const rot = rotuloDoNivel(c.regua, n);
-  return h('li', { class: `dominio dominio--n${nivelValido(n) ? n : 0}`, id: elementoId },
-    h('details', { class: 'dominio__dobra', open: aberto },
+  const notas = juntar([
+    mantido ? termo(c.seq, T.mantidoDesde(dataCurta(d.desde)), GLOSSARIO.mantido) : null,
+    semPreco.length ? [termo(c.seq, T.semPrecoDe, GLOSSARIO.sem_preco), ' ',
+      semPreco.map((id) => nomeDoIndicador(c.edicao, c.catalogo, id)).join(', ')] : null,
+  ]);
+  return h('li', { class: `dominio dominio--n${valido ? n : 0}`, id: elementoId },
+    h('details', { class: 'dominio__dobra' },
       h('summary', { class: 'dominio__resumo' }, h('span', { class: 'dominio__cabeca' },
+        h('span', { class: 'dominio__luz' },
+          valido ? [so('Nível '), h('span', { class: 'selo__num' }, String(n)), so(` de 5, ${rotuloDoNivel(c.regua, n)}: `)] : '—'),
         h('span', { class: 'dominio__nome' }, info.nome),
-        h('span', { class: 'dominio__nivel' },
-          nivelValido(n) ? [icone(`nivel-${n}`, 'ic ic--nivel'), so('Nível '), h('span', { class: 'selo__num' }, String(n)), so(' de 5, '), ' ',
-            h('span', { class: 'selo__rotulo' }, rot)] : '—',
-          medidor(n)),
-        h('span', { class: 'dominio__mov' }, juntar([
-          !c.falha && ICONE_TENDENCIA[d.tendencia] && d.tendencia !== 'estavel' && c.anterior
-            ? [icone(ICONE_TENDENCIA[d.tendencia], 'ic ic--tendencia'), rotulo(ROTULOS.tendencia, d.tendencia)] : null,
-          mudou ? h('span', { class: 'dominio__era' }, T.era(nivelAntes)) : null,
-          mantido ? h('span', { class: 'dominio__mantido' }, T.mantidoDesde(dataCurta(d.desde))) : null,
-        ])),
-        semPreco.length ? h('span', { class: 'dominio__sem-preco' }, icone('aviso', 'ic ic--mini'),
-          `${T.semPrecoDe} ${semPreco.map((id) => nomeDoIndicador(c.edicao, c.catalogo, id)).join(', ')}`) : null)),
+        mudou ? ' ' : null,
+        mudou ? h('span', { class: `dominio__mov dominio__mov--${n > nivelAntes ? 'sobe' : 'desce'}` },
+          icone(n > nivelAntes ? 'sobe' : 'desce', 'ic ic--tendencia'), h('span', { class: 'dominio__era' }, T.era(nivelAntes))) : null)),
       h('div', { class: 'dominio__corpo' },
         info.explica ? h('p', { class: 'dominio__explica' }, info.explica) : null,
-        nivelValido(n) ? h('p', { class: 'dominio__explica' }, juntar([
-          termo(c.seq, `Nível ${n}, ${rot}`, explicaNivel(c.regua, n)),
-          mantido ? termo(c.seq, T.mantidoDesde(dataCurta(d.desde)), GLOSSARIO.mantido) : null,
-          semPreco.length ? termo(c.seq, 'sem dado de preço', GLOSSARIO.sem_preco) : null,
-        ])) : null,
         ehTexto(d.leitura) ? [h('h3', { class: 'rotulo' }, T.leitura), h('p', { class: 'dominio__leitura' }, d.leitura)] : null,
-        c.falha ? null : [
-          h('h3', { class: 'rotulo' }, termo(c.seq, T.gatilhosDeHoje, GLOSSARIO.gatilho)),
-          gatilhos.length
-            ? h('ul', { class: 'gatilhos' }, gatilhos.map((g) => linhaGatilho(c, g)))
-            : h('p', { class: 'nota' }, T.nenhumGatilho),
-        ],
-        ehData(d.desde) && nivelValido(n) && n > 1 ? h('p', { class: 'nota' }, T.nesteNivelDesde(dataCurta(d.desde))) : null,
+        gatilhos.length ? [
+          h('h3', { class: 'rotulo' }, termo(c.seq, T.oQuePesou, GLOSSARIO.gatilho)),
+          h('ul', { class: 'gatilhos' }, gatilhos.map((g) => linhaGatilho(c, g))),
+        ] : null,
         ehTexto(d.vigiar) ? [h('h3', { class: 'rotulo' }, termo(c.seq, T.proximoSinal, GLOSSARIO.proximo_sinal)),
-          h('p', { class: 'dominio__vigiar' }, d.vigiar)] : null)));
+          h('p', { class: 'dominio__vigiar' }, d.vigiar)] : null,
+        notas.length ? h('p', { class: 'dominio__notas' }, notas) : null)));
 }
 
 function linhaGatilho(c, g) {
-  const n = nivelDoCriterio(g.criterio);
   const ed = c.edicao;
   let ref = null;
   if (ehId(g.ref)) {
@@ -476,10 +481,9 @@ function linhaGatilho(c, g) {
     }
   }
   return h('li', { class: 'gatilho' },
-    n ? h('span', { class: `gatilho__nivel selo--n${n}` }, icone(`nivel-${n}`, 'ic ic--mini'), T.gatilhoNivel(n)) : null,
+    h('span', { class: 'gatilho__texto' }, ehTexto(g.texto) ? g.texto : ''),
     g.excecao === true ? [' ', termo(c.seq, T.excecao, GLOSSARIO.excecao, 'etiqueta')] : null,
     g.alivio === true ? [' ', termo(c.seq, T.alivio, GLOSSARIO.alivio, 'etiqueta')] : null,
-    ' ', h('span', { class: 'gatilho__texto' }, ehTexto(g.texto) ? g.texto : ''),
     ref ? [' ', h('span', { class: 'gatilho__ref' }, ref)] : null);
 }
 
@@ -504,13 +508,31 @@ function secaoIndicadores(c) {
     h('ul', { class: 'indicadores' }, inds.map((i) => fichaIndicador(c, i, comGatilho.has(i.id)))));
 }
 
+/**
+ * A variação: a cor fica na seta (quente quando sobe, fria quando desce), e o número fica na cor do
+ * texto. Subir não é bom nem ruim por si: a cor diz o sentido, não o juízo.
+ */
 function variacao(valor, rotuloTexto) {
   const t = formataVariacao(valor);
   if (!t) return null;
   const s = sentidoDaVariacao(valor);
-  return h('span', { class: 'ind__var-item' },
+  return h('span', { class: `ind__var-item ind__var-item--${s}` },
     s !== 'igual' ? icone(s === 'sobe' ? 'sobe' : 'desce', 'ic ic--mini') : null,
     h('span', { class: 'mono' }, t), ' ', rotuloTexto);
+}
+
+/**
+ * O fio da ficha: a variação de 7 dias desenhada a partir do meio, para a direita quando sobe e para
+ * a esquerda quando desce. Enche com 10%, que é o limiar mais alto da tabela de critérios. Ao lado, o
+ * prazo ("7 dias"), porque a luz do alto da ficha é a do dia. Repete o número escrito logo acima, e o
+ * leitor de tela não o lê.
+ */
+function fioDaVariacao(valor) {
+  if (typeof valor !== 'number' || !Number.isFinite(valor)) return null;
+  const s = sentidoDaVariacao(valor);
+  return h('span', { class: 'ind__prazo', 'aria-hidden': 'true' },
+    h('span', { class: `ind__fio ind__fio--${s} ind__fio--p${passoDaVariacao(valor)}` }, h('span', { class: 'ind__fio-luz' })),
+    h('span', { class: 'ind__prazo-nome' }, T.seteDias));
 }
 
 /**
@@ -527,7 +549,8 @@ function fichaIndicador(c, i, ehGatilho) {
   const casas = casasDoIndicador(c.catalogo, i.id);
   const dom = ehTexto(i.dominio) ? infoDominio(c.regua, i.dominio).nome : null;
   const fonteNome = ehObjeto(i.fonte) && ehTexto(i.fonte.nome) ? i.fonte.nome : null;
-  return h('li', { class: temValor ? 'ind' : 'ind ind--sem-dado', id: ehId(i.id) ? `indicador-${i.id}` : null, tabindex: '-1' },
+  const classes = ['ind', temValor ? `ind--${sentidoDaVariacao(i.variacao_pct)}` : 'ind--sem-dado', ehGatilho ? 'ind--pesou' : null];
+  return h('li', { class: classes.filter(Boolean).join(' '), id: ehId(i.id) ? `indicador-${i.id}` : null, tabindex: '-1' },
     h('p', { class: 'ind__nome' }, ehTexto(i.nome) ? i.nome : String(i.id ?? '')),
     temValor
       ? h('p', { class: 'ind__valor' }, h('span', { class: 'ind__numero' }, numeroGrande(formataNumero(i.valor, casas))),
@@ -535,10 +558,12 @@ function fichaIndicador(c, i, ehGatilho) {
       : h('p', { class: 'ind__valor ind__valor--sem' }, termo(c.seq, T.semDado, GLOSSARIO.sem_preco)),
     temValor && (formataVariacao(i.variacao_pct) || formataVariacao(i.variacao_7d_pct))
       ? h('p', { class: 'ind__var' }, variacao(i.variacao_pct, T.noDia), variacao(i.variacao_7d_pct, T.emSeteDias)) : null,
-    h('p', { class: 'ind__meta' },
+    temValor ? fioDaVariacao(i.variacao_7d_pct) : null,
+    h('p', { class: 'ind__meta' }, juntar([
       dom ? h('span', null, dom) : null,
-      temValor && i.defasado === true && ehData(i.data) ? [SEP, termo(c.seq, T.deData(dataCurta(i.data)), GLOSSARIO.defasado)] : null,
-      ehGatilho ? [SEP, termo(c.seq, T.gatilhoDePreco, GLOSSARIO.gatilho)] : null),
+      temValor && i.defasado === true && ehData(i.data) ? termo(c.seq, T.deData(dataCurta(i.data)), GLOSSARIO.defasado) : null,
+      ehGatilho ? termo(c.seq, T.gatilhoDePreco, GLOSSARIO.gatilho) : null,
+    ])),
     fonteNome ? h('p', { class: 'ind__fonte' },
       temValor ? [T.fonte, ' ', linkExterno(i.fonte.url, fonteNome)] : [T.fontePrevista, ' ', fonteNome]) : null);
 }
@@ -552,58 +577,85 @@ function secaoPrincipais(c) {
   if (c.calmo) {
     return secao('principais', titulo,
       h('ol', { class: 'curtas' }, ps.map((p) => h('li', { class: 'curtas__item', id: ehId(p.id) ? `item-${p.id}` : null },
-        h('details', { class: `noticia noticia--curta ${classeConfianca(p.confianca)}` },
-          h('summary', { class: 'curtas__linha' }, etiquetaCategoria(p.categoria), ' ',
-            h('span', { class: 'curtas__titulo', id: ehId(p.id) ? `titulo-${p.id}` : null }, ehTexto(p.titulo) ? p.titulo : '—')),
-          h('div', { class: 'noticia__corpo' }, metaNoticia(c, p), corpoNoticia(c, p, { comFato: true })))))));
+        h('details', { class: classesDaNoticia(p, 'noticia--curta') },
+          linhaCurta(p),
+          h('div', { class: 'noticia__corpo' }, metaNoticia(c, p, { inteira: true }),
+            corpoNoticia(c, p, { comFato: true, principal: true, rotulo: 'h3' })))))));
   }
   return secao('principais', titulo,
     h('ol', { class: 'principais' }, ps.map((p, i) => h('li', { class: 'principais__item' },
-      h('article', { class: `noticia ${classeConfianca(p.confianca)}`, id: ehId(p.id) ? `item-${p.id}` : null, 'aria-labelledby': ehId(p.id) ? `titulo-${p.id}` : null },
+      h('article', {
+        class: classesDaNoticia(p, i === 0 ? 'noticia--abre' : null), id: ehId(p.id) ? `item-${p.id}` : null,
+        'aria-labelledby': ehId(p.id) ? `titulo-${p.id}` : null,
+      },
         h('p', { class: 'noticia__num', 'aria-hidden': 'true' }, String(i + 1).padStart(2, '0')),
         metaNoticia(c, p),
         h('h3', { class: 'noticia__titulo', id: ehId(p.id) ? `titulo-${p.id}` : null, tabindex: '-1' }, ehTexto(p.titulo) ? p.titulo : '—'),
         ehTexto(p.fato) ? h('p', { class: 'noticia__fato' }, p.fato) : null,
+        ehTexto(p.no_brasil) ? h('p', { class: 'noticia__brasil' }, h('span', { class: 'rotulo' }, T.noBrasil), ' ', p.no_brasil) : null,
         h('details', { class: 'noticia__mais' },
           h('summary', null, T.lerNoticia),
-          h('div', { class: 'noticia__corpo' }, corpoNoticia(c, p, { comFato: false }))))))));
+          h('div', { class: 'noticia__corpo' }, corpoNoticia(c, p, { comFato: false, comBrasil: false, comDominios: true, principal: true }))))))));
 }
 
 function classeConfianca(v) {
   return ['alta', 'media', 'baixa'].includes(v) ? `conf-${v}` : 'conf-media';
 }
 
-function metaNoticia(c, it) {
+function classesDaNoticia(it, extra) {
+  return ['noticia', extra, classeConfianca(it.confianca), ehBoa(it) ? 'noticia--boa' : null].filter(Boolean).join(' ');
+}
+
+/** A notícia numa linha: categoria e título. Nada clicável dentro da linha, que é o botão da dobra. */
+function linhaCurta(it) {
+  return h('summary', { class: 'curtas__linha' }, etiquetaCategoria(it.categoria), ' ',
+    ehBoa(it) ? [etiquetaBoa(null), ' '] : null,
+    h('span', { class: 'curtas__titulo', id: ehId(it.id) ? `titulo-${it.id}` : null }, ehTexto(it.titulo) ? it.titulo : '—'));
+}
+
+function dominiosDaNoticia(c, it) {
   const doms = lista(it.dominios).filter(ehTexto);
+  if (!doms.length) return null;
+  return h('span', { class: 'noticia__doms' }, T.pesaEm, ' ', doms.map((d, i) => [i ? ', ' : '',
+    ehId(d) ? linkInterno(rotaDaEdicao(c.edicao.data, d), infoDominio(c.regua, d).nome.toLowerCase()) : d]));
+}
+
+/** A linha de cima da notícia: categoria, confiança e as marcas. `inteira` traz também os domínios. */
+function metaNoticia(c, it, { inteira = false } = {}) {
   const cont = ehTexto(it.continuacao_de) ? /^(\d{4}-\d{2}-\d{2})\/([pr]\d{1,2})$/.exec(it.continuacao_de) : null;
   return h('p', { class: 'noticia__meta' },
     etiquetaCategoria(it.categoria),
+    ehBoa(it) ? [' ', etiquetaBoa(c.seq)] : null,
     ' ', etiquetaConfianca(c.seq, it.confianca),
     it.conflito_de_interesse === true ? [' ', termo(c.seq, T.conflitoRotulo, GLOSSARIO.conflito, 'etiqueta etiqueta--conflito')] : null,
-    doms.length ? [' ', h('span', { class: 'noticia__doms' }, doms.map((d, i) => [i ? ', ' : '',
-      ehId(d) ? linkInterno(rotaDaEdicao(c.edicao.data, d), infoDominio(c.regua, d).nome.toLowerCase()) : d]))] : null,
+    inteira ? [' ', dominiosDaNoticia(c, it)] : null,
     cont && ehData(cont[1]) ? [' ', h('span', { class: 'noticia__cont' },
       termo(c.seq, T.continuacaoDe(dataCurta(cont[1])), GLOSSARIO.continuacao), ' ',
       linkInterno(rotaDaEdicao(cont[1], cont[2]), 'ler a anterior'))] : null);
 }
 
-function corpoNoticia(c, it, { comFato }) {
+/**
+ * O miolo da notícia. `principal` traz as perguntas; `rotulo` é o degrau dos subtítulos: `h4` sob o
+ * título `h3` do cartão, `h3` nas notícias de uma linha, que ficam direto sob o `h2` da seção.
+ */
+function corpoNoticia(c, it, { comFato, comBrasil = true, comDominios = false, principal = false, rotulo: hx = 'h4' }) {
   const naoConf = lista(it.nao_confirmado).filter(ehTexto);
   const pratica = lista(it.na_pratica).filter(ehTexto);
   const vigiar = lista(it.vigiar).filter(ehTexto);
   const fontes = lista(it.fontes).filter(ehObjeto);
-  const ehPrincipal = /^p\d/.test(String(it.id ?? ''));
+  const doms = comDominios ? dominiosDaNoticia(c, it) : null;
   return [
     it.conflito_de_interesse === true ? h('p', { class: 'aviso-conflito' }, icone('aviso', 'ic ic--mini'), T.conflitoAviso) : null,
     comFato && ehTexto(it.fato) ? h('p', { class: 'noticia__fato' }, it.fato) : null,
-    naoConf.length ? [h('h4', { class: 'rotulo' }, termo(c.seq, T.naoConfirmado, GLOSSARIO.nao_confirmado)),
+    naoConf.length ? [h(hx, { class: 'rotulo' }, termo(c.seq, T.naoConfirmado, GLOSSARIO.nao_confirmado)),
       h('ul', { class: 'lista-simples nao-confirmado' }, naoConf.map((t) => h('li', null, t)))] : null,
-    ehTexto(it.realmente) ? [h('h4', { class: 'rotulo' }, T.realmente), h('p', { class: 'leitura' }, it.realmente)] : null,
-    pratica.length ? [h('h4', { class: 'rotulo' }, T.naPratica), h('ul', { class: 'lista-simples' }, pratica.map((t) => h('li', null, t)))] : null,
-    ehTexto(it.no_brasil) ? [h('h4', { class: 'rotulo' }, T.noBrasil), h('p', { class: 'no-brasil' }, it.no_brasil)] : null,
-    ehPrincipal && vigiar.length ? [h('h4', { class: 'rotulo' }, T.vigiarItem), listaPerguntas(c, vigiar)] : null,
-    fontes.length ? [h('h4', { class: 'rotulo' }, T.fontes(fontes.length)),
+    ehTexto(it.realmente) ? [h(hx, { class: 'rotulo' }, T.realmente), h('p', { class: 'leitura' }, it.realmente)] : null,
+    pratica.length ? [h(hx, { class: 'rotulo' }, T.naPratica), h('ul', { class: 'lista-simples' }, pratica.map((t) => h('li', null, t)))] : null,
+    comBrasil && ehTexto(it.no_brasil) ? [h(hx, { class: 'rotulo' }, T.noBrasil), h('p', { class: 'no-brasil' }, it.no_brasil)] : null,
+    principal && vigiar.length ? [h(hx, { class: 'rotulo' }, T.vigiarItem), listaPerguntas(c, vigiar)] : null,
+    fontes.length ? [h(hx, { class: 'rotulo' }, T.fontes(fontes.length)),
       h('ul', { class: 'fontes' }, fontes.map((f) => linhaFonte(c, f)))] : null,
+    doms ? h('p', { class: 'noticia__pe' }, doms) : null,
   ];
 }
 
@@ -673,10 +725,9 @@ function secaoRadar(c) {
   if (!rs.length) return secao('radar', T.secaoRadar, h('p', { class: 'nota' }, T.radarVazio));
   return secao('radar', T.secaoRadar, intro,
     h('ul', { class: 'radar' }, rs.map((r) => h('li', { class: 'radar__item', id: ehId(r.id) ? `item-${r.id}` : null },
-      h('details', { class: `noticia noticia--radar ${classeConfianca(r.confianca)}` },
-        h('summary', { class: 'curtas__linha' }, etiquetaCategoria(r.categoria), ' ',
-          h('span', { class: 'curtas__titulo', id: ehId(r.id) ? `titulo-${r.id}` : null }, ehTexto(r.titulo) ? r.titulo : '—')),
-        h('div', { class: 'noticia__corpo' }, metaNoticia(c, r), corpoNoticia(c, r, { comFato: true })))))));
+      h('details', { class: classesDaNoticia(r, 'noticia--radar') },
+        linhaCurta(r),
+        h('div', { class: 'noticia__corpo' }, metaNoticia(c, r, { inteira: true }), corpoNoticia(c, r, { comFato: true, rotulo: 'h3' })))))));
 }
 
 // ------------------------------------------------------------------ errata
@@ -911,6 +962,7 @@ export function vistaComoLer(contexto) {
         def('pergunta-chave', GLOSSARIO.pergunta_chave),
         def('errata', GLOSSARIO.errata),
         def('conflito de interesse', GLOSSARIO.conflito),
+        def('boa notícia', GLOSSARIO.boa_noticia),
         def('radar', GLOSSARIO.radar),
         def('arquivo', GLOSSARIO.arquivo))));
 }

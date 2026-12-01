@@ -8,8 +8,11 @@
     <circle cx="58" cy="430" r="2.5" opacity="0.4"/>
     <circle cx="300" cy="470" r="2" opacity="0.35"/>
   </g>
-  <circle cx="420" cy="150" r="3.5" fill="#9DA9FF" opacity="0.6"/>
-  <circle cx="256" cy="256" r="172" fill="none" stroke="#9DA9FF" stroke-width="9"/>
+  <circle cx="420" cy="150" r="3.5" fill="#209774" opacity="0.9"/>
+  <!-- o anel aceso: o verde LOOMB, com o halo feito de dois traços largos e fracos -->
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#209774" stroke-width="44" opacity="0.14"/>
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#209774" stroke-width="24" opacity="0.26"/>
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#209774" stroke-width="9"/>
   <g transform="translate(3.5 0)" fill="#E6E8F0">
     <rect x="127" y="214" width="15" height="84"/>
     <rect x="161" y="214" width="15" height="84"/>

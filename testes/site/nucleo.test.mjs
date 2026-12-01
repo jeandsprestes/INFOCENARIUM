@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import {
   NIVEL_DIA_CALMO, anteriorA, caminhoDaEdicao, contaPalavras, dataCurta, dataLonga, diaCalmo, diaDaSemana,
   edicaoEsperada, ehData, explicacaoCurta, formataNumero, formataVariacao, historico, lerRota, maisRecente,
-  mudancasDeNivel, noFuso, numeroDaEdicao, proximaEdicao, resumoSemMarca, rotuloDoNivel, semNeura, siteDe,
+  noFuso, passoDaVariacao, topicosDoResumo, numeroDaEdicao, proximaEdicao, resumoSemMarca, rotuloDoNivel, semNeura, siteDe,
   somaDias, textoFechou, unidadeInteira, urlSegura, vizinhas,
 } from '../../assets/nucleo.js';
 import { brasilia, dados } from './apoio.mjs';
@@ -88,14 +88,8 @@ test('índice: caminho do arquivo só na forma certa; senão, montado pela data'
   assert.equal(caminhoDaEdicao({ data: 'x' }), null);
 });
 
-test('níveis: mudanças desde a anterior e histórico de 30 dias', () => {
+test('níveis: histórico de 30 dias', () => {
   const d = dados();
-  const ant = anteriorA(d.indice, '2026-11-26');
-  assert.deepEqual(mudancasDeNivel(d.ed.tensa, ant), [
-    { id: 'energia', de: 1, para: 3 }, { id: 'cambio', de: 1, para: 2 },
-    { id: 'suprimentos', de: 1, para: 2 }, { id: 'conflito', de: 1, para: 3 }, { id: 'cyber_ia', de: 1, para: 2 },
-  ]);
-  assert.deepEqual(mudancasDeNivel(d.ed.tensa, null), []);
   assert.deepEqual(historico(d.indice, '2026-11-26').map((e) => e.data), ['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26']);
   assert.deepEqual(historico(d.indice, '2026-11-24', 2).map((e) => e.data), ['2026-11-23', '2026-11-24']);
 });
@@ -187,4 +181,31 @@ test('sem neura: exclamação e palavras de pânico são barradas', () => {
   assert.equal(semNeura('Saia imediatamente.'), false);
   assert.equal(semNeura('Alerta máximo no Golfo.'), false);
   assert.equal(semNeura('Que isso ocorra até sexta.'), true); // "ocorra" não é "corra"
+});
+
+test('tópicos do resumo: corta no ponto e vírgula, sem estragar frase nem nome', () => {
+  assert.deepEqual(topicosDoResumo('a COP31 acabou sem acordo; xAI lança modelo; iPhone ganha IA local.'),
+    ['A COP31 acabou sem acordo', 'xAI lança modelo', 'iPhone ganha IA local']);
+  assert.deepEqual(topicosDoResumo('petroleiros, três ao todo, são atingidos; a trégua vale.'), ['Petroleiros, três ao todo, são atingidos', 'A trégua vale']);
+  // um assunto só, ou nada: fica como está
+  assert.deepEqual(topicosDoResumo('Um dia de uma notícia só.'), ['Um dia de uma notícia só.']);
+  assert.deepEqual(topicosDoResumo(''), []);
+  assert.deepEqual(topicosDoResumo(42), []);
+  // ponto e vírgula dentro de parênteses ou de aspas não é fronteira de assunto: o resumo fica inteiro
+  const comParenteses = 'Brent a US$ 78,40 (+6,1%; 7 dias); dólar parado.';
+  assert.deepEqual(topicosDoResumo(comParenteses), [comParenteses]);
+  const comAspas = 'Ministro diz "não cedemos; nunca"; bolsa cai.';
+  assert.deepEqual(topicosDoResumo(comAspas), [comAspas]);
+  // pedaço vazio ou curto demais, e assuntos demais: uma frase só
+  assert.deepEqual(topicosDoResumo('Primeiro assunto;; terceiro assunto.'), ['Primeiro assunto;; terceiro assunto.']);
+  assert.deepEqual(topicosDoResumo('Um assunto; ok.'), ['Um assunto; ok.']);
+  const seis = 'um assunto; dois assuntos; três assuntos; quatro assuntos; cinco assuntos; seis assuntos.';
+  assert.deepEqual(topicosDoResumo(seis), [seis]);
+  assert.equal(topicosDoResumo('um assunto; dois assuntos; três assuntos; quatro assuntos; cinco assuntos.').length, 5);
+});
+
+test('fio da variação: 1 passo por ponto percentual, cheio com 10%', () => {
+  assert.deepEqual([0, 0.04, -0.04, 0.3, 1, 1.01, 6.1, -3.8, 9.99, 10, 25, -40].map(passoDaVariacao),
+    [0, 0, 0, 1, 1, 2, 7, 4, 10, 10, 10, 10]);
+  for (const torto of [null, undefined, '3', NaN, Infinity]) assert.equal(passoDaVariacao(torto), 0);
 });
