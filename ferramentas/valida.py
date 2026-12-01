@@ -232,9 +232,9 @@ ORDEM = {
     "fonte_indicador": ("nome", "url"),
     "principal": ("id", "categoria", "titulo", "fato", "nao_confirmado", "ataques", "realmente",
                   "na_pratica", "no_brasil", "eixo", "placar", "sem_placar", "vetores", "dominios",
-                  "vigiar", "confianca", "conflito_de_interesse", "continuacao_de", "fontes"),
+                  "vigiar", "confianca", "conflito_de_interesse", "continuacao_de", "boa_noticia", "fontes"),
     "radar": ("id", "categoria", "titulo", "fato", "ataque", "eixo", "placar", "sem_placar", "vetores",
-              "dominios", "confianca", "conflito_de_interesse", "continuacao_de", "fontes"),
+              "dominios", "confianca", "conflito_de_interesse", "continuacao_de", "boa_noticia", "fontes"),
     "ataque": ("veiculo", "lado", "alvo", "alvo_nome", "enquadramento", "omite", "url"),
     "eixo": ("tema", "sentido", "porque"),
     "placar": ("partido", "efeito", "forca", "evidencia", "porque"),
@@ -253,8 +253,9 @@ ORDEM = {
 OPCIONAIS = {
     "raiz": ("exemplo",),
     "gatilho": ("excecao", "alivio"),
-    "principal": ("nao_confirmado", "no_brasil", "eixo", "sem_placar", "conflito_de_interesse", "continuacao_de"),
-    "radar": ("eixo", "sem_placar", "conflito_de_interesse", "continuacao_de"),
+    "principal": ("nao_confirmado", "no_brasil", "eixo", "sem_placar", "conflito_de_interesse", "continuacao_de",
+                  "boa_noticia"),
+    "radar": ("eixo", "sem_placar", "conflito_de_interesse", "continuacao_de", "boa_noticia"),
     "ataque": ("alvo_nome", "omite"),
     "fonte": ("nome", "primaria"),
     "errata": ("item", "url", "anula_vetor"),
@@ -2140,6 +2141,10 @@ class _Conferente(object):
             elif dominio in vistos:
                 self.erro("R00", c, "%s está repetido. Tire um." % _mostra(dominio))
             vistos.add(dominio if isinstance(dominio, str) else None)
+
+        # A marca de boa notícia (01/12/2026): opcional, e só existe quando é true.
+        if self.booleano(item, "boa_noticia", cam) is False:
+            self.erro("R00", cam + ".boa_noticia", "é false; o campo só existe quando é true. Tire o campo.")
 
         if "continuacao_de" in item:
             valor, c = item["continuacao_de"], cam + ".continuacao_de"

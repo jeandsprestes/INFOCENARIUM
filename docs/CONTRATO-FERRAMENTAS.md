@@ -786,7 +786,8 @@ validador usa. Tirando as linhas de comentário, é JSON válido. O texto é est
   // completa: 3 principais (1 ou mais de geopolítica) e 6 a 12 no radar (3 ou mais de IA).
   // reduzida: 1 a 3 principais e 3 a 12 no radar
   "estado": "completa",
-  // o dia em uma frase
+  // o dia em tópicos: 2 a 4 assuntos separados por ponto e vírgula, o mais importante primeiro. O site faz
+  // de cada assunto um tópico da manchete. Um assunto só: uma frase, sem ponto e vírgula. Não cite o nível
   "resumo": "240",
   "alerta": {
     // o que explica o nível geral: o gatilho mais alto de hoje, ou a origem do nível mantido. Não descreva a regra de descida
@@ -907,6 +908,9 @@ validador usa. Tirando as linhas de comentário, é JSON válido. O texto é est
       "conflito_de_interesse": true,
       // (opcional) o item anterior que este continua: AAAA-MM-DD/p1 ou AAAA-MM-DD/r4
       "continuacao_de": "AAAA-MM-DD/p1",
+      // (opcional) true se a notícia é boa: fato consumado que melhora a vida das pessoas ou reduz um risco.
+      // Promessa, anúncio e previsão não contam. O site acende a notícia em verde
+      "boa_noticia": true,
       // 3 a 8
       "fontes": [
         {
@@ -949,6 +953,8 @@ validador usa. Tirando as linhas de comentário, é JSON válido. O texto é est
       "conflito_de_interesse": true,
       // (opcional)
       "continuacao_de": "AAAA-MM-DD/r1",
+      // (opcional) como nas principais
+      "boa_noticia": true,
       // 1 a 4, com os campos das fontes da principal
       "fontes": [{"veiculo": "id", "nome": "80", "titulo": "200", "url": "https://…", "publicado_em": "AAAA-MM-DD", "primaria": true}]
     }

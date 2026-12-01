@@ -101,7 +101,7 @@ Termos usados nas regras:
 | `gerada_em` | data-hora | sim | hora da publicação; dia UTC igual a `data` ou ao dia seguinte | 20 | publica |
 | `estado` | texto | sim | lista estado; o agente só escreve `completa` ou `reduzida` | — | agente (`falha`: `publica.py falha`) |
 | `exemplo` | booleano | não | `true` só em edição fictícia; rascunho com este campo é recusado | — | — |
-| `resumo` | texto | sim | o dia em uma frase | 240 | agente |
+| `resumo` | texto | sim | o dia em tópicos: 2 a 4 assuntos separados por ponto e vírgula, o mais importante primeiro (o site faz de cada um um tópico da manchete); dia de um assunto só, uma frase. Não cita o nível (desde 01/12/2026) | 240 | agente |
 | `alerta` | objeto | sim | seção 2 | — | misto |
 | `indicadores` | lista | sim | de 0 até um item por indicador do catálogo, seção 3 | — | indicadores |
 | `principais` | lista | sim | seção 4; contagem na regra R15 | — | agente |
@@ -188,6 +188,7 @@ do catálogo (`dados/indicadores.json`, seção 14).
 | `confianca` | texto | sim | `alta` ou `media` | — | agente |
 | `conflito_de_interesse` | booleano | não | `true` nos casos da regra R19; o `publica.py` liga sozinho, e o agente também pode ligar | — | misto |
 | `continuacao_de` | texto | não | `AAAA-MM-DD/pN` ou `AAAA-MM-DD/rN`: o item anterior, principal ou radar, que este continua | 14 | agente |
+| `boa_noticia` | booleano | não | `true` quando a notícia é boa: fato consumado que melhora a vida das pessoas ou reduz um risco. Promessa, anúncio e previsão não contam. O campo só existe quando é `true`; o site acende a notícia em verde (desde 01/12/2026) | — | agente |
 | `fontes` | lista | sim | 3 a 8 itens | — | agente |
 
 Cada item de `ataques` (e o objeto `ataque` do radar):
@@ -259,6 +260,7 @@ Cada item de `fontes`:
 | `confianca` | texto | sim | lista confiança | — | agente |
 | `conflito_de_interesse` | booleano | não | como nas principais | — | misto |
 | `continuacao_de` | texto | não | como nas principais | 14 | agente |
+| `boa_noticia` | booleano | não | como nas principais | — | agente |
 | `fontes` | lista | sim | 1 a 4; mesmos campos | — | agente |
 
 ## 6. `placar_do_dia[]`
