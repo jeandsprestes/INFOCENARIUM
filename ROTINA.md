@@ -62,6 +62,8 @@ As 3 maiores notas são as `principais`. Empate: a maior mudança prática. Regr
 
 O `radar` (6 a 12) sai das histórias seguintes e das seções `### IA` e `### Cyber`. Precisa de 3 de IA (`categoria: "ia"`): guarde 3 páginas para a segunda fonte delas. A `### Cyber` é pista para `cyber_ia`: julgue pelos critérios da régua; aviso de agência de segurança é fonte primária.
 
+**Boa notícia.** Em toda edição, procure na mesa uma notícia boa de verdade, de geopolítica ou de IA (trégua assinada, rota reaberta, preço que caiu, falha corrigida, resgate bem-sucedido). Só fato consumado, com a fonte mínima e a `confianca` das outras; promessa, anúncio e previsão não contam. Grande, concorre às `principais` pela nota; senão, vai ao `radar`, sempre com `"boa_noticia": true`. Uma ou duas por edição; dia sem nenhuma sai sem a marca: não force. A marca é do fato, não do tom.
+
 ## 4. Ler e separar (7 a 16)
 
 Por principal, abra (leitor de página) até 3 páginas: agência ou documento primário, para o fato, e um veículo de cada campo, para o enquadramento. Reuters, AP e AFP não abrem: ache o despacho em outro site (busca na web). Não filtre busca por domínio. Peça data, fato e números, e anote em `/tmp/info/notas.md` (sessão longa é resumida sozinha). Teto do dia, contando tudo: 12 páginas e 10 buscas. Página paga ou bloqueada: fique com o título e o resumo da mesa. No minuto 16, pare de abrir páginas.
@@ -112,13 +114,17 @@ Critérios e códigos: `regua.json`, chave `niveis_alerta`; vale o texto de lá.
    - Sem fonte: sem gatilho; a `leitura` diz "Sem confirmação desde DD/MM".
 5. Prova: nível 2 aceita principal ou radar; 3 exige principal; 4 e 5, principal com `confianca: "alta"` (estado que continua: item 4); 5, ainda fonte primária de autoridade (do Brasil, se o critério é do Brasil). Item de confiança `baixa` não prova nada.
 6. O `nivel` é do `publica.py`: o maior gatilho de hoje; sem gatilho, o nível anterior se mantém por 2 edições e depois desce 1 (`desce_hoje_sem_gatilho`); sem dado de preço, não desce.
-7. `leitura`: diga primeiro o que as notícias de hoje mudam; depois, copie o caminho de `canal` (em `regua.json`); nível mantido sem gatilho começa pela `origem`, com a data.
+7. `leitura`: como pede o `modelo.txt`, com o caminho até o Brasil pelo `canal` do domínio, dito com o fato do dia; nível mantido sem gatilho começa pela `origem`, com a data.
 
 Sem alarmismo: na dúvida entre dois níveis, o menor.
 
 ## 7. Escrever (16 a 22)
 
 Siga o `modelo.txt`. Ordem: os dossiês primeiro; depois alerta e fecho; o radar por último. Faltou tempo: corta-se o radar (edição `reduzida`), nunca o dossiê.
+
+**Texto direto.** A página diz o nível uma vez só, no alto. Em `alerta.motivo`, na `leitura`, no `texto` dos gatilhos e nos títulos: sem número nem nome de nível ("Em 23/11, os Estados Unidos sancionaram o Irã", não "Nível 2 pela energia: em 23/11, …") e sem a regra ("nenhum motivo passou do nível 2", "sem rede o nível não sobe", "(limiar: 5%)"): diga o que aconteceu e o que muda para quem lê. `no_brasil` sai numa caixa acesa logo abaixo do fato: frase inteira e direta. Título curto: um fato, de preferência em até 80 letras.
+
+**`resumo`: a manchete em tópicos.** 2 a 4 assuntos separados por ponto e vírgula, o mais importante primeiro, cada um uma frase curta com o fato. Ponto e vírgula só entre assuntos: a página corta ali. Não comece pelo período ("De 21 a 23/11:"). Boa notícia pode ser o último assunto.
 
 **`realmente`.** De 800 a 1.500 caracteres, em texto corrido, sem rótulos. Não repita `fato`, `ataques`, `na_pratica` nem `placar`. Responda:
 
