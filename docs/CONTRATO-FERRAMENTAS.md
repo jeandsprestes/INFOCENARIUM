@@ -50,6 +50,7 @@ cruza a meia-noite não troca de dia no meio.
 | `conferencia.json` | `coleta.py --confere` | `publica.py edicao` |
 | `rascunho.json` | o agente (a edição, só com os campos de origem `agente`) | `publica.py edicao` |
 | `notas.md` | o agente (anotações livres do que leu; a sessão pode ser resumida no meio) | o agente |
+| `x_listas.txt` | o leitor das listas do X (`rotina/x/le-x.py`, fora do repositório; lê o navegador dedicado antes de o agente começar; pode não existir) | o agente (pista do dia, nunca fonte) |
 
 O agente não grava dentro do repositório. Quem grava é o `publica.py`.
 
