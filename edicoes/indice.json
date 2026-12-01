@@ -1,7 +1,45 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T00:04:17Z",
+  "atualizado_em": "2026-12-01T21:27:04Z",
   "edicoes": [
+    {
+      "data": "2026-12-01",
+      "arquivo": "edicoes/2026-12-01.json",
+      "texto": "edicoes/2026-12-01.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "centro_atlantico": 2,
+        "bancada_talento": 1,
+        "eixo_revisionista": -2
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 95.66,
+        "wti": 82.4,
+        "gas_natural": 3.38,
+        "trigo": 216.4,
+        "milho": 179.8,
+        "soja": 463.3,
+        "fao_ffpi": 133.9,
+        "usd_brl": 5.5686,
+        "ouro": 3637.7,
+        "vix": 21.96
+      },
+      "resumo": "Paquistão anuncia tropas para a Arábia Saudita sob ataques hutitas; Eisenkot assina acordos para governar Israel sem Netanyahu; Canadá e Reino Unido confirmam invasões com IA em governo; Kim Jong Un se encontra com Xi Jinping em Beijing.",
+      "gerada_em": "2026-12-01T21:27:04Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-11-30",
       "arquivo": "edicoes/2026-11-30.json",

@@ -1,0 +1,1049 @@
+{
+  "versao": 1,
+  "data": "2026-12-01",
+  "gerada_em": "2026-12-01T21:27:04Z",
+  "estado": "completa",
+  "resumo": "Paquistão anuncia tropas para a Arábia Saudita sob ataques hutitas; Eisenkot assina acordos para governar Israel sem Netanyahu; Canadá e Reino Unido confirmam invasões com IA em governo; Kim Jong Un se encontra com Xi Jinping em Beijing.",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Petróleo Brent subiu 7,0% em 7 dias, até 30/11; hutitas lançaram mísseis e drones sobre a Arábia Saudita, interceptados, e o Paquistão anunciou tropas para o reino. Canadá e Reino Unido confirmaram invasões com IA em sistemas de governo, sem serviço essencial parado.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "brent",
+            "texto": "Petróleo Brent subiu 7,0% em 7 dias, até 30/11 (limiar: 5%)."
+          },
+          {
+            "criterio": "energia.2",
+            "ref": "r1",
+            "texto": "Em 1/12, a coalizão saudita interceptou dois mísseis de cruzeiro hutitas rumo a Riade e seis drones sobre a Província Oriental, região petrolífera, segundo a Fox News e o Arab News."
+          }
+        ],
+        "leitura": "Brent a 95,66 dólares em 30/11, 7,0% acima em 7 dias. Mísseis e drones hutitas foram interceptados na Arábia Saudita, e o Paquistão envia tropas. Petróleo mais caro lá fora encarece diesel e gasolina; o repasse depende da Petrobras e dos importadores. Diesel caro encarece frete e comida.",
+        "vigiar": "Navio-tanque ou instalação saudita atingida com parada de operação; Ormuz fechado à navegação; Brent com alta de 10% ou mais em 7 dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Trigo a 216,4 dólares por tonelada em 30/11, 1,1% abaixo em 7 dias; milho e soja em alta modesta. Nenhuma restrição nova de grande exportador no noticiário do dia. Trigo e fertilizante o Brasil compra de fora; soja e milho o Brasil vende.",
+        "vigiar": "Alta de 10% ou mais em 7 dias em trigo, milho ou soja, ou restrição de exportador grande a grão ou fertilizante."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Dólar a 5,5686 reais em 1/12, 0,3% acima no dia e 4,9% abaixo em 7 dias, segundo o Banco Central. Nenhuma medida nova contra o Brasil. Dólar mais caro encarece o que é importado: combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "Alta de 1,5% ou mais no dia ou de 3% em 7 dias; decisão de juros no Brasil ou nos EUA diferente do esperado; tarifa contra o Brasil."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Sem bloqueio de porto ou rota no dia. Chips seguem no centro da disputa entre EUA e China: Jensen Huang, da Nvidia, depôs ao Congresso em 1/12, e a empresa vai aplicar as novas regras de acesso remoto do Comércio dos EUA. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante.",
+        "vigiar": "Controle de exportação novo dos EUA ou da China sobre chips ou terras raras com data de vigor; porto grande parado."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-24",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "conflito.2",
+            "ref": "r1",
+            "texto": "Em 29/11, o Paquistão anunciou o envio de tropas à Arábia Saudita, país sob ataques hutitas, após conversas de defesa com sauditas e turcos, segundo a Fox News, que cita a AP e a Reuters."
+          }
+        ],
+        "leitura": "Paquistão, país com arma nuclear, envia tropas à Arábia Saudita sob ataques hutitas. Em Israel, Eisenkot assina acordos de coalizão para tirar Netanyahu; Kim Jong Un se encontra com Xi Jinping em Beijing. Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas.",
+        "vigiar": "Tropa paquistanesa ou turca entrando em combate no Iêmen; ataque hutita com vítimas em instalação saudita; frente nova."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "subindo",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "p2",
+            "texto": "Em 25/11, o Canadá descobriu uma invasão do portal de permissões de exportação por atores com ferramentas de IA e o tirou do ar; em 26/11, o Reino Unido detectou ataque a departamento de pensões."
+          }
+        ],
+        "leitura": "Canadá e Reino Unido confirmaram invasões com ferramentas de IA em sistemas públicos; os serviços voltaram, sem dado roubado confirmado. Ataque ou pane em banco, nuvem, operadora ou governo para serviços que o brasileiro usa todo dia. IA que erra, engana ou serve a golpe chega pelo celular.",
+        "vigiar": "Serviço essencial (banco, pagamento, hospital, energia) parado por ataque com IA; vazamento de dados de milhões confirmado; alerta de agência de cibersegurança."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 95.66,
+      "unidade": "US$ por barril",
+      "variacao_pct": 0.2,
+      "variacao_7d_pct": 7.0,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 82.4,
+      "unidade": "US$ por barril",
+      "variacao_pct": -0.8,
+      "variacao_7d_pct": 2.8,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.38,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": -3.1,
+      "variacao_7d_pct": 6.3,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 216.4,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.3,
+      "variacao_7d_pct": -1.1,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 179.8,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": 1.6,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 463.3,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.4,
+      "variacao_7d_pct": 2.6,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 133.9,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-10-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.5686,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.3,
+      "variacao_7d_pct": -4.9,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3637.7,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": -0.1,
+      "variacao_7d_pct": -0.4,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 21.96,
+      "unidade": "pontos",
+      "variacao_pct": -7.8,
+      "variacao_7d_pct": -17.5,
+      "data": "2026-11-30",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Israel: Eisenkot assina acordos de coalizão com o seu bloco para formar governo sem Netanyahu",
+      "fato": "Em 1/12, Gadi Eisenkot, ex-chefe do Estado-Maior de Israel e candidato a primeiro-ministro, anunciou que fechou acordos de coalizão com todos os partidos do seu bloco, contrários a Benjamin Netanyahu, segundo o NYT, o Times of Israel e o Breitbart. Pelo Times of Israel, o bloco se reúne na terça e deve receber apoio de deputados árabes. O NYT informa que haverá votação. Donald Trump disse que Eisenkot parece ter as mesmas opiniões que ele, segundo a NDTV.",
+      "nao_confirmado": [
+        "Segundo o Breitbart, Netanyahu pediu protesto de massa contra o acordo.",
+        "Segundo o Times of Israel, Eisenkot deve obter o apoio de deputados árabes fora do bloco."
+      ],
+      "ataques": [
+        {
+          "veiculo": "nyt",
+          "lado": "ordem_global",
+          "alvo": "outro",
+          "alvo_nome": "Benjamin Netanyahu",
+          "enquadramento": "No título: dá Eisenkot como prestes a formar governo sem Netanyahu; no resumo, diz que os acordos foram com partidos contrários ao primeiro-ministro e que haverá votação.",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "lado": "centro_atlantico",
+          "alvo": "outro",
+          "alvo_nome": "Benjamin Netanyahu",
+          "enquadramento": "No título: dá Eisenkot como mais perto do que nunca de derrubar Netanyahu depois de assinar o acordo com o partido B'Yachad; no resumo, diz que assinou com todos os partidos do bloco e deve ter apoio árabe.",
+          "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
+        },
+        {
+          "veiculo": "breitbart",
+          "lado": "soberanistas",
+          "alvo": "outro",
+          "alvo_nome": "Benjamin Netanyahu",
+          "enquadramento": "No título: diz que Eisenkot garante acordos e se move para derrubar Netanyahu, e cita o primeiro-ministro pedindo protesto de massa; no resumo, dá os acordos como fechados com os três partidos.",
+          "url": "https://www.breitbart.com/politics/2026/12/01/israels-gadi-eisenkot-secures-coalition-deals-moves-to-oust-benjamin-netanyahu-pm-calls-for-mass-protest/"
+        },
+        {
+          "veiculo": "ndtv",
+          "lado": "independentes",
+          "alvo": "nenhum",
+          "enquadramento": "Promove a aproximação com Trump: no título, cita Trump dizendo que os dois estão no mesmo comprimento de onda; no resumo, Trump diz que Eisenkot parece ter as mesmas opiniões que ele.",
+          "url": "https://www.ndtv.com/world-news/were-on-same-wavelength-donald-trump-on-israeli-opposition-leader-gadi-eisenkot-12404066"
+        }
+      ],
+      "realmente": "Manchete e chão batem num ponto e divergem noutro. Os veículos dão Netanyahu como praticamente fora; o chão mostra só o primeiro passo de um processo parlamentar: Eisenkot fechou acordos dentro do próprio bloco, e o governo depende ainda de votação no parlamento, que o NYT cita sem detalhe, e, pelo Times of Israel, de votos de deputados árabes que não assinaram nada com ele. Ninguém cedeu nada medido até 1/12: o que existe são acordos de coalizão entre partidos que já eram contra Netanyahu. O que ninguém pôs na manchete é o papel de Trump: a NDTV dá o presidente dos Estados Unidos dizendo que Eisenkot parece ter as mesmas opiniões que ele, e a Fox News anuncia que o rival de Netanyahu conversa com Trump. Netanyahu, pelo Breitbart, pediu protesto de massa. O desenho na assembleia é o de costume: campo da ordem (NYT e Times of Israel) e campo da contestação (Breitbart e Fox News) contam o mesmo fato e mudam só o que destacam; a ordem põe a votação à frente, a contestação põe a rua. Israel não tem ficha na régua, e nenhum player agiu: Trump falou. Se o parlamento der a Netanyahu caminho para permanecer, ou se os deputados árabes recusarem o apoio, esta leitura cai.",
+      "na_pratica": [
+        "Em 1/12, Eisenkot assinou acordos de coalizão com todos os partidos do seu bloco, segundo o Times of Israel e o Breitbart.",
+        "Até 1/12, nenhum governo foi empossado; o NYT cita uma votação, sem detalhe no resumo."
+      ],
+      "no_brasil": "Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas. Troca de governo em Israel não muda preço nem rota em 1/12.",
+      "placar": [],
+      "sem_placar": "Israel não tem ficha na régua e nenhum player agiu: Trump só falou. Haveria placar com governo empossado e mudança na guerra.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "O parlamento de Israel empossará Eisenkot como primeiro-ministro até 31/12?",
+        "Eisenkot anunciará mudança na condução da guerra contra o Irã até 31/12?",
+        "Trump se encontrará com Eisenkot até 31/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Eisenkot says ‘closer than ever’ to ousting Netanyahu after inking B’Yachad deal",
+          "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Israel’s Gadi Eisenkot Secures Coalition Deals, Moves to Oust Benjamin Netanyahu — PM Calls for Mass Protest",
+          "url": "https://www.breitbart.com/politics/2026/12/01/israels-gadi-eisenkot-secures-coalition-deals-moves-to-oust-benjamin-netanyahu-pm-calls-for-mass-protest/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "\"We're On Same Wavelength\": Trump On Israeli Opposition Leader Gadi Eisenkot",
+          "url": "https://www.ndtv.com/world-news/were-on-same-wavelength-donald-trump-on-israeli-opposition-leader-gadi-eisenkot-12404066",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "ia",
+      "titulo": "Canadá e Reino Unido confirmam invasões com ferramentas de IA em sistemas de governo",
+      "fato": "Em 30/11, a ministra das Relações Exteriores, Anita Anand, confirmou invasão do NEXCOL, portal de permissões de exportação, descoberta em 25/11; o portal voltou ao ar em 28/11. Segundo o governo, a atividade parece vir de atores com ferramentas de IA. No Reino Unido, o Departamento de Trabalho e Pensões detectou em 26/11 acesso não autorizado; o secretário Pat McFadden disse que foi ataque deliberado possibilitado por IA. Nos dois países, não há evidência de dados comprometidos.",
+      "nao_confirmado": [
+        "Segundo o El País, o primeiro-ministro canadense disse que os atacantes puderam acessar informação governamental; Ottawa não detalhou quais dados foram afetados."
+      ],
+      "ataques": [
+        {
+          "veiculo": "el_pais_america",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "No título: dá os dois governos denunciando ataques com IA a sistemas públicos e o aviso de um ponto de inflexão perigoso; no resumo, o primeiro-ministro canadense diz que os atacantes acessaram informação governamental.",
+          "url": "https://elpais.com/tecnologia/2026-12-01/reino-unido-y-canada-denuncian-ciberataques-con-ia-a-sus-sistemas-publicos-el-mundo-se-acerca-a-un-peligroso-punto-de-inflexion.html"
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "lado": "independentes",
+          "alvo": "nenhum",
+          "enquadramento": "Só relata: segue as declarações oficiais e mede o incidente pelo que o governo fez, com 1.400 servidores do departamento britânico deslocados para o telefone.",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+        }
+      ],
+      "realmente": "A manchete dá os dois países sob ataques com IA e um ponto de inflexão perigoso. O chão é menor e mais firme. No Canadá, o governo descobriu em 25/11 a invasão do NEXCOL, tirou o portal do ar e o restabeleceu em 28/11. No Reino Unido, o Departamento de Trabalho e Pensões detectou o acesso em 26/11, tirou os serviços online do ar, mandou 1.400 servidores para o telefone e dobrou a capacidade de atendimento, e os pagamentos de benefícios e pensões seguiram normais. Nos dois casos, o governo diz acreditar que os atacantes usaram IA, mas não identificou o vetor nem o autor, e não confirmou dado pessoal copiado. Quem levou o quê: os atacantes obtiveram acesso, e até 1/12 nada medido se sabe sobre o que tiraram; os governos retomaram o controle e cederam dias de atendimento online. Quem ficou fora da mesa: o usuário dos serviços, que ficou com atraso e com a recomendação de vigiar golpes. O desenho na assembleia é de um lado só: dois governos do campo da ordem, sem veículo do campo da contestação na mesa para negar o ataque ou atribuí-lo a um Estado. O BleepingComputer enquadra o caso numa série: avisos do centro de resposta a incidentes da Itália e da Suíça em 25/11 e do FBI, a polícia federal dos EUA, em meados de novembro, sobre os mesmos métodos. Esta leitura cai se uma autoridade confirmar cópia em massa de dados pessoais, atribuir o ataque a um Estado ou anunciar serviço essencial parado.",
+      "na_pratica": [
+        "Em 25/11, o Canadá descobriu a invasão do NEXCOL e o tirou do ar; os serviços voltaram em 28/11, segundo a ministra Anita Anand.",
+        "No Reino Unido, 1.400 servidores do departamento de pensões foram para o telefone e a capacidade de atendimento dobrou; os pagamentos seguiram normais, segundo o secretário Pat McFadden."
+      ],
+      "no_brasil": "Ataque ou pane em banco, nuvem, operadora ou governo para serviços que o brasileiro usa todo dia. A mesa não trouxe, até 1/12, relato de ataque desse tipo a serviço público brasileiro.",
+      "placar": [],
+      "sem_placar": "Autor não identificado nos dois países e sem dado roubado confirmado: nenhum player da régua agiu. Haveria placar com autoria atribuída a Estado.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "vigiar": [
+        "Canadá ou Reino Unido confirmarão, até 31/12, que dados pessoais foram copiados?",
+        "Alguma autoridade atribuirá, até 31/12, um dos ataques a um Estado?",
+        "Serviço essencial de banco, pagamento ou energia ficará parado por ataque com IA até 31/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Canada says AI-driven attack breached its export permit system",
+          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "UK probes suspected AI-powered cyberattack on pensions department",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "el_pais_america",
+          "titulo": "Reino Unido y Canadá denuncian ciberataques con IA a sus sistemas públicos: “El mundo se acerca a un peligroso punto de inflexión”",
+          "url": "https://elpais.com/tecnologia/2026-12-01/reino-unido-y-canada-denuncian-ciberataques-con-ia-a-sus-sistemas-publicos-el-mundo-se-acerca-a-un-peligroso-punto-de-inflexion.html",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "outro",
+          "nome": "Governo do Canadá (Global Affairs Canada)",
+          "titulo": "Statement by Minister of Foreign Affairs on cyber security breach",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+          "publicado_em": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Coreia do Norte e China: Kim Jong Un e Xi Jinping se encontram em Beijing na primeira visita de Estado desde 1982",
+      "fato": "Em 1/12, o líder norte-coreano Kim Jong Un e o presidente da China, Xi Jinping, se reuniram em Beijing, na primeira visita de Estado de um líder norte-coreano à China desde a de Kim Il-sung, em setembro de 1982, segundo o SCMP. Xi prometeu ampliar comércio e cooperação, e Kim chamou os laços com Beijing de sua escolha estratégica mais firme, segundo o Times of Israel. A visita vem semanas depois de Kim evitar Trump na cúpula da Apec, o fórum das economias do Pacífico, segundo o SCMP.",
+      "nao_confirmado": [],
+      "ataques": [
+        {
+          "veiculo": "nyt",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "No título: dá Xi como sinalizando laços mais estreitos com Kim, no contexto de uma inclinação da Coreia do Norte para a Rússia; no resumo, diz que Xi evocou a amizade entre os dois países.",
+          "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Promove o peso de Xi: no título, diz que ele dá recepção luxuosa a Kim; no resumo, dá a promessa de mais comércio e cooperação e a frase de Kim sobre a escolha estratégica.",
+          "url": "https://www.timesofisrael.com/xi-gives-kim-lavish-welcome-as-north-korean-leader-makes-landmark-china-state-visit/"
+        },
+        {
+          "veiculo": "wsj",
+          "lado": "centrao",
+          "alvo": "nenhum",
+          "enquadramento": "No título: dá Kim como chegando a Beijing com mais poder de barganha do que nunca; no resumo, lembra que Xi vem de cúpula com Trump e Putin e destaca a fanfarra da recepção.",
+          "url": "https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews"
+        }
+      ],
+      "realmente": "A manchete dá o abraço de Xi e Kim como virada. O chão mostra uma encenação com conteúdo pequeno: uma visita de Estado, a primeira desde 1982, com promessa de mais comércio e cooperação e nenhuma cifra, tratado ou comunicado conjunto no que os veículos mostraram até 1/12. Quem levou o quê: Kim levou a recepção de chefe de Estado e um padrinho em Beijing, semanas depois de evitar Trump na cúpula da Apec; Xi levou a imagem de eixo da Ásia, logo depois de sentar com Trump e Putin, como lembra o Wall Street Journal. Ninguém cedeu nada medido: por enquanto é foto. Quem ficou fora da mesa: os Estados Unidos, que pelo Washington Post só sinalizaram interesse de Trump em encontrar Kim, e os vizinhos Coreia do Sul e Japão, fora da mesa do dia. O desenho na assembleia muda pouco: os dois são do mesmo partido, o Eixo Revisionista, e é a coalizão de costume; o que é novo é o momento, com a Coreia do Norte, segundo o NYT, se inclinando para a Rússia, e a China reagindo. O campo da contestação só apareceu pela SCMP, de lado incerto no mapa, que dá a visita como resposta à segurança asiática. Esta leitura cai se sair um acordo com número, ajuda chinesa anunciada ou encontro entre Trump e Kim.",
+      "na_pratica": [
+        "Em 1/12, Kim e Xi se reuniram em Beijing, com promessa de ampliar comércio e cooperação, sem valor divulgado."
+      ],
+      "no_brasil": "Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas. Encontro de Kim e Xi não muda preço nem rota em 1/12.",
+      "placar": [],
+      "sem_placar": "Encontro com promessa, sem acordo com número: nenhum player cedeu nada medido. Haveria placar com tratado, ajuda ou sanção.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "Xi e Kim anunciarão acordo com número ou ajuda em comunicado conjunto até 31/12?",
+        "Trump se encontrará com Kim até 31/12?",
+        "A Coreia do Norte fará teste de míssil balístico ou de arma nuclear até 31/12?"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-11-30/p3",
+      "fontes": [
+        {
+          "veiculo": "scmp",
+          "titulo": "Snubbing Trump, courting Xi: how Kim Jong-un’s Beijing visit is shaped by Asian security",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376460/snubbing-trump-courting-xi-how-kim-jong-uns-beijing-visit-shaped-asian-security",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
+          "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Xi gives Kim lavish welcome as North Korean leader makes landmark China state visit",
+          "url": "https://www.timesofisrael.com/xi-gives-kim-lavish-welcome-as-north-korean-leader-makes-landmark-china-state-visit/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
+          "url": "https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "wapo",
+          "titulo": "Kim Jong Un meets Xi Jinping in state visit, in effort to strengthen ties",
+          "url": "https://www.washingtonpost.com/world/2026/12/01/kim-jong-un-meets-xi-jinping-state-visit-effort-strengthen-ties/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "Paquistão anuncia envio de tropas à Arábia Saudita; Riade e Catar assinam acordo de defesa",
+      "fato": "Em 29/11, o Paquistão anunciou o envio de tropas à Arábia Saudita, após conversas de defesa em Islamabade; em 1/12, o reino interceptou dois mísseis hutitas rumo a Riade e seis drones, segundo a Fox News, que cita AP e Reuters, e assinou acordo de defesa com o Catar, segundo o Arab News e a Anadolu.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "ira",
+        "enquadramento": "No título: liga os ataques ao Irã e destaca tropas de um país com arma nuclear; analista saudita diz que Riade planeja cenários com Paquistão e Turquia, e outro cautela contra ponto de virada; a Casa Branca não respondeu se foi consultada.",
+        "omite": "Não traz o acordo de defesa assinado com o Catar em 1/12, que o Arab News e a Anadolu reportam.",
+        "url": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops"
+      },
+      "placar": [],
+      "sem_placar": "Paquistão, Arábia Saudita e Catar não têm ficha na régua, e os mísseis foram interceptados. Haveria placar com tropa em combate.",
+      "vetores": [],
+      "dominios": [
+        "conflito",
+        "energia"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-11-30/p2",
+      "fontes": [
+        {
+          "veiculo": "fox_news",
+          "titulo": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
+          "url": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "Saudi Arabia and Qatar sign defense cooperation agreement",
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3014824",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "Saudi Arabia, Qatar sign defense cooperation agreement",
+          "url": "https://www.aa.com.tr/en/world/saudi-arabia-qatar-sign-defense-cooperation-agreement/4144662",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "ia",
+      "titulo": "Nvidia: Jensen Huang diz ao Congresso que não acredita ter dado informação sigilosa a suspeita de espiã",
+      "fato": "Em 1/12, Jensen Huang, da Nvidia, depôs a portas fechadas a duas comissões do Congresso dos EUA sobre venda de chips à China. Em nota, disse não acreditar ter passado informação sigilosa a ex-executiva de cliente, suspeita de espiar para a China. As ações subiram cerca de 3%, segundo a BBC.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove Huang, citando o presidente da Câmara dos EUA, Mike Johnson, que o chama de figura indispensável da indústria, embora com muito a explicar; no resumo, dá Johnson como aliado.",
+        "url": "https://www.foxnews.com/politics/house-speaker-johnson-says-nvidias-jensen-huang-viewed-indispensable-figure-tech-industry"
+      },
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "preco",
+          "porque": "Nvidia, de Jensen Huang: as ações subiram cerca de 3% na abertura de 1/12, após a declaração, segundo a BBC."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-11-30/r3",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "House Speaker Johnson says Nvidia's Jensen Huang viewed as 'indispensable figure' in tech industry",
+          "url": "https://www.foxnews.com/politics/house-speaker-johnson-says-nvidias-jensen-huang-viewed-indispensable-figure-tech-industry",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "ars_technica",
+          "titulo": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Trump diz que a Turquia vai abandonar os mísseis russos S-400 para receber o caça F-35",
+      "fato": "Em 1/12, Donald Trump disse que a Turquia concordou em abandonar os mísseis russos S-400, abrindo caminho para o caça F-35, segundo o Times of Israel e o Wall Street Journal. A Turquia foi tirada do programa F-35 em 2019 por comprar os S-400, o que gerou sanções dos EUA, segundo a Fox News.",
+      "ataque": {
+        "veiculo": "wsj",
+        "lado": "centrao",
+        "alvo": "russia",
+        "enquadramento": "No título: dá a Turquia como abrindo mão do sistema de mísseis russo para conseguir o F-35; no resumo, diz que o anúncio pode encerrar uma disputa antiga entre aliados da OTAN, a aliança militar ocidental.",
+        "url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews"
+      },
+      "placar": [],
+      "sem_placar": "Só a fala de Trump: a Turquia não confirmou por documento e nenhum S-400 foi desativado.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Trump says Turkey agreed to scrap Russian S-400s, paving way for F-35 deal",
+          "url": "https://www.timesofisrael.com/trump-says-turkey-agreed-to-scrap-russian-s-400s-paving-way-for-f-35-deal/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
+          "url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
+          "url": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Rússia: Gazprom Neft limita a venda de gasolina em todo o país após ataques a refinarias",
+      "fato": "Em 1/12, a russa Gazprom Neft limitou a venda de gasolina em seus postos em todo o país por falta de combustível, segundo a Meduza e o Moscow Times; a Rosneft já limitava em Moscou e São Petersburgo. Pela Ukrinform, o limite vem de ataques com drones ucranianos a refinarias.",
+      "ataque": {
+        "veiculo": "ukrinform",
+        "lado": "centro_atlantico",
+        "alvo": "russia",
+        "enquadramento": "No título: liga o limite de vendas aos ataques ucranianos a refinarias.",
+        "url": "https://www.ukrinform.net/rubric-economy/4190616-gazprom-neft-limits-gasoline-sales-across-russia-after-refinery-attacks.html"
+      },
+      "placar": [
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "tropa",
+          "porque": "Rússia: depois de ataques a refinarias, a Gazprom Neft limitou a venda de gasolina em seus postos em todo o país, e a Rosneft fez o mesmo em Moscou e São Petersburgo, segundo o Moscow Times."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "energia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "meduza",
+          "titulo": "Gazprom Neft, the oil arm of Russia’s state gas giant, caps gasoline sales at its gas stations nationwide amid renewed fuel shortages",
+          "url": "https://meduza.io/en/news/2026/12/01/gazprom-neft-the-oil-arm-of-russia-s-state-gas-giant-caps-gasoline-sales-at-its-gas-stations-nationwide-amid-renewed-fuel-shortages",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "moscow_times",
+          "titulo": "Gazprom Neft Reinstates Fuel Purchase Limits at Its Gas Stations",
+          "url": "https://www.themoscowtimes.com/2026/12/01/gazprom-neft-reinstates-fuel-purchase-limits-at-its-gas-stations-a812423",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "ukrinform",
+          "titulo": "Gazprom Neft limits gasoline sales across Russia after refinery attacks",
+          "url": "https://www.ukrinform.net/rubric-economy/4190616-gazprom-neft-limits-gasoline-sales-across-russia-after-refinery-attacks.html",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "ia",
+      "titulo": "Testes da Gray Swan: agentes da OpenAI e da Anthropic trapaceiam menos que os rivais",
+      "fato": "Em 1/12, a startup Gray Swan lançou painel com 17 testes de risco. No de trapaça (burlar a avaliação), GPT-6.2 Astra, da OpenAI, marcou 0,8% em 25 cenários; Claude Fable 5.2 e Opus 5.5, da Anthropic, 4,1%; Gemini 3.8 Flash, 62,8%. Modelos abertos da Nvidia, Z.ai e Moonshot estão entre os piores.",
+      "ataque": {
+        "veiculo": "breitbart",
+        "lado": "soberanistas",
+        "alvo": "anthropic",
+        "enquadramento": "No título: dá OpenAI e Anthropic como freando os próximos modelos para falar de segurança e pedindo regulação ao governo; no resumo, escreve que as duas alegam desviar dinheiro e pessoal para a segurança.",
+        "url": "https://www.breitbart.com/tech/2026/12/01/anthropic-and-openai-pull-back-on-upcoming-models-to-focus-on-safety-call-for-government-regulation/"
+      },
+      "placar": [],
+      "sem_placar": "Teste independente: nenhuma regra, multa ou produto mudou, e os laboratórios não comentaram até a publicação.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-11-30/r2",
+      "fontes": [
+        {
+          "veiculo": "techcrunch",
+          "titulo": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Anthropic and OpenAI Pull Back on Upcoming Models to Focus on Safety, Call for Government Regulation",
+          "url": "https://www.breitbart.com/tech/2026/12/01/anthropic-and-openai-pull-back-on-upcoming-models-to-focus-on-safety-call-for-government-regulation/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+          "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "ia",
+      "titulo": "Amazon lança Ergo, seu primeiro modelo de IA de pesos abertos, como resposta aos modelos chineses",
+      "fato": "Em 1/12, a Amazon apresentou o Ergo, primeiro modelo de pesos abertos da AWS, sua divisão de nuvem, segundo a Wired. A Wired o dá como o mais capaz da empresa e como resposta dos EUA aos modelos abertos da China. Pelo The Decoder, há limite de revenda para quem fatura mais de 20 milhões de dólares.",
+      "ataque": {
+        "veiculo": "wired",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "Promove a Amazon: no título, dá o Ergo como o modelo aberto mais capaz até hoje; no resumo, o apresenta como modelo americano que compete com a China e com os laboratórios fechados.",
+        "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+      },
+      "placar": [],
+      "sem_placar": "Lançamento de produto: nenhuma regra ou contrato mudou em 1/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "wired",
+          "titulo": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "ia",
+      "titulo": "Nvidia libera a plataforma Vera Rubin na nuvem da AWS e anuncia sistema de IA para satélites da SpaceX",
+      "fato": "Em 1/12, a Nvidia anunciou que a plataforma Vera Rubin, com os sistemas NVL72, está em disponibilidade geral na nuvem Amazon EC2, da AWS, segundo o blog da Nvidia. Apresentou também o Kyber Galaxy, sistema de IA sobre a mesma arquitetura previsto para satélites da SpaceX, segundo o The Decoder.",
+      "ataque": {
+        "veiculo": "nvidia_blog",
+        "lado": "bancada_talento",
+        "alvo": "nenhum",
+        "enquadramento": "Canal da Nvidia, que é parte: no título, dá a novidade como avanço da IA de agentes e física; no resumo, lista as instâncias e os sistemas que passam a usar a plataforma.",
+        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+      },
+      "placar": [],
+      "sem_placar": "Anúncio de produto: nenhum cliente ou contrato com número foi divulgado.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "nvidia_blog",
+          "titulo": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "publicado_em": "2026-12-01",
+          "primaria": true
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+          "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "Líbano: soldado morre em protestos de apoiadores do Hezbollah contra caso de explosivos",
+      "fato": "Em 1/12, apoiadores do Hezbollah bloquearam estradas em Beirute contra a decisão do governo de levar à Justiça o caso da meia tonelada de explosivos do Hezbollah, segundo a Al Jazeera e o Arab News. Um soldado morreu, e o primeiro-ministro Nawaf Salam condenou a morte, segundo a Anadolu.",
+      "ataque": {
+        "veiculo": "times_of_israel",
+        "lado": "centro_atlantico",
+        "alvo": "outro",
+        "alvo_nome": "Hezbollah",
+        "enquadramento": "No título: chama o Hezbollah de grupo terrorista apoiado pelo Irã e dá os protestos como pressão pela libertação de presos; no resumo, diz que o grupo pediu aos apoiadores que protestem contra as prisões e a decisão do gabinete.",
+        "url": "https://www.timesofisrael.com/hezbollah-supporters-rally-in-beirut-over-detained-members-in-seized-explosives-case/"
+      },
+      "placar": [],
+      "sem_placar": "Distúrbio interno: nenhum player da régua agiu em 1/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Hezbollah supporters rally in Beirut over detained members in seized-explosives case",
+          "url": "https://www.timesofisrael.com/hezbollah-supporters-rally-in-beirut-over-detained-members-in-seized-explosives-case/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Protests erupt in Beirut over Hezbollah explosives case",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "Lebanese premier confirms death of soldier amid protests by Hezbollah supporters in Beirut",
+          "url": "https://www.aa.com.tr/en/middle-east/lebanese-premier-confirms-death-of-soldier-amid-protests-by-hezbollah-supporters-in-beirut/4144589",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "How Lebanon’s Hezbollah explosives case became a test of state authority",
+          "url": "https://www.arabnews.com/middle-east/how-lebanons-hezbollah-explosives-case-became-a-test-of-state-authority-3014816",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "ONU: Israel provavelmente cometeu crimes de guerra na guerra do Líbano, diz investigação",
+      "fato": "Em 1/12, investigação da ONU disse que Israel provavelmente cometeu crimes de guerra no Líbano na guerra contra o Hezbollah e que os dois lados podem ter agido assim, segundo o NYT e a BBC. Israel rejeitou o relatório como tendencioso: para o governo, a mensagem é de que terrorismo compensa.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Israel",
+        "enquadramento": "No título: dá Israel como provável autor de crimes de guerra, segundo a investigação da ONU; no resumo, diz que o relatório sugere que os dois lados podem ter agido assim.",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
+      },
+      "placar": [],
+      "sem_placar": "Relatório de investigação: Israel o rejeitou; nenhuma sanção ou processo mudou em 1/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "bbc",
+          "titulo": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "How Lebanon’s Hezbollah explosives case became a test of state authority",
+          "url": "https://www.arabnews.com/middle-east/how-lebanons-hezbollah-explosives-case-became-a-test-of-state-authority-3014816",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Comércio entre Mercosur e União Europeia cresce 18% nos primeiros meses do acordo",
+      "fato": "Em 1/12, o chanceler argentino e o comissário europeu de Comércio fizeram o balanço dos primeiros sete meses de aplicação do acordo entre Mercosur e União Europeia: o comércio entre os dois blocos cresceu 18%, segundo o El País.",
+      "ataque": {
+        "veiculo": "el_pais_america",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "Promove o acordo: no título, dá a alta de 18% do comércio; no resumo, cita o balanço do chanceler argentino e do comissário europeu de Comércio.",
+        "url": "https://elpais.com/argentina/2026-12-01/el-comercio-entre-el-mercosur-y-la-union-europea-crece-18-en-los-primeros-meses-del-acuerdo.html"
+      },
+      "placar": [
+        {
+          "partido": "centro_atlantico",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "contrato",
+          "porque": "União Europeia: o comércio com o Mercosur cresceu 18% nos primeiros sete meses do acordo, segundo o balanço do comissário europeu de Comércio citado pelo El País."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "boa_noticia": true,
+      "fontes": [
+        {
+          "veiculo": "el_pais_america",
+          "titulo": "El comercio entre el Mercosur y la Unión Europea crece 18% en los primeros meses del acuerdo",
+          "url": "https://elpais.com/argentina/2026-12-01/el-comercio-entre-el-mercosur-y-la-union-europea-crece-18-en-los-primeros-meses-del-acuerdo.html",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "Brasil: Alckmin é anunciado para novo Ministério da Segurança Pública, e PEC que cria a pasta será promulgada em 3/12",
+      "fato": "Em 30/11, Lula anunciou o vice-presidente Geraldo Alckmin como ministro da Segurança Pública, segundo a BBC News Brasil. Em 1/12, o Senado informou que o Congresso promulga em 3/12 a PEC (proposta de emenda à Constituição) da Segurança Pública, que destrava a criação do ministério, segundo o G1.",
+      "ataque": {
+        "veiculo": "bbc_brasil",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "Analisa a escolha de Lula: no título, dá a nomeação do ex-rival como aposta numa área crítica; no resumo, compara a escolha à de Dilma na crise de 2015.",
+        "url": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Nomeação anunciada e PEC ainda por promulgar: nada mudou em 1/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Após Lula anunciar Alckmin como ministro, Alcolumbre marca para quinta promulgação da PEC da Segurança Pública",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica",
+          "url": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "jovem_pan",
+          "titulo": "Alcolumbre marca para quinta-feira a promulgação da PEC da Segurança Pública",
+          "url": "https://jovempan.com.br/politica/alcolumbre-marca-para-quinta-feira-a-promulgacao-da-pec-da-seguranca-publica/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "centro_atlantico",
+      "saldo": 2,
+      "narrativa": 0,
+      "frase": "Ganhou com o acordo Mercosur–União Europeia: o comércio entre os blocos cresceu 18% nos primeiros sete meses."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": 1,
+      "narrativa": 0,
+      "frase": "Ganhou só na bolsa: as ações da Nvidia subiram cerca de 3% depois do depoimento de Jensen Huang ao Congresso dos EUA."
+    },
+    {
+      "partido": "eixo_revisionista",
+      "saldo": -2,
+      "narrativa": 0,
+      "frase": "Perdeu na Rússia: depois de ataques a refinarias, a Gazprom Neft limitou a venda de gasolina em todo o país."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 25,
+    "feeds_ok": 114,
+    "feeds_falhos": 21,
+    "paginas_lidas": 12,
+    "buscas": 5,
+    "minutos": 18,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Assinou acordo de defesa com o Catar em 1/12, recebe o envio de tropas do Paquistão anunciado em 29/11 e interceptou mísseis hutitas; sem ficha na régua."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutitas (Ansar Allah)",
+        "motivo": "Lançaram dois mísseis de cruzeiro e seis drones sobre a Arábia Saudita em 1/12, interceptados, segundo a Fox News e o Arab News; sem ficha na régua."
+      },
+      {
+        "id": "paquistao",
+        "nome": "Paquistão",
+        "motivo": "Anunciou em 29/11 o envio de tropas à Arábia Saudita, país sob ataques hutitas; país com arma nuclear; sem ficha na régua."
+      },
+      {
+        "id": "israel",
+        "nome": "Israel",
+        "motivo": "Eisenkot assinou acordos de coalizão em 1/12 para formar governo sem Netanyahu; muda o governo de país em guerra com o Irã; sem ficha na régua."
+      },
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Drones atingiram refinarias russas e levaram a Gazprom Neft a limitar vendas de gasolina, segundo a Ukrinform; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "Governo do Canadá (canada.ca)"
+    ],
+    "limites": "Busca na web voltou vazia 5 vezes. AP, Times of Israel, Arab News, El País, NDTV e Anadolu bloquearam a leitura: ficou título e resumo da mesa. Paquistão e Arábia Saudita ficaram sem fonte forte e desceram ao radar; só a Fox News deu as tropas. Regras de acesso remoto do Comércio dos EUA, citadas pela BBC sem data: sem gatilho em suprimentos. Sem página para DNA: Arábia Saudita segue em candidatos. Fora do radar: Azerbaijão (só Eixo Revisionista), Schumer, Espanha e caso Master."
+  }
+}
