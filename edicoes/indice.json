@@ -1,7 +1,45 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T21:27:04Z",
+  "atualizado_em": "2026-12-02T21:30:21Z",
   "edicoes": [
+    {
+      "data": "2026-12-02",
+      "arquivo": "edicoes/2026-12-02.json",
+      "texto": "edicoes/2026-12-02.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "eixo_revisionista": 2,
+        "bancada_talento": 1,
+        "soberanistas": -2
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 94.79,
+        "wti": 86.41,
+        "gas_natural": 3.49,
+        "trigo": 217.4,
+        "milho": 181.3,
+        "soja": 467.0,
+        "fao_ffpi": 133.9,
+        "usd_brl": 5.5912,
+        "ouro": 3600.4,
+        "vix": 19.26
+      },
+      "resumo": "Rússia mata ao menos 17 na Ucrânia e atinge a embaixada da Alemanha em Kiev; Congresso dos EUA aprova projeto dos arquivos Epstein; Huang, da Nvidia, depõe por quase 12 horas e democratas miram o governo Trump; Sanders pede pausa na IA",
+      "gerada_em": "2026-12-02T21:30:21Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-01",
       "arquivo": "edicoes/2026-12-01.json",

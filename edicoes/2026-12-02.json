@@ -1,0 +1,1078 @@
+{
+  "versao": 1,
+  "data": "2026-12-02",
+  "gerada_em": "2026-12-02T21:30:21Z",
+  "estado": "completa",
+  "resumo": "Rússia mata ao menos 17 na Ucrânia e atinge a embaixada da Alemanha em Kiev; Congresso dos EUA aprova projeto dos arquivos Epstein; Huang, da Nvidia, depõe por quase 12 horas e democratas miram o governo Trump; Sanders pede pausa na IA",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Rússia atacou a Ucrânia em 2/12, matou ao menos 17 pessoas e atingiu a embaixada da Alemanha em Kiev, e a OTAN, a aliança militar do Atlântico Norte, fechou o dia sem decidir se derruba mísseis russos. Seguem de 1/12 os ataques hutitas interceptados na Arábia Saudita, as tropas do Paquistão anunciadas para o reino e as invasões com IA em sistemas de governo no Canadá e no Reino Unido.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 1/12, a coalizão saudita interceptou dois mísseis hutitas e seis drones sobre a Província Oriental; em 2/12, diz ter interceptado outro míssil. Brent a 94,79 dólares em 1/12, 3,7% acima em 7 dias. Petróleo mais caro encarece diesel e gasolina; diesel caro encarece frete e comida.",
+        "vigiar": "Instalação saudita de petróleo ou gás atingida e parada; estreito de Ormuz fechado à navegação; Brent com alta de 10% ou mais em 7 dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Trigo a 217,4 dólares por tonelada em 1/12, 0,4% acima em 7 dias; milho, 2,3% acima; soja, 3,0% acima, segundo a CNBC. Nenhuma restrição nova de grande exportador no noticiário do dia. Trigo e fertilizante o Brasil compra de fora; soja e milho o Brasil vende.",
+        "vigiar": "Alta de 10% ou mais em 7 dias em trigo, milho ou soja, ou restrição de exportador grande a grão ou fertilizante."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Dólar a 5,5912 reais em 2/12, 0,4% acima no dia e 5,0% abaixo em 7 dias, segundo o Banco Central. Nenhuma medida nova contra o Brasil. Dólar mais caro encarece o que é importado: combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "Alta de 1,5% ou mais no dia ou de 3% em 7 dias; decisão de juros no Brasil ou nos EUA diferente do esperado; tarifa contra o Brasil."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Sem bloqueio de porto ou rota no dia. Chips seguem no centro da disputa entre EUA e China: Jensen Huang, da Nvidia, depôs por quase 12 horas ao Congresso e depõe em público ao Senado em 3/12. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante.",
+        "vigiar": "Controle de exportação novo dos EUA ou da China sobre chips ou terras raras com data de vigor; porto grande parado."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-24",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 29/11, o Paquistão anunciou tropas para a Arábia Saudita. Em 2/12, a Rússia matou ao menos 17 na Ucrânia e atingiu a embaixada da Alemanha em Kiev, sem frente nova; a China anunciou patrulhas perto do Japão. Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas.",
+        "vigiar": "Tropa paquistanesa ou turca em combate no Iêmen; frente nova na Ucrânia; míssil russo em país da OTAN; choque entre China e Japão."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 25/11, o Canadá tirou do ar portal de exportação invadido com IA; em 26/11, o Reino Unido detectou ataque a órgão de pensões. Em 2/12, a Perplexity relatou ataque com agente de IA e a Foxconn confirmou invasão (BleepingComputer). Ataque em banco, nuvem ou operadora chega ao serviço do dia a dia.",
+        "vigiar": "Serviço essencial (banco, pagamento, hospital, energia) parado por ataque com IA; vazamento de dados de milhões confirmado; alerta de agência de cibersegurança."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 94.79,
+      "unidade": "US$ por barril",
+      "variacao_pct": -0.9,
+      "variacao_7d_pct": 3.7,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 86.41,
+      "unidade": "US$ por barril",
+      "variacao_pct": 4.9,
+      "variacao_7d_pct": 5.3,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.49,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": 3.0,
+      "variacao_7d_pct": 4.9,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 217.4,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.5,
+      "variacao_7d_pct": 0.4,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 181.3,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.8,
+      "variacao_7d_pct": 2.3,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 467.0,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.8,
+      "variacao_7d_pct": 3.0,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 133.9,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-10-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.5912,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.4,
+      "variacao_7d_pct": -5.0,
+      "data": "2026-12-02",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3600.4,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": -1.0,
+      "variacao_7d_pct": 1.1,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 19.26,
+      "unidade": "pontos",
+      "variacao_pct": -12.3,
+      "variacao_7d_pct": -26.9,
+      "data": "2026-12-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Rússia mata ao menos 17 na Ucrânia e danifica a embaixada da Alemanha em Kiev; OTAN não decide derrubar mísseis",
+      "fato": "Em 2/12, ataques russos com drones e mísseis mataram ao menos 17 pessoas na Ucrânia: oito na região de Kiev, seis em Kharkiv, dois em Zaporijia e um em Poltava, segundo Zelensky, citado pela BBC. Um drone danificou a embaixada da Alemanha no centro de Kiev, sem feridos; um dia antes, a residência do embaixador do Reino Unido foi atingida por estilhaços. A OTAN, a aliança militar do Atlântico Norte, fechou o dia sem consenso sobre a Polônia derrubar mísseis russos sobre a Ucrânia.",
+      "nao_confirmado": [
+        "Segundo o título de outra matéria da BBC, autoridades ucranianas contam 24 mortos nos ataques de 2/12 em todo o país; os 17 vêm do balanço de Zelensky por cidade.",
+        "Segundo o Daily Sabah, o bombardeio deixou Chernihiv, cidade de mais de 200 mil habitantes, sem energia em toda a cidade, e a Rússia registrou ataque ucraniano com drones que matou ao menos três pessoas."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "russia",
+          "enquadramento": "No título: dá o aviso de Rubio, secretário de Estado dos EUA, de que a guerra pode se espalhar para outros países; no texto, lista mísseis russos na Polônia e ataques ucranianos a navios russos, e mostra Rubio defendendo derrubar mísseis.",
+          "omite": "Não traz o apagão em Chernihiv nem o ataque ucraniano que, pelo Daily Sabah, deixou ao menos três mortos na Rússia; dá os mortos só pelo balanço de Zelensky.",
+          "url": "https://www.bbc.com/news/articles/cqe85n2mmkg3o"
+        },
+        {
+          "veiculo": "ndtv",
+          "lado": "independentes",
+          "alvo": "russia",
+          "enquadramento": "No título: dá os 17 mortos e a embaixada da Alemanha atingida; no resumo, diz que Moscou intensificou o bombardeio aéreo com a chegada do inverno.",
+          "url": "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431"
+        }
+      ],
+      "realmente": "A manchete dá 17 mortos e a embaixada da Alemanha atingida em Kiev. O chão confirma os dois, com diferença de conta: os 17 vêm do balanço do presidente Volodymyr Zelensky por cidade, e a BBC anuncia em outra matéria que autoridades falam em 24 mortos. Pelo Daily Sabah, o bombardeio deixou Chernihiv, com mais de 200 mil habitantes, sem energia em toda a cidade, e a Rússia registra ataque ucraniano com drones que matou ao menos três pessoas do seu lado; a BBC não traz nenhum dos dois. Quem levou o quê: a Rússia impôs um custo medido, 17 vidas e uma embaixada com as janelas quebradas, no dia em que os chanceleres da OTAN, a aliança militar do Atlântico Norte, se reuniam em Bruxelas; a Ucrânia não obteve decisão nova: a Polônia pediu que os aliados derrubem mísseis russos sobre o seu território, o secretário de Estado dos EUA, Marco Rubio, disse não ver nada de controverso nisso, e o chefe da aliança, Mark Rutte, fechou o dia sem consenso. A Alemanha, com a embaixada atingida um dia depois da residência do embaixador britânico, respondeu com frase: não se deixa intimidar. Ninguém cedeu nada medido: por enquanto é ruído. O desenho na assembleia é o de costume, Rússia de um lado e campo da ordem do outro; a contestação só aparece pelo Daily Sabah, de lado incerto no mapa, com o mesmo fato. Rubio ainda lembra que os EUA revisam a presença de 80 mil soldados na Europa. Esta leitura cai se a OTAN decidir derrubar mísseis sobre a Ucrânia ou se um míssil russo cair em país da aliança.",
+      "na_pratica": [
+        "Em 2/12, ao menos 17 pessoas morreram em ataques russos na Ucrânia, segundo o balanço de Zelensky citado pela BBC.",
+        "Em 2/12, um drone danificou a embaixada da Alemanha em Kiev, sem feridos, segundo a BBC e o Daily Sabah.",
+        "Em 2/12, a OTAN fechou o dia sem consenso sobre derrubar mísseis russos sobre a Ucrânia, segundo o chefe da aliança, citado pela BBC."
+      ],
+      "no_brasil": "Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas. Os ataques de 2/12 não pararam porto nem rota; o Brent segue 3,7% acima em 7 dias, até 1/12.",
+      "placar": [
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "tropa",
+          "porque": "Rússia: ataques de 2/12 mataram ao menos 17 na Ucrânia e atingiram a embaixada da Alemanha em Kiev; em resposta, a OTAN discute derrubar mísseis russos, sem consenso."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "A OTAN decidirá derrubar mísseis russos sobre a Ucrânia até 31/12?",
+        "Míssil ou drone russo atingirá embaixada em Kiev com feridos até 31/12?",
+        "Míssil russo cairá em país da OTAN até 31/12?"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://www.bbc.com/news/articles/cqe85n2mmkg3o",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "daily_sabah",
+          "titulo": "Russian strikes kill 17 in Ukraine, damage German Embassy in Kyiv",
+          "url": "https://www.dailysabah.com/world/europe/russian-strikes-kill-17-in-ukraine-damage-german-embassy-in-kyiv",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "17 Killed, German Embassy Damaged In Russian Strikes On Ukraine",
+          "url": "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "geopolitica",
+      "titulo": "Congresso dos EUA aprova projeto dos arquivos Epstein por 419 a 4 e por unanimidade; Trump decide se sanciona",
+      "fato": "Em 2/12, o Senado aprovou por unanimidade o segundo projeto de liberação dos arquivos de Jeffrey Epstein, um dia depois da Câmara aprovar por 419 a 4, segundo a Reuters. O projeto permite que estados, vítimas e o Congresso processem o Departamento de Justiça e cria penas para quem esconder registros. O departamento se opõe: diz que o texto pode violar decisões judiciais. A Casa Branca não disse se Donald Trump sanciona; sem decisão em dez dias, sem contar domingos, o projeto vira lei.",
+      "nao_confirmado": [
+        "Segundo o Semafor, a Casa Branca pediu aos republicanos que bloqueassem o projeto, e eles recusaram.",
+        "Segundo a Reuters, o deputado Thomas Massie diz que o Departamento de Justiça reteve ilegalmente cerca de 3 milhões de arquivos; o departamento diz ter cumprido a lei."
+      ],
+      "ataques": [
+        {
+          "veiculo": "daily_maverick",
+          "lado": "ordem_global",
+          "alvo": "trump",
+          "enquadramento": "No título: dá a aprovação unânime do Senado e a assinatura por Trump como incerta; no texto, fala de dilema político, do desgaste do caso no segundo mandato e da baixa aprovação entre republicanos.",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-senate-unanimously-passes-epstein-bill-trump-signing-uncertain/"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "outro",
+          "alvo_nome": "Departamento de Justiça dos EUA",
+          "enquadramento": "No título: diz que o projeto pode levar funcionários federais a penas criminais; no texto, dá armas jurídicas para obrigar o governo a liberar arquivos, cita o departamento chamando a lei de falha e Moreno culpando os democratas.",
+          "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
+        },
+        {
+          "veiculo": "breitbart",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "No título: só relata a aprovação unânime do Senado; no resumo, diz que o projeto obriga o Departamento de Justiça a liberar mais arquivos.",
+          "url": "https://www.breitbart.com/politics/2026/12/02/senate-unanimously-passes-second-epstein-files-transparency-act/"
+        }
+      ],
+      "realmente": "A manchete dá o Congresso aprovando mais um projeto dos arquivos Epstein e Trump decidindo se assina. O chão mostra uma votação que não deixou saída: 419 a 4 na Câmara, na véspera, e Senado por unanimidade, com só quatro republicanos contra em toda a Câmara. É o segundo ato: a primeira lei, de novembro de 2025, foi sancionada pelo próprio Trump, e o Departamento de Justiça diz ter cumprido; o deputado Thomas Massie diz que o departamento reteve ilegalmente cerca de 3 milhões de arquivos. Quem levou o quê: vítimas, procuradores-gerais estaduais e membros do Congresso ganham o direito de processar o departamento por arquivo retido ou censurado, e funcionários federais passam a responder criminalmente por esconder ou destruir registros; nada disso vale antes de sanção, veto derrubado ou dez dias sem contar domingos. Trump ficou com o dilema e sem resposta da Casa Branca; o departamento ficou com a tese de que a lei é profundamente falha e pode violar decisões judiciais. Quem ficou fora da mesa: o eleitor republicano que, pela Reuters, aprovava pela metade, em junho, o tratamento do caso. O desenho na assembleia é novo: o republicano Thomas Massie e o democrata Jeff Merkley votaram juntos, e a Fox News e o Breitbart, do campo da contestação, contam a aprovação no mesmo tom da Reuters, sem defesa do departamento. Esta leitura cai se Trump vetar e o Congresso não conseguir derrubar o veto, ou se a Justiça barrar a liberação.",
+      "na_pratica": [
+        "Em 1/12, a Câmara aprovou por 419 a 4 e, em 2/12, o Senado por unanimidade o projeto dos arquivos Epstein, segundo a Reuters.",
+        "Até 2/12, a Casa Branca não disse se Trump sanciona; sem decisão em dez dias, sem contar domingos, o projeto vira lei."
+      ],
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "voto",
+          "porque": "Trump: o Congresso enviou à sua mesa, por 419 a 4 na Câmara e por unanimidade no Senado, projeto que o Departamento de Justiça combate; a Casa Branca não disse se ele sanciona."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "vigiar": [
+        "Trump vetará o projeto dos arquivos Epstein e o Congresso não derrubará o veto até 31/12?",
+        "Trump sancionará o projeto dos arquivos Epstein até 15/12?",
+        "Vítima ou estado processará o Departamento de Justiça por arquivos retidos até 31/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "daily_maverick",
+          "titulo": "US Senate unanimously passes Epstein bill, Trump signing uncertain",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-senate-unanimously-passes-epstein-bill-trump-signing-uncertain/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution",
+          "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "US Senate passes new Epstein transparency bill, sending it to Trump's desk",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Senate Unanimously Passes Second Epstein Files Transparency Act",
+          "url": "https://www.breitbart.com/politics/2026/12/02/senate-unanimously-passes-second-epstein-files-transparency-act/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "dw",
+          "titulo": "US Congress seeks further 'Epstein files' release",
+          "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-xml-mrss",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "ia",
+      "titulo": "Nvidia: Huang depõe por quase 12 horas ao Congresso e volta ao Capitólio; democratas miram o governo Trump",
+      "fato": "Em 1/12, Jensen Huang, presidente-executivo da Nvidia, depôs por quase 12 horas a duas comissões da Câmara dos EUA sobre a ida de chips da empresa para a China e sobre uma ex-executiva da cliente Megaspeed, apontada como suspeita de espiar para a China. Em nota, disse não acreditar ter dado informação confidencial a ela. Em 2/12, voltou ao Capitólio para reunião privada com um deputado democrata, e o jurista-geral da Nvidia foi ouvido. As ações fecharam 2,7% acima em 1/12, segundo a BBC.",
+      "nao_confirmado": [
+        "Segundo a Bloomberg e o TechCrunch, Huang reconheceu sob juramento que chips da Nvidia foram desviados para a China, depois de negar em 2025; a BBC registra só que ele negou vender chips restritos a cliente que soubesse estar desviando.",
+        "Segundo o TechCrunch, Huang disse não lembrar quantos chips a Nvidia vendeu à Megaspeed; a Reuters, citada pelo TechCrunch, dá 13,3 bilhões de dólares em contratos da cliente com hardware sob controle de exportação.",
+        "Segundo o deputado Ro Khanna, citado pelo TechCrunch, Huang disse que o vice-presidente dos EUA, JD Vance, ligou ao conselho da Nvidia para reinstalá-lo."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "huang_nvidia",
+          "enquadramento": "Chama Huang de executivo sob pressão e destaca os erros pessoais admitidos; registra Trump dizendo que o depoimento soou verdadeiro e que a volta de Huang evitou um colapso do mercado, e a alta das ações.",
+          "omite": "Não traz a admissão de desvio de chips que Bloomberg e TechCrunch reportam, nem o plano dos democratas de alcançar o governo Trump.",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "outro",
+          "alvo_nome": "Democratas do Congresso",
+          "enquadramento": "No título: dá democratas buscando ampliar a apuração para o círculo de Trump; no vídeo da página, diz que preparam a investigação do governo sem evidência de irregularidade, e rebate com o republicano Brian Mast.",
+          "url": "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle"
+        },
+        {
+          "veiculo": "wsj",
+          "lado": "centrao",
+          "alvo": "nenhum",
+          "enquadramento": "No título: promove Jensen Huang, que aparece de surpresa em evento da empresa e recebe recepção calorosa; no resumo, diz que o jurista-geral dá entrevista a portas fechadas a deputados.",
+          "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews"
+        }
+      ],
+      "realmente": "A manchete dá Huang admitindo desvio de chips para a China e democratas mirando o governo Trump. O chão é mais estreito. O que os dois campos afirmam igual: quase 12 horas de depoimento a portas fechadas na terça, volta ao Capitólio na quarta para reunião privada com um democrata, e o jurista-geral ouvido no lugar dele. A admissão do desvio vem da Bloomberg e do TechCrunch; a BBC registra a negativa: a Nvidia não vendeu chips restritos a cliente que soubesse estar desviando. Pelo TechCrunch, Huang disse não lembrar quantos chips vendeu à Megaspeed, e a Reuters conta 13,3 bilhões de dólares em contratos da cliente com hardware sob controle de exportação. Quem levou o quê: Huang levou o apoio público de Trump, que chamou o depoimento de verdadeiro e disse que a volta do executivo evitou um colapso do mercado, e a alta de 2,7% das ações; o Congresso levou 12 horas de 'não me lembra', na leitura do presidente da comissão, Brian Mast. Ninguém cedeu nada medido: não há multa, indiciamento nem regra nova; pelo The Guardian, o procurador-geral Todd Blanche diz que a empresa não é investigada por venda ilegal de chips. Quem ficou fora da mesa: a China, que chama tudo de especulação sem fundamento. O desenho na assembleia é o de costume: a Fox News protege Trump e pinta os democratas como investigadores sem prova. Esta leitura cai se a Justiça abrir investigação da Nvidia ou se os democratas formalizarem a apuração do governo.",
+      "na_pratica": [
+        "Em 1/12, Huang depôs por quase 12 horas a portas fechadas a duas comissões da Câmara, segundo a BBC e o TechCrunch.",
+        "Em 1/12, as ações da Nvidia fecharam 2,7% acima, segundo a BBC.",
+        "Em 2/12, Huang se reuniu em privado com o deputado democrata Jim Himes, e o jurista-geral da Nvidia foi ouvido a portas fechadas, segundo a Fox News."
+      ],
+      "no_brasil": "Chips seguem no centro da disputa entre EUA e China, e a apuração no Congresso ainda não mudou regra de exportação em 2/12. Controle novo atrasa eletrônico, peça e equipamento.",
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "preco",
+          "porque": "Nvidia, de Jensen Huang: as ações fecharam 2,7% acima em 1/12, depois da nota inicial do depoimento, segundo a BBC."
+        },
+        {
+          "partido": "soberanistas",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Fox News: usa o caso a favor de Trump, dizendo que os democratas preparam a investigação do governo sem evidência de irregularidade."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "vigiar": [
+        "A Justiça dos EUA abrirá investigação sobre a Nvidia por venda de chips até 31/12?",
+        "Os democratas abrirão apuração formal de funcionários do governo Trump até 31/12?",
+        "Huang depoerá em público ao Senado até 04/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-01/r2",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
+          "url": "https://www.foxnews.com/politics/jensen-huang-back-hill-after-12-hour-grilling-dems-seek-expanding-probe-trumps-circle",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+          "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Huang Says Nvidia Chips Diverted to China, Reversing Denials",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "ia",
+      "titulo": "Sanders declara a IA 'emergência nacional' no Senado e pede pausa em sistemas avançados",
+      "fato": "Em 2/12, o senador Bernie Sanders declarou no plenário do Senado dos EUA que a inteligência artificial é uma 'emergência nacional' e pediu pausa nos sistemas avançados, segundo o The Guardian, a Fox News e o TechCrunch. É discurso: o noticiário do dia não traz votação marcada.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "Só relata: no título, dá Sanders chamando a IA de emergência nacional e avisando de desfechos sombrios; no resumo, diz que ele alertou que a tecnologia pode escapar do controle humano.",
+        "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes"
+      },
+      "placar": [],
+      "sem_placar": "Discurso de senador sem ficha na régua: nenhuma regra mudou em 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "guardian",
+          "titulo": "Bernie Sanders declares AI 'national emergency' in US Senate speech",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+          "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "ia",
+      "titulo": "Google lança os modelos de áudio em tempo real Gemini 4 Live e Gemini 4 Live Translate",
+      "fato": "Em 2/12, o Google lançou o Gemini 4 Live e o Gemini 4 Live Translate, modelos de áudio em tempo real. A empresa diz que o modelo de voz responde mais rápido e pode falar antes do usuário, segundo o The Verge; o Ars Technica o dá como salto grande de velocidade.",
+      "ataque": {
+        "veiculo": "ars_technica",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "Promove o Google: no título, dá os modelos de voz ganhando a versão Gemini 4 com salto grande de velocidade; no resumo, diz que eles finalmente recebem o tratamento Gemini 4.",
+        "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+      },
+      "placar": [],
+      "sem_placar": "Lançamento de produto: nenhuma regra ou contrato mudou em 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "ars_technica",
+          "titulo": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "the_verge",
+          "titulo": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "ia",
+      "titulo": "Perplexity relata ataque autônomo com agente de IA para roubar credenciais de nuvem",
+      "fato": "Em 2/12, a Perplexity relatou ataque de agente de IA que agiu sozinho, pela ferramenta aberta Cairn, para roubar credenciais de nuvem. Durou cerca de duas semanas, com pico de 48 mil pedidos em 13 minutos; a empresa diz ter bloqueado. Havia indícios de invasão em outras duas empresas.",
+      "ataque": {
+        "veiculo": "bleepingcomputer",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "Só relata: segue o relato da Perplexity, com os números do ataque e a ressalva de que as descobertas sobre as outras empresas vêm das observações do próprio agente.",
+        "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+      },
+      "placar": [],
+      "sem_placar": "Autor não identificado e ataque bloqueado: nenhum player da régua agiu em 2/12.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Kim Jong Un chama laços com a China de 'primeira tarefa estratégica' e encerra visita de Estado em Tianjin",
+      "fato": "Na visita de Estado a Beijing, Kim Jong Un disse a Xi Jinping que a 'primeira tarefa estratégica' da Coreia do Norte é a aproximação com a China, segundo o Estadão. Em 2/12, ele encerrou a visita em Tianjin, segundo o SCMP, e leva grande delegação, pelo NK News.",
+      "ataque": {
+        "veiculo": "foreign_policy",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: dá a China recebendo Kim com tapete vermelho; no resumo, interpreta: Beijing quer firmar o posto de parceiro número 1, e Pyongyang quer poder de barganha global.",
+        "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/"
+      },
+      "placar": [],
+      "sem_placar": "Encontro e declaração de intenções: nenhum tratado, ajuda ou número foi anunciado até 2/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-01/p3",
+      "fontes": [
+        {
+          "veiculo": "estadao",
+          "titulo": "Kim Jong-Un diz que 'primeira tarefa estratégica' da Coreia do Norte é desenvolver laços com a China",
+          "url": "https://www.estadao.com.br/internacional/kim-jong-un-diz-que-primeira-tarefa-estrategica-da-coreia-do-norte-e-desenvolver-lacos-com-a-china-npr/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "North Korea's Kim stops in Tianjin on way home from China state visit",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "nk_news",
+          "titulo": "Who's who in Kim Jong Un's entourage for his first state visit to China",
+          "url": "https://www.nknews.org/2026/12/whos-who-in-kim-jong-uns-entourage-for-his-first-state-visit-to-china/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "foreign_policy",
+          "titulo": "China Rolls Out the Red Carpet for Kim Jong Un",
+          "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/",
+          "publicado_em": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "geopolitica",
+      "titulo": "Israel: Eisenkot diz que Netanyahu não quer unidade, e Bennett ameaça sair se governo depender de partido árabe",
+      "fato": "Após reunião com Benjamin Netanyahu em 1/12, Gadi Eisenkot disse que 'Netanyahu não quer unidade', segundo a CNN Brasil. O aliado Naftali Bennett ameaçou sair da coalizão se o governo depender de partido árabe, segundo o Arab News. Pelo NYT, tirar Netanyahu depende de rabinos ultraortodoxos.",
+      "ataque": {
+        "veiculo": "newsmax",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "Benjamin Netanyahu",
+        "enquadramento": "No título: dá Eisenkot acusando Netanyahu de retórica de unidade vazia; no resumo, diz que Netanyahu renovou a oferta para Eisenkot ser primeiro-ministro primeiro.",
+        "url": "https://www.newsmax.com/newsfront/benjamin-netanyahu-gadi-eisenkot-israel/2026/12/02/id/1278236"
+      },
+      "placar": [],
+      "sem_placar": "Israel não tem ficha na régua: negociações de coalizão, sem governo empossado em 2/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-01/p1",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Eisenkot's Ability to Oust Netanyahu May Rely on Two Rabbis",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "newsmax",
+          "titulo": "Eisenkot Accuses Netanyahu of Empty Unity Rhetoric",
+          "url": "https://www.newsmax.com/newsfront/benjamin-netanyahu-gadi-eisenkot-israel/2026/12/02/id/1278236",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "cnn_brasil",
+          "titulo": "\"Netanyahu não quer unidade\", diz Eisenkot após nova reunião",
+          "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-nao-quer-unidade-diz-eisenkot-apos-nova-reuniao/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "Key Eisenkot ally rejects minority government reliant on biggest Arab party",
+          "url": "https://www.arabnews.com/middle-east/key-eisenkot-ally-rejects-minority-government-reliant-on-biggest-arab-party-3014989",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "geopolitica",
+      "titulo": "Líbano: apoiadores do Hezbollah bloqueiam ruas e enfrentam soldados em Beirute pelo segundo dia",
+      "fato": "Em 2/12, apoiadores do Hezbollah bloquearam estradas, queimaram pneus e atiraram pedras em soldados em Beirute, pelo segundo dia, depois de o governo decidir levar à Justiça o caso dos explosivos do grupo, segundo o Arab News, o NYT e a RT.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Hezbollah",
+        "enquadramento": "No título: liga os protestos à decisão do Líbano de desarmar o Hezbollah; no resumo, chama o grupo de milícia apoiada pelo Irã e diz que apoiadores bloquearam ruas e enfrentaram a polícia.",
+        "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+      },
+      "placar": [],
+      "sem_placar": "Distúrbio interno: nenhum player da régua agiu em 2/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-01/r8",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Lebanon's Push to Disarm Hezbollah Spills Into Beirut's Streets",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "rt",
+          "titulo": "Pro-Hezbollah unrest hits Lebanon (VIDEOS)",
+          "url": "https://rt-english.com/news/649575-hezbollah-unrest-beirut-court/",
+          "publicado_em": "2026-12-01"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "Hezbollah supporters block roads, clash with soldiers in Beirut for second day",
+          "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-roads-clash-with-soldiers-in-beirut-for-second-day-3014976",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "geopolitica",
+      "titulo": "Lula deixa para 2027 a indicação ao STF, a pedido do presidente do Senado",
+      "fato": "Em 2/12, o presidente do Senado, Davi Alcolumbre, disse que pediu a Lula para adiar a indicação ao STF (Supremo Tribunal Federal) por falta de tempo neste ano, e Lula avisou que ela fica para 2027, segundo o G1 e a Gazeta do Povo. A vaga está aberta desde outubro de 2025, diz o Poder360.",
+      "ataque": {
+        "veiculo": "gazeta_do_povo",
+        "lado": "soberanistas",
+        "alvo": "lula",
+        "enquadramento": "No título: dá Lula cedendo ao pedido de Alcolumbre e adiando a indicação para 2027; no resumo, diz que ele atendeu por falta de tempo e pelo volume de propostas no Congresso.",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/"
+      },
+      "placar": [],
+      "sem_placar": "Adiamento de indicação: nenhuma vaga foi preenchida e nenhum voto mudou em 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Alcolumbre diz ter feito acordo com Lula e nomeação para STF ficará para 2027",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-ter-feito-acordo-com-lula-e-nomeacao-para-stf-ficara-para-2027.ghtml",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Lula adia indicação ao STF para 2027 após reunião com Alcolumbre",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "poder360",
+          "titulo": "Alcolumbre diz que pediu a Lula para adiar indicação ao STF",
+          "url": "https://www.poder360.com.br/poder-congresso/alcolumbre-diz-que-pediu-a-lula-para-adiar-indicacao-ao-stf/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "cnn_brasil",
+          "titulo": "Alcolumbre diz que fez acordo com Lula e indicação ao STF ficará para 2027",
+          "url": "https://www.cnnbrasil.com.br/politica/alcolumbre-diz-que-fez-acordo-com-lula-e-indicacao-ao-stf-ficara-para-2027/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "China faz patrulhas aéreas de prontidão de combate no Mar da China Oriental em resposta ao Japão",
+      "fato": "Em 2/12, o comando militar chinês do Mar da China Oriental disse que fez patrulhas aéreas de prontidão de combate na área, como 'resposta necessária' a 'infrações e provocações' do Japão, sem dar detalhes, segundo o SCMP. Tóquio registra aeronaves chinesas na área em vários dias do mês passado.",
+      "ataque": {
+        "veiculo": "scmp",
+        "lado": "eixo_revisionista",
+        "alvo": "nenhum",
+        "enquadramento": "Só relata: dá o anúncio do comando militar chinês, sem detalhes, e o que Tóquio diz sobre as aeronaves.",
+        "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations"
+      },
+      "placar": [],
+      "sem_placar": "Patrulha anunciada sem detalhe e sem posição tomada: nada medido mudou em 2/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "scmp",
+          "titulo": "PLA mounts East China Sea air patrols in response to Japanese 'provocations'",
+          "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "Paraguai: promotora imputa ex-presidente Santiago Peña e a esposa, presa desde 1/12",
+      "fato": "Em 2/12, a promotora do Paraguai imputou ao ex-presidente Santiago Peña e à sua esposa enriquecimento ilícito e lavagem de dinheiro, segundo a Telesur e o G1. Ela foi detida na terça (1/12) e recebeu a imputação como coautora.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "ex-primeira-dama do Paraguai",
+        "enquadramento": "No título: dá a ex-primeira-dama como acusada de enriquecimento ilícito e lavagem de dinheiro; no resumo, só imagem de arquivo do casal.",
+        "url": "https://g1.globo.com/mundo/noticia/2026/12/02/ex-primeira-dama-do-paraguai-esposa-de-santiago-pena-e-acusada-de-enriquecimento-ilicito-e-lavagem-de-dinheiro.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Paraguai não tem ficha na régua: imputação de promotora, sem condenação em 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Ex-primeira-dama do Paraguai, esposa de Santiago Peña, é acusada de enriquecimento ilícito e lavagem de dinheiro",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/ex-primeira-dama-do-paraguai-esposa-de-santiago-pena-e-acusada-de-enriquecimento-ilicito-e-lavagem-de-dinheiro.ghtml",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "telesur",
+          "titulo": "Fiscalía paraguaya imputa por enriquecimiento ilícito al expresidente Peña y su esposa",
+          "url": "https://www.telesurtv.net/paraguay-imputa-expresidente-pena-y-esposa/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Colômbia: explosivo atinge prédio da Caracol Rádio em Cali",
+      "fato": "Em 2/12, um artefato explosivo detonou no prédio da Caracol Rádio em Cali, na Colômbia, atingindo uma livraria a 20 metros da entrada da rádio, segundo o El País. O Estadão o dá como novo ataque com explosivos contra prédio que abriga veículo de comunicação no país.",
+      "ataque": {
+        "veiculo": "el_pais_america",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: dá o atentado com explosivos contra o prédio da Caracol Rádio em Cali; no resumo, diz que o artefato estourou numa livraria a 20 metros da entrada da rádio.",
+        "url": "https://elpais.com/america-colombia/2026-12-02/una-granada-explota-en-el-edificio-de-caracol-radio-en-cali.html"
+      },
+      "placar": [],
+      "sem_placar": "Ataque sem autoria atribuída no noticiário e sem player da régua: nada mediu placar em 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "el_pais_america",
+          "titulo": "Un atentado con explosivos afecta al edificio de Caracol Radio en Cali",
+          "url": "https://elpais.com/america-colombia/2026-12-02/una-granada-explota-en-el-edificio-de-caracol-radio-en-cali.html",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "estadao",
+          "titulo": "Novo ataque com explosivos atinge sede da Rádio Caracol e livraria na Colômbia",
+          "url": "https://www.estadao.com.br/internacional/ataque-com-explosivos-atinge-sede-da-radio-caracol-e-livraria-na-colombia-npr/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "Papa Leão condena ataques 'racistas' de colonos israelenses a igrejas na Cisjordânia",
+      "fato": "Em 2/12, o papa Leão condenou os ataques incendiários de colonos israelenses a igrejas palestinas na Cisjordânia, que chamou de 'racistas', depois de duas igrejas atingidas, segundo a Agência Brasil, a DW e a IRNA. Também alertou sobre a IA a laureados do Nobel, segundo a Gazeta do Povo.",
+      "ataque": {
+        "veiculo": "agencia_brasil",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "colonos israelenses",
+        "enquadramento": "No título: dá o papa criticando ataques 'racistas' contra igrejas palestinas; no resumo, atribui os ataques incendiários a colonos israelenses.",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas"
+      },
+      "placar": [],
+      "sem_placar": "Declaração do papa: nenhuma medida mudou em 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "agencia_brasil",
+          "titulo": "Papa Leão critica ataques 'racistas' contra igrejas palestinas",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "dw",
+          "titulo": "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
+          "url": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-xml-mrss",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "irna",
+          "titulo": "Pope condemns Israeli settlers' racist attacks on West Bank churches",
+          "url": "https://en.irna.ir/news/86338846/Pope-condemns-Israeli-settlers-racist-attacks-on-West-Bank-churches",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Papa Leão XIV alerta ganhadores do Nobel sobre risco da inteligência artificial",
+          "url": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-alerta-ganhadores-do-nobel-sobre-risco-da-inteligencia-artificial/",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "categoria": "geopolitica",
+      "titulo": "Morre Warren Buffett aos 96 anos; fortuna é estimada em 157 bilhões de dólares",
+      "fato": "O investidor Warren Buffett morreu aos 96 anos, segundo a RT, o El País e o Daily Wire, noticiado em 2/12; o Daily Wire estima a fortuna em cerca de 157 bilhões de dólares. Pela BBC News Brasil, só 1% dela ficará com os filhos.",
+      "ataque": {
+        "veiculo": "bbc_brasil",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título: destaca que só 1% da fortuna, de 877 bilhões de reais, ficará com os filhos; no resumo, diz que ele integrou plataformas de doação nas últimas décadas.",
+        "url": "https://www.bbc.com/portuguese/articles/c820qg2vw4ryo?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Morte de investidor sem ficha na régua: nenhuma regra ou contrato mudou até 2/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Warren Buffett deixou fortuna de R$ 877 bilhões, mas só 1% ficará com os filhos. Por quê?",
+          "url": "https://www.bbc.com/portuguese/articles/c820qg2vw4ryo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "el_pais_america",
+          "titulo": "¿A dónde irá a parar la fortuna del multimillonario Warren Buffett?",
+          "url": "https://elpais.com/us/2026-12-02/a-donde-ira-a-parar-la-fortuna-del-multimillonario-warren-buffett.html",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "rt",
+          "titulo": "Warren Buffett dies aged 96",
+          "url": "https://rt-english.com/news/649577-investor-warren-buffett-dies/",
+          "publicado_em": "2026-12-02"
+        },
+        {
+          "veiculo": "daily_wire",
+          "titulo": "Warren Buffett Died With A $157 Billion Fortune. Where Does It Go Now?",
+          "url": "https://www.dailywire.com/news/warren-buffett-died-with-a-157-billion-fortune-where-does-it-go-now",
+          "publicado_em": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "eixo_revisionista",
+      "saldo": 2,
+      "narrativa": 0,
+      "frase": "Ganhou no terreno: ataques russos de 2/12 mataram ao menos 17 na Ucrânia e atingiram a embaixada da Alemanha em Kiev."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": 1,
+      "narrativa": 0,
+      "frase": "Ganhou na bolsa: as ações da Nvidia fecharam 2,7% acima depois do depoimento de Jensen Huang ao Congresso dos EUA."
+    },
+    {
+      "partido": "soberanistas",
+      "saldo": -2,
+      "narrativa": 1,
+      "frase": "Perdeu no Congresso: Câmara e Senado aprovaram o projeto dos arquivos Epstein contra a tese do Departamento de Justiça."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 34,
+    "feeds_ok": 114,
+    "feeds_falhos": 21,
+    "paginas_lidas": 13,
+    "buscas": 5,
+    "minutos": 22,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Alvo dos ataques russos de 2/12 e, pelo Daily Sabah, autora de ataque com drones que matou ao menos três na Rússia; principal p1; sem ficha na régua."
+      },
+      {
+        "id": "alemanha",
+        "nome": "Alemanha",
+        "motivo": "Embaixada em Kiev danificada por drone russo em 2/12 e chanceler em reunião da OTAN; principal p1; sem ficha na régua."
+      },
+      {
+        "id": "israel",
+        "nome": "Israel",
+        "motivo": "Eisenkot diz que Netanyahu não quer unidade e Bennett ameaça sair da coalizão em 2/12; radar r5; sem ficha na régua."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Coalizão diz ter interceptado míssil hutita em 2/12, só pelo Middle East Eye; fora do radar; sem ficha na régua."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutitas (Ansar Allah)",
+        "motivo": "Míssil rumo ao oeste da Arábia Saudita interceptado em 2/12, só pelo Middle East Eye; fora do radar; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "Ukrainska Pravda (pravda.com.ua)",
+      "Agência de Segurança Nacional dos EUA (nsa.gov)",
+      "Have I Been Pwned (haveibeenpwned.com)"
+    ],
+    "limites": "Busca na web falhou 5 vezes: cota do provedor esgotada até 3/12. Guardian, NDTV, Ukrainska Pravda e NSA bloquearam a leitura. A página da BBC sobre Rubio mostra só '4 hours ago': o 02/12 vem do horário da leitura. Fora do radar por fonte única: Foxconn e LifeStance (2,1 milhões de pacientes), avisos da CISA sobre IA e da NSA sobre criptografia, míssil hutita interceptado e Trump dizendo que não busca acordo com o Irã. Sem boa notícia consumada. Espanha e Mauritânia ficaram fora por espaço."
+  }
+}
