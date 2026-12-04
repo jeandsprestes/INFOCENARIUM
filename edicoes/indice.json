@@ -1,7 +1,45 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T21:30:21Z",
+  "atualizado_em": "2026-12-04T21:37:24Z",
   "edicoes": [
+    {
+      "data": "2026-12-04",
+      "arquivo": "edicoes/2026-12-04.json",
+      "texto": "edicoes/2026-12-04.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 2,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "soberanistas": 0,
+        "eixo_revisionista": 0,
+        "bancada_talento": -2
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 92.94,
+        "wti": 84.36,
+        "gas_natural": 3.66,
+        "trigo": 216.6,
+        "milho": 183.1,
+        "soja": 463.7,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.6934,
+        "ouro": 3770.9,
+        "vix": 18.46
+      },
+      "resumo": "NSA dos EUA pede troca urgente de criptografia e Bitcoin cai abaixo de US$ 50 mil; hutis dizem ter atacado oleoduto e aeroporto sauditas; Huang admite contrabando de chips da Nvidia; Rússia convoca embaixadores do Reino Unido e da França",
+      "gerada_em": "2026-12-04T21:37:24Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-02",
       "arquivo": "edicoes/2026-12-02.json",

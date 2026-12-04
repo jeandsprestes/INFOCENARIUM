@@ -1,0 +1,1053 @@
+{
+  "versao": 1,
+  "data": "2026-12-04",
+  "gerada_em": "2026-12-04T21:37:24Z",
+  "estado": "completa",
+  "resumo": "NSA dos EUA pede troca urgente de criptografia e Bitcoin cai abaixo de US$ 50 mil; hutis dizem ter atacado oleoduto e aeroporto sauditas; Huang admite contrabando de chips da Nvidia; Rússia convoca embaixadores do Reino Unido e da França",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 4/12, a Agência de Segurança Nacional dos EUA pediu troca urgente de criptografia, oito empresas assinaram o pedido e o Bitcoin caiu abaixo de 50 mil dólares. hutis disseram ter atacado estação de bombeamento de oleoduto e aeroporto da Arábia Saudita, e o dólar subiu 1,5%. A Rússia convocou os embaixadores do Reino Unido e da França por uma ligação que os dois países chamam de falsa.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "r1",
+            "texto": "Em 3/12, os hutis disseram ter atacado a estação de bombeamento nº 10 do oleoduto saudita Leste-Oeste e o aeroporto de Riade; nenhuma fonte mostra parada na operação."
+          }
+        ],
+        "leitura": "Em 3/12, hutis disseram ter atacado estação de bombeamento de oleoduto saudita e o aeroporto de Riade; destroços de míssil feriram quatro pessoas. Brent a 92,94 dólares, 3,8% abaixo em 7 dias. Petróleo mais caro lá fora encarece diesel e gasolina; diesel caro encarece frete e comida.",
+        "vigiar": "Instalação saudita de petróleo atingida e parada; oleoduto Leste-Oeste interrompido; Brent com alta de 10% ou mais em 7 dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Trigo a 216,6 dólares por tonelada em 3/12, 0,3% acima em 7 dias; milho, 1,9% acima; soja, 1,4% acima, segundo a CNBC. Nenhuma restrição nova de grande exportador no noticiário do dia. Trigo e fertilizante o Brasil compra de fora; soja e milho o Brasil vende.",
+        "vigiar": "Alta de 10% ou mais em 7 dias em trigo, milho ou soja, ou restrição de exportador grande a grão ou fertilizante."
+      },
+      {
+        "id": "cambio",
+        "nivel": 2,
+        "tendencia": "subindo",
+        "desde": "2026-12-04",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cambio.2",
+            "ref": "usd_brl",
+            "texto": "Dólar em reais subiu 1,5% no dia 04/12 (limiar: 1,5%)."
+          }
+        ],
+        "leitura": "Em 4/12, o dólar fechou a 5,70 reais, 1,5% acima no dia e 2,7% em 7 dias, segundo o Banco Central; manchete do g1 atribui a alta ao adiamento do ajuste fiscal. Sem medida nova contra o Brasil. Dólar mais caro encarece o que é importado: combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "Alta de 1,5% ou mais no dia ou de 3% em 7 dias; decisão de juros no Brasil ou nos EUA diferente do esperado; tarifa contra o Brasil."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Sem bloqueio de porto ou rota; frete marítimo sem cotação. Chips seguem no centro da disputa entre EUA e China: Jensen Huang, da Nvidia, admitiu ao Senado em 3/12 que computadores com chips da empresa são contrabandeados. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante.",
+        "vigiar": "Controle de exportação novo dos EUA ou da China sobre chips ou terras raras com data de vigor; porto grande parado."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-24",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 29/11, o Paquistão anunciou tropas para a Arábia Saudita. Em 4/12, a Rússia convocou os embaixadores do Reino Unido e da França por uma ligação que os dois chamam de falsa; sem frente nova. Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas.",
+        "vigiar": "Tropa paquistanesa ou turca em combate no Iêmen; ruptura de relações entre Rússia e país da OTAN; míssil russo em país da OTAN."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "p1",
+            "texto": "Em 2/12, a Agência de Segurança Nacional dos EUA pediu troca urgente de criptografia: descobertas recentes afetam sistemas em uso. Equivale a alerta de falha grave, sem exploração conhecida.",
+            "excecao": true
+          }
+        ],
+        "leitura": "Em 2 e 3/12, a agência de cibersegurança dos EUA pediu troca urgente de criptografia, oito empresas assinaram o pedido e o Bitcoin caiu abaixo de 50 mil dólares, menor valor em dois anos. Nenhuma fonte mostra ataque em andamento. Ameaça a banco, nuvem e operadora chega ao serviço do dia a dia.",
+        "vigiar": "Serviço essencial (banco, pagamento, hospital, energia) parado por ataque; evidência pública de criptografia quebrada em uso real; alerta de autoridade brasileira sobre o tema."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 92.94,
+      "unidade": "US$ por barril",
+      "variacao_pct": -2.5,
+      "variacao_7d_pct": -3.8,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 84.36,
+      "unidade": "US$ por barril",
+      "variacao_pct": -3.0,
+      "variacao_7d_pct": 0.8,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.66,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": 3.0,
+      "variacao_7d_pct": 11.9,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 216.6,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.6,
+      "variacao_7d_pct": 0.3,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 183.1,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.1,
+      "variacao_7d_pct": 1.9,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 463.7,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.9,
+      "variacao_7d_pct": 1.4,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.6934,
+      "unidade": "R$ por US$",
+      "variacao_pct": 1.5,
+      "variacao_7d_pct": 2.7,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3770.9,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": 3.3,
+      "variacao_7d_pct": 6.6,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 18.46,
+      "unidade": "pontos",
+      "variacao_pct": 0.4,
+      "variacao_7d_pct": -31.1,
+      "data": "2026-12-03",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "ia",
+      "titulo": "NSA dos EUA pede troca urgente de criptografia; oito empresas assinam e Bitcoin cai abaixo de US$ 50 mil",
+      "fato": "Em 2 e 3/12, a Agência de Segurança Nacional dos EUA (NSA) pediu troca urgente para criptografia resistente a computadores quânticos e disse que laboratórios divulgaram descobertas que afetam sistemas criptográficos em uso. Em 3/12, oito empresas, entre elas Amazon, Google, Apple, Microsoft, OpenAI e Anthropic, assinaram nota pedindo migração rápida. Em 4/12, o Bitcoin caiu abaixo de 50 mil dólares pela primeira vez desde agosto de 2024: 5,6% no dia e 16,9% em cinco dias, segundo a Fox Business.",
+      "nao_confirmado": [
+        "Segundo a Fox Business, a Anthropic anunciou em 30/11 que um modelo interno do Claude fez descoberta com possível impacto de longo prazo na criptografia pós-quântica, de pouco efeito prático para a empresa e para criptógrafos.",
+        "Segundo o The Information, citado pelo The Decoder, descobertas privadas da OpenAI e da Anthropic motivaram o alerta da NSA.",
+        "Segundo o Financial Times, análises concluíram que Anthropic e OpenAI não têm proteção suficiente contra hackers estatais chineses que visam roubar os pesos dos modelos."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc_brasil",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "No título: liga a mínima de dois anos do Bitcoin ao temor sobre criptografia por IA e diz que grandes empresas de tecnologia pedem atualização dos sistemas; só o título e o resumo da mesa estavam legíveis.",
+          "url": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "nyt",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "No título: dá Amazon, Anthropic, Google e outras empresas pedindo atualização de criptografia por causa da IA; no resumo, diz que especialistas buscam temperar a preocupação.",
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+        }
+      ],
+      "realmente": "A manchete dá o Bitcoin em mínima de dois anos por medo da IA. O chão mostra duas camadas que a manchete mistura: um aviso de autoridade, que falou em ameaça significativa a sistemas criptográficos em uso, e a reação do mercado, que levou o preço ao nível mais baixo desde agosto de 2024. O aviso não nomeia o algoritmo afetado: pela Fox Business, a agência não especificou qual é o risco, e um analista citado na página lembra que a maioria das redes de criptomoeda usa curvas elípticas, o método matemático que protege as transações, e só algumas usam criptografia pós-quântica. Quem levou o quê: as oito empresas levaram a frente da migração e pediram pressa, e a CloudFlare, pela mesma página, diz que foi informada de algo e que a situação deixou de ser exercício. Ninguém cedeu nada medido: não há banco, governo ou operadora com prazo de troca publicado, e um assessor de investimentos citado pela página diz que não há evidência pública de ataque prático ao Bitcoin. Quem ficou fora da mesa: o Brasil, que não aparece em nenhuma das fontes do dia com banco ou autoridade envolvida. O desenho na assembleia é de um lado só: BBC, New York Times e Financial Times, dão o aviso como fato, e a Fox Business, está fora do mapa; nenhum veículo do campo da contestação com lado certo apareceu na mesa nem nas buscas. Esta leitura cai se aparecer evidência pública de criptografia em uso real quebrada ou se um banco ou um governo anunciar troca emergencial com prazo.",
+      "na_pratica": [
+        "Em 4/12, o Bitcoin caiu 5,6% no dia e 16,9% em cinco dias, a 49.807 dólares, segundo a Fox Business.",
+        "Em 3/12, oito empresas de tecnologia, entre elas Amazon, Google, Apple, Microsoft, OpenAI e Anthropic, assinaram nota pedindo migração imediata para criptografia pós-quântica.",
+        "Até 4/12, nenhuma fonte do dia mostra banco, governo ou operadora com prazo publicado de troca de criptografia."
+      ],
+      "no_brasil": "Quem guarda criptomoeda já sente o preço: o Bitcoin caiu 16,9% em cinco dias. Para banco, Pix e celular, nada mudou; muda se empresas e órgãos brasileiros tiverem de trocar criptografia às pressas, e nenhuma fonte diz qual.",
+      "placar": [],
+      "sem_placar": "Nada mudou na prática para os partidos até 4/12: aviso e nota conjunta são pedido; o que caiu foi o preço do Bitcoin, que não é de nenhum partido.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "vigiar": [
+        "Aparecerá evidência pública de criptografia em uso real quebrada por IA até 31/12?",
+        "Banco, operadora ou governo do Brasil anunciará troca emergencial de criptografia até 31/12?",
+        "O Bitcoin seguirá abaixo de 50 mil dólares em 18/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-11-30/r5",
+      "fontes": [
+        {
+          "veiculo": "outro",
+          "nome": "Fox Business",
+          "titulo": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+          "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+          "publicado_em": "2026-12-03"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
+          "url": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "ft",
+          "titulo": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "the_information",
+          "titulo": "Private OpenAI, Anthropic Findings Sparked NSA's Cryptography Alarm, Report Says",
+          "url": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "ia",
+      "titulo": "Nvidia: Huang admite ao Senado que chips podem ser contrabandeados para a China; Trump o defende",
+      "fato": "Em 3/12, Jensen Huang, presidente-executivo da Nvidia, disse ao Senado dos EUA que acredita que computadores com chips da empresa estão sendo contrabandeados para a China; foi interrogado por três horas. Republicanos e democratas o acusaram de pôr em risco a segurança nacional. Em 4/12, Donald Trump disse não ter visto irregularidade criminal e defendeu Huang; no mesmo dia, a ação da Nvidia caiu mais de 8%, depois do anúncio de atraso no relatório trimestral, segundo o El País.",
+      "nao_confirmado": [
+        "Segundo a BBC, Huang disse ao Senado que o vice-presidente dos EUA, JD Vance, garantiu ao conselho da Nvidia que o Departamento de Justiça não via irregularidades na volta dele.",
+        "Segundo o Daily Wire, o conselho da Nvidia reconduziu Huang por unanimidade depois de aval de altos escalões do governo, e a intervenção de Trump rendeu críticas de republicanos.",
+        "Segundo título de vídeo da Fox Business, o Nasdaq caía 500 pontos antes da abertura de 4/12, com receio em torno de Nvidia e OpenAI."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc_brasil",
+          "lado": "centro_atlantico",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título: dá Huang admitindo entrada ilegal de chips na China; abre com a admissão, reúne acusações dos dois partidos e registra que Trump pode mudar de ideia; traz a nota da Nvidia e a do Ministério das Relações Exteriores da China.",
+          "url": "https://www.bbc.com/portuguese/articles/c3n0lylvxqqjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "g1_globo",
+          "lado": "ordem_global",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título: dá Trump defendendo Huang; no texto, diz que senadores democratas e republicanos acusaram o executivo de pôr a segurança nacional em risco e que o apoio de Trump contrasta com as críticas dos dois partidos.",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/trump-defende-jensen-huang-um-dia-apos-ceo-da-nvidia-ser-interrogado-no-congresso-americano.ghtml"
+        },
+        {
+          "veiculo": "daily_wire",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "Promove Trump: compara Huang a Babe Ruth e traz o presidente chamando Huang de homem mais brilhante; dá a intervenção de Trump na recondução, mas registra críticas de republicanos e o aviso de que o apoio pode acabar.",
+          "url": "https://www.dailywire.com/news/trump-goes-to-bat-for-nvidias-ceo-with-a-little-help-from-babe-ruth"
+        },
+        {
+          "veiculo": "cgtn",
+          "lado": "eixo_revisionista",
+          "alvo": "nenhum",
+          "enquadramento": "No título: promove a Nvidia, dizendo que Huang destacou o pleno cumprimento das políticas dos EUA; só o título e o resumo da mesa estavam legíveis.",
+          "url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/p.html"
+        }
+      ],
+      "realmente": "A manchete dá Huang confessando contrabando e Trump salvando o executivo. O chão é mais estreito em dois pontos. A admissão é uma crença, não um mapa: Huang disse acreditar que computadores com chips da Nvidia são contrabandeados e atribuiu o desvio aos clientes, depois da venda a fabricantes de computador. E o apoio de Trump é condicional: no mesmo dia em que o defendeu, o presidente disse ao New York Times, pela BBC, que pode mudar de ideia e recusou responder sobre perdão. Quem levou o quê: Huang levou o interrogatório público e a intenção anunciada pela comissão de intimar o conselho da Nvidia; Trump levou a cena do apoio e, pelo Daily Wire, a conta de republicanos contra a sua intervenção para reconduzir o executivo; o mercado levou o sinal inverso ao do discurso, com a ação despencando depois do anúncio de atraso do relatório trimestral, pelo El País. Ninguém cedeu nada medido: não há multa, indiciamento nem regra de exportação nova. Quem ficou fora da mesa: a China, que pela BBC respondeu com uma frase contra a politização de temas econômicos e tecnológicos. O desenho na assembleia é de coalizão nova em Washington: senadores democratas e republicanos fizeram as mesmas acusações, e Trump fica contra o próprio lado no Congresso ao defender Huang. Esta leitura cai se o Departamento de Justiça dos EUA abrir investigação de Huang ou se o conselho da Nvidia for intimado e trocar o executivo.",
+      "na_pratica": [
+        "Em 3/12, Huang disse em depoimento público ao Senado dos EUA que computadores com chips da Nvidia estão sendo contrabandeados, segundo a BBC.",
+        "Em 4/12, a ação da Nvidia caiu mais de 8%, depois de a empresa anunciar atraso no relatório trimestral, segundo o El País."
+      ],
+      "no_brasil": "Chips seguem no centro da disputa entre EUA e China, e a audiência ainda não mudou regra de exportação em 4/12. Controle novo atrasa eletrônico, peça e equipamento no Brasil.",
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "preco",
+          "porque": "Nvidia, de Jensen Huang: a ação caiu mais de 8% em 4/12, depois do anúncio de atraso do relatório trimestral e um dia após a admissão de Huang no Senado."
+        },
+        {
+          "partido": "soberanistas",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Daily Wire: usa o caso a favor de Trump, que compara Huang a Babe Ruth e diz que o chip é a arma mais poderosa do mundo."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "vigiar": [
+        "O Departamento de Justiça dos EUA abrirá investigação sobre Jensen Huang até 31/12?",
+        "O Senado intimará o conselho da Nvidia até 31/12?",
+        "Huang seguirá no comando da Nvidia até 31/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-02/p3",
+      "fontes": [
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Jensen Huang admite que chips de IA da Nvidia podem ter entrado ilegalmente na China",
+          "url": "https://www.bbc.com/portuguese/articles/c3n0lylvxqqjo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/trump-defende-jensen-huang-um-dia-apos-ceo-da-nvidia-ser-interrogado-no-congresso-americano.ghtml",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "daily_wire",
+          "titulo": "Trump Goes To Bat For Nvidia's CEO With A Little Help From Babe Ruth",
+          "url": "https://www.dailywire.com/news/trump-goes-to-bat-for-nvidias-ceo-with-a-little-help-from-babe-ruth",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "cgtn",
+          "titulo": "Nvidia CEO stresses company's full compliance with US policy",
+          "url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/p.html",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "el_pais_america",
+          "titulo": "La caída de las tecnológicas estropea la semana de Wall Street",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Rússia convoca embaixadores do Reino Unido e da França por suposta ligação entre Burnham e Macron",
+      "fato": "Em 4/12, os embaixadores do Reino Unido e da França compareceram convocados ao Ministério das Relações Exteriores da Rússia por causa de um suposto transcrito de ligação de 16/10 entre o primeiro-ministro britânico, Andy Burnham, e o presidente francês, Emmanuel Macron. O texto surgiu na plataforma Medium, em japonês, e não há registro de ligação naquele dia. Reino Unido e França condenaram o caso como desinformação, e a França convocou o encarregado de negócios russo em protesto, segundo a BBC.",
+      "nao_confirmado": [
+        "Segundo o Ministério da Defesa da Rússia, citado pela BBC, Londres e Paris preparam o uso de drones ucranianos para bloquear Kaliningrado no início de 2027; o presidente da Lituânia negou.",
+        "Segundo o Kremlin, citado pela BBC, não há dúvida sobre a autenticidade do transcrito; Reino Unido e França dizem que a ligação nunca aconteceu.",
+        "Segundo a BBC, Marco Rubio, secretário de Estado dos EUA, disse a colegas da OTAN, em 3/12, que a Rússia não estava falando sério sobre negociar o fim da guerra."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "russia",
+          "enquadramento": "No título: dá Reino Unido e França chamando o caso de novo ponto mais baixo do Kremlin; no texto, mostra os dois líderes negando, a origem do transcrito no Medium e as falas de Lavrov e Peskov contra negociar com a Europa.",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "guardian",
+          "lado": "ordem_global",
+          "alvo": "russia",
+          "enquadramento": "No título: dá Burnham e Macron repreendendo a Rússia por desinformação grosseira sobre um suposto plano em Kaliningrado; no resumo, diz que o Kremlin ameaçou retaliação; só o título e o resumo da mesa estavam legíveis.",
+          "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+        }
+      ],
+      "realmente": "A manchete dá uma briga de notas entre Moscou, Londres e Paris. O chão mostra três peças: um texto sem autor identificado, publicado em japonês numa plataforma aberta e retirado do ar até 4/12; uma máquina de mídia favorável ao Kremlin que deu ao texto a pauta da televisão em seguida; e um ato diplomático consumado, a convocação dos dois embaixadores. Quem levou o quê: a Rússia levou o pretexto público para dizer que não vale negociar com os líderes britânico e francês, com frases do ministro Sergei Lavrov e do porta-voz Dmitry Peskov; Reino Unido e França levaram a cena de condenação conjunta e o argumento de que não há registro de ligação naquele dia; a Ucrânia, não aparece falando na página da BBC. Ninguém cedeu nada medido: nenhuma embaixada foi fechada e nenhum acordo foi suspenso, e a Lituânia cancelou um reforço de tropas que faria na fronteira de Kaliningrado. O desenho na assembleia é o de costume, Rússia contra o campo da ordem, com a Comissão Europeia entrando no coro; o campo da contestação não apareceu com veículo de lado certo, então a versão russa só chega pelo que a BBC cita. Um dado que a manchete esconde: a briga acontece depois de o mediador americano dizer, em novembro, que a Europa entraria nas conversas sobre a Ucrânia, e é o papel da Europa que o texto contestado ataca. Esta leitura cai se a Rússia romper relações diplomáticas com os dois países ou se a origem do transcrito for atribuída a um governo por documento.",
+      "na_pratica": [
+        "Em 4/12, os embaixadores do Reino Unido e da França compareceram convocados ao Ministério das Relações Exteriores da Rússia, segundo a BBC.",
+        "Em 4/12, o ministro francês das Relações Exteriores convocou o encarregado de negócios russo em protesto, segundo a BBC."
+      ],
+      "no_brasil": "Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas. A troca de notas de 4/12 não parou porto nem rota; o Brent segue 3,8% abaixo em 7 dias, até 3/12.",
+      "placar": [
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "perde",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "BBC e The Guardian usam o episódio contra a Rússia: a BBC fala em novo ponto mais baixo do Kremlin e o Guardian, em desinformação grosseira."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "A Rússia romperá relações diplomáticas com o Reino Unido ou a França até 31/12?",
+        "Reino Unido, França ou União Europeia anunciarão retaliação contra a Rússia pelo caso até 31/12?",
+        "A Rússia aceitará negociar com líderes europeus sobre a Ucrânia até 31/12?"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "guardian",
+          "titulo": "Burnham and Macron rebuke Russia for 'crude disinformation' over supposed Kaliningrad plot",
+          "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "meduza",
+          "titulo": "How Russian propaganda is using a fake Macron–Burnham conversation to frighten Russians",
+          "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "Hutis dizem ter atacado oleoduto e aeroporto da Arábia Saudita; quatro feridos em Riade",
+      "fato": "Em 3/12, os hutis disseram ter feito quatro operações contra a Arábia Saudita: o aeroporto de Riade, o bombeamento do oleoduto Leste-Oeste, uma usina e bases militares. Destroços de míssil feriram dois sauditas e dois egípcios em Riade, disse a Defesa Civil; a Liga Árabe condenou o ataque.",
+      "ataque": {
+        "veiculo": "cgtn",
+        "lado": "eixo_revisionista",
+        "alvo": "outro",
+        "alvo_nome": "Hutis (Ansar Allah)",
+        "enquadramento": "No título: liga os ataques hutitas à condenação da Liga Árabe; no texto, dá a nota hutita em primeiro lugar, com a promessa de continuar atacando e sem armas nem horário, e fecha com os 429.372 deslocados no Iêmen.",
+        "url": "https://news.cgtn.com/news/2026-12-04/Houthis-claim-attacks-on-Saudi-targets-draw-Arab-League-condemnation-1SAICXNcGs0/p.html"
+      },
+      "placar": [],
+      "sem_placar": "Nada mudou na prática até 4/12: os hutis alegam danos, a Arábia Saudita diz ter interceptado, e nenhuma fonte mostra parada no oleoduto.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-11-30/p2",
+      "fontes": [
+        {
+          "veiculo": "cgtn",
+          "titulo": "Houthis claim attacks on Saudi targets, draw Arab League condemnation",
+          "url": "https://news.cgtn.com/news/2026-12-04/Houthis-claim-attacks-on-Saudi-targets-draw-Arab-League-condemnation-1SAICXNcGs0/p.html",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+          "publicado_em": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "geopolitica",
+      "titulo": "Explosão em centro de pesquisa nuclear da Rússia em Sarov mata cinco, dizem autoridades",
+      "fato": "Em 3/12, uma explosão no centro nuclear de Sarov matou cinco, disseram autoridades locais. O centro, ligado à Rosatom, atribuiu o caso a carga de pólvora em área não nuclear, sem risco a pessoas ou ao meio ambiente. A AIEA, agência de energia atômica, disse ter sido informada de acidente industrial.",
+      "ataque": {
+        "veiculo": "bbc",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "Relata: no título, dá cinco mortos segundo autoridades e, no texto, repete as declarações oficiais de que não há risco, a origem fechada da cidade e a versão ucraniana de que seus ataques não visaram Sarov.",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+      },
+      "placar": [],
+      "sem_placar": "Acidente industrial sem autor atribuindo a terceiro: ninguém ganha nem perde até 4/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Avião lança panfletos contra o governo de Cuba sobre Havana; EUA negam envolvimento",
+      "fato": "Em 4/12, um avião sobrevoou Havana e lançou panfletos que pedem eleições livres e fim da repressão, segundo o Estadão, o NYT e a Gazeta do Povo. O presidente de Cuba, Miguel Díaz-Canel, denunciou provocação e escalada de agressão; os EUA negaram envolvimento, segundo a Al Jazeera.",
+      "ataque": {
+        "veiculo": "gazeta_do_povo",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "Governo de Cuba",
+        "enquadramento": "No título: chama o alvo de regime comunista de Cuba; no resumo, diz que os panfletos cobram eleições livres, liberdade política e o fim da repressão.",
+        "url": "https://www.gazetadopovo.com.br/mundo/aviao-sobrevoa-havana-e-lanca-panfletos-contra-o-regime-comunista-de-cuba/"
+      },
+      "placar": [],
+      "sem_placar": "Panfleto não muda regra nem força: até 4/12, só discurso de Cuba e negação dos EUA.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "estadao",
+          "titulo": "Avião sobrevoa centro de Havana e lança panfletos contra ditadura em Cuba",
+          "url": "https://www.estadao.com.br/internacional/aviao-sobrevoa-centro-havana-lanca-panfletos-contra-ditadura-cuba-npr/",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "Small Plane Drops Leaflets Calling for Overthrow of Cuba's Government in Havana, Stoking Tensions",
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Avião sobrevoa Havana e lança panfletos contra o regime comunista de Cuba",
+          "url": "https://www.gazetadopovo.com.br/mundo/aviao-sobrevoa-havana-e-lanca-panfletos-contra-o-regime-comunista-de-cuba/",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Jet drops leaflets over Havana that call for free elections in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "ia",
+      "titulo": "Meta lança no Brasil, com versão grátis, o Muse, agente de IA que envia e-mails e reserva viagens",
+      "fato": "Em 3/12, a Meta anunciou a chegada do Muse ao Brasil com versão gratuita; o agente de inteligência artificial pode enviar e-mails e reservar viagens pelo usuário, segundo o g1. A Bloomberg publicou entrevistas com o diretor de tecnologia e o de design da Meta sobre a plataforma.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove a Meta, destacando o que o agente faz e a versão grátis; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Lançamento de produto não muda regra nem preço: até 4/12, é só anúncio consumado de serviço gratuito.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil com versão grátis",
+          "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml",
+          "publicado_em": "2026-12-03"
+        },
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Power On: CTO Andrew Bosworth on Meta's Muse AI-Driven Platform",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "ia",
+      "titulo": "OpenAI manda equipe mirar receita antes do IPO e fica quase 20% abaixo da própria previsão, diz reportagem",
+      "fato": "Em 4/12, a Bloomberg noticiou que a OpenAI pediu à equipe para priorizar o que cresce receita no curto prazo, antes de uma possível abertura de capital. Pelo The Decoder, a receita anualizada estagnou em 50 bilhões de dólares, quase 20% abaixo da previsão interna.",
+      "ataque": {
+        "veiculo": "bloomberg",
+        "lado": "centrao",
+        "alvo": "nenhum",
+        "enquadramento": "No título: só relata a ordem interna de mirar receita antes do IPO, a abertura de capital; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+      },
+      "placar": [],
+      "sem_placar": "Ordem interna e número de reportagem: nenhuma regra nem contrato mudou até 4/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "bloomberg",
+          "titulo": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "ia",
+      "titulo": "Meta anuncia bloqueio de conteúdo de IA sem rótulo no Instagram, e agente mostra quem não segue de volta",
+      "fato": "Em 4/12, a Meta anunciou que vai bloquear nas recomendações do Instagram conteúdo fotorrealista de inteligência artificial sem rótulo, segundo o The Decoder. No mesmo dia, o g1 mostrou que o Muse, agente de IA da Meta no Instagram, revela quem não segue o usuário de volta.",
+      "ataque": {
+        "veiculo": "the_decoder",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove a medida da Meta, ligando o bloqueio à onda de influenciadores sintéticos; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+      },
+      "placar": [],
+      "sem_placar": "Medida de plataforma anunciada: até 4/12, não há dado de efeito nem regra de governo.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+          "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "g1_globo",
+          "titulo": "IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "geopolitica",
+      "titulo": "Comissão Europeia avisa que Meta pode ser multada em até 6% do faturamento global por golpes",
+      "fato": "Em 3/12, a Comissão Europeia avisou que a Meta pode ser multada em até 6% do faturamento global por falhas contra golpes no Facebook e no Instagram, e a Apple removeu 19 programas falsos que imitavam o gerenciador de anúncios da Meta, segundo o BleepingComputer e o g1.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "meta",
+        "enquadramento": "No título: dá multa bilionária da UE por falhas no combate a golpes; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/meta-pode-ser-multada-por-nao-proteger-usuarios-contra-golpes.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Aviso de multa não é multa aplicada: nenhuma quantia foi cobrada até 4/12.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Meta pode receber multa bilionária da UE por falhas no combate a golpes no Facebook e Instagram",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/meta-pode-ser-multada-por-nao-proteger-usuarios-contra-golpes.ghtml",
+          "publicado_em": "2026-12-03"
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+          "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+          "publicado_em": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "CISA adiciona ao catálogo três falhas já exploradas, duas da Ping Identity e uma do Azure",
+      "fato": "Em 4/12, a agência de cibersegurança dos EUA (CISA) adicionou ao catálogo de vulnerabilidades conhecidas e exploradas três falhas com evidência de exploração ativa: duas no PingIDM, da Ping Identity, e uma de autorização incorreta no Azure API Management, da Microsoft.",
+      "ataque": {
+        "veiculo": "cisa",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "No título: só comunica a entrada das três falhas no catálogo; no texto, pede que órgãos federais priorizem a correção e não detalha os ataques.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      },
+      "placar": [],
+      "sem_placar": "Rotina de catálogo: até 4/12, o aviso não mostra serviço parado nem ataque em andamento.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "cisa",
+          "titulo": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publicado_em": "2026-12-04",
+          "primaria": true
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "Milei assume presidência do Mercosul defendendo acordos fora do bloco, e Lula diz que Brasil não aceita burlar regras",
+      "fato": "Em 4/12, a Argentina assumiu a presidência rotativa do Mercosul; o presidente Javier Milei defendeu negociar acordos fora do bloco e criticou a fantasia socialista, e Lula disse que o Brasil não aceita burla às regras. Os dois não se cumprimentaram na foto oficial, segundo o g1 e a Gazeta do Povo.",
+      "ataque": {
+        "veiculo": "gazeta_do_povo",
+        "lado": "soberanistas",
+        "alvo": "lula",
+        "enquadramento": "No título: dá Lula alfinetando Milei e o argentino dizendo que “fantasia socialista” atrasa o bloco; no resumo, destaca que os dois não se cumprimentaram.",
+        "url": "https://www.gazetadopovo.com.br/mundo/lula-milei-discurso-cupula-mercosul-uruguai/"
+      },
+      "placar": [],
+      "sem_placar": "Discurso em cúpula sem decisão: até 4/12, nenhuma regra do bloco mudou.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Lula e Milei não se cumprimentam no Mercosul e argentino diz que “fantasia socialista” atrasa bloco",
+          "url": "https://www.gazetadopovo.com.br/mundo/lula-milei-discurso-cupula-mercosul-uruguai/",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "poder360",
+          "titulo": "Lula e Milei se evitam durante foto oficial do Mercosul",
+          "url": "https://www.poder360.com.br/poder-internacional/lula-e-milei-se-evitam-durante-foto-oficial-do-mercosul/",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Democratas confirmam 260ª vaga na Câmara dos EUA após recontagem em Minnesota",
+      "fato": "Em 3/12, a recontagem em Minnesota confirmou a vitória do democrata Jake Johnson sobre o republicano Brad Finstad, dando aos democratas a 260ª vaga na Câmara dos Representantes dos EUA, o maior número em mais de 30 anos, segundo o Politico, a Fox News e a Al Jazeera.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "soberanistas",
+        "enquadramento": "No título: chama o resultado de derrota sangrenta dos republicanos no meio de mandato e dá a queda de um republicano de Minnesota; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.foxnews.com/politics/gop-midterm-bloodbath-deepens-minnesota-house-republican-falls"
+      },
+      "placar": [],
+      "sem_placar": "Eleição decidida em novembro: a recontagem de 3/12 só confirmou a 260ª vaga democrata.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "politico",
+          "titulo": "Minnesota's Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+          "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+          "publicado_em": "2026-12-03"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "GOP midterm bloodbath deepens as Minnesota House Republican falls",
+          "url": "https://www.foxnews.com/politics/gop-midterm-bloodbath-deepens-minnesota-house-republican-falls",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Democrats secure 260 seats in US House – the most in more than 30 years",
+          "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "Irã e Paquistão: Pezeshkian e Sharif se reúnem em Teerã, e cúpula da ECO adota declaração",
+      "fato": "Em 4/12, o primeiro-ministro do Paquistão, Shehbaz Sharif, e o presidente do Irã, Masoud Pezeshkian, se reuniram em Teerã, onde a cúpula da ECO, organização de cooperação econômica, adotou a Declaração de Teerã, segundo a IRNA, a Tasnim e o Middle East Eye.",
+      "ataque": {
+        "veiculo": "irna",
+        "lado": "eixo_revisionista",
+        "alvo": "nenhum",
+        "enquadramento": "Só veículos do Eixo Revisionista deram a declaração de Pezeshkian, que chama o documento de roteiro para ampliar a cooperação; o Middle East Eye, de lado incerto, só registrou a reunião com Sharif.",
+        "url": "https://en.irna.ir/news/86340515/President-Pezeshkian-hails-Tehran-Declaration-as-roadmap-for"
+      },
+      "placar": [],
+      "sem_placar": "Declaração de cúpula sem número nem prazo: até 4/12, é só assinatura de intenção.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "irna",
+          "titulo": "President Pezeshkian hails Tehran Declaration as roadmap for stronger ECO cooperation",
+          "url": "https://en.irna.ir/news/86340515/President-Pezeshkian-hails-Tehran-Declaration-as-roadmap-for",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "tasnim",
+          "titulo": "Pezeshkian Hails Tehran Declaration as Roadmap for Stronger ECO Cooperation",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/04/3765062/pezeshkian-hails-tehran-declaration-as-roadmap-for-stronger-eco-cooperation",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "categoria": "geopolitica",
+      "titulo": "Indonésia: ao menos 62 mortos em protestos na região da Papua desde 1/12, diz polícia",
+      "fato": "Em 4/12, a polícia da Indonésia disse que ao menos 62 pessoas morreram nos protestos na região da Papua desde terça-feira, 1/12, mais de 50 delas civis; as manifestações ficaram violentas após boatos de assassinato de estudantes locais, segundo a BBC e a CNN Brasil.",
+      "ataque": {
+        "veiculo": "bbc",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "Relata: no título, explica como os protestos se tornaram mortais; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Distúrbio interno sem player da régua: ninguém do mapa agiu até 4/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "daily_maverick",
+          "titulo": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "bbc",
+          "titulo": "How deadly riots in Indonesia's Papua region unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-04"
+        },
+        {
+          "veiculo": "cnn_brasil",
+          "titulo": "Onda de protestos na Indonésia deixa pelo menos 62 mortos, diz polícia",
+          "url": "https://www.cnnbrasil.com.br/internacional/onda-de-protestos-na-indonesia-deixa-mortos/",
+          "publicado_em": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "soberanistas",
+      "saldo": 0,
+      "narrativa": 1,
+      "frase": "Levou a cena: Trump defendeu Jensen Huang em público, enquanto senadores dos dois partidos atacavam o executivo."
+    },
+    {
+      "partido": "eixo_revisionista",
+      "saldo": 0,
+      "narrativa": -1,
+      "frase": "Perdeu na narrativa: BBC e The Guardian contaram o caso da ligação que chamam de falsa como desinformação do Kremlin."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": -2,
+      "narrativa": 0,
+      "frase": "Perdeu na bolsa: a ação da Nvidia caiu mais de 8% em 4/12, depois do atraso do relatório trimestral e da admissão de Huang no Senado."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 26,
+    "feeds_ok": 114,
+    "feeds_falhos": 21,
+    "paginas_lidas": 12,
+    "buscas": 10,
+    "minutos": 27,
+    "injecoes_ignoradas": 1,
+    "candidatos": [
+      {
+        "id": "reino_unido",
+        "nome": "Reino Unido",
+        "motivo": "Embaixador convocado pela Rússia em 4/12 por ligação que Londres chama de falsa; principal p3; sem ficha na régua."
+      },
+      {
+        "id": "franca",
+        "nome": "França",
+        "motivo": "Embaixador convocado pela Rússia em 4/12, e ministro francês convocou o encarregado de negócios rusco; principal p3; sem ficha na régua."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Hutis disseram ter atacado oleoduto e aeroporto do reino em 3/12, com quatro feridos em Riade; radar r1; sem ficha na régua."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutis (Ansar Allah)",
+        "motivo": "Disseram ter feito quatro operações contra a Arábia Saudita em 3/12, inclusive em oleoduto; radar r1; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "Fox Business (foxbusiness.com)",
+      "Agência de Segurança Nacional dos EUA (nsa.gov)",
+      "CNBC (cnbc.com)"
+    ],
+    "limites": "A busca na web falhou 4 vezes por cota e seguiu pelo DuckDuckGo com o leitor de página, como manda a instrução do dono; as 10 buscas do teto foram gastas. Guardian, NYT e uma página do g1 (404) não abriram. As três principais saíram sem veículo do campo da contestação de lado certo, e os hutis ficaram no radar por falta de fonte forte. A causa da alta do dólar vem só de manchete do g1; frete e índice do dólar sem cotação. Sem boa notícia consumada."
+  }
+}

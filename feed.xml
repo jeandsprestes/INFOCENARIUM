@@ -4,10 +4,25 @@
   <id>https://jeandsprestes.github.io/INFOCENARIUM/</id>
   <link href="https://jeandsprestes.github.io/INFOCENARIUM/"/>
   <link rel="self" type="application/atom+xml" href="https://jeandsprestes.github.io/INFOCENARIUM/feed.xml"/>
-  <updated>2026-12-02T21:30:21Z</updated>
+  <updated>2026-12-04T21:37:24Z</updated>
   <author>
     <name>INFOCENARIUM</name>
   </author>
+  <entry>
+    <title>INFOCENARIUM 04/12/2026 · nível 2 ATENÇÃO</title>
+    <id>https://jeandsprestes.github.io/INFOCENARIUM/#/edicao/2026-12-04</id>
+    <link href="https://jeandsprestes.github.io/INFOCENARIUM/#/edicao/2026-12-04"/>
+    <updated>2026-12-04T21:37:24Z</updated>
+    <summary type="text">NSA dos EUA pede troca urgente de criptografia e Bitcoin cai abaixo de US$ 50 mil; hutis dizem ter atacado oleoduto e aeroporto sauditas; Huang admite contrabando de chips da Nvidia; Rússia convoca embaixadores do Reino Unido e da França</summary>
+    <content type="text">1. NSA dos EUA pede troca urgente de criptografia; oito empresas assinam e Bitcoin cai abaixo de US$ 50 mil
+Em 2 e 3/12, a Agência de Segurança Nacional dos EUA (NSA) pediu troca urgente para criptografia resistente a computadores quânticos e disse que laboratórios divulgaram descobertas que afetam sistemas criptográficos em uso. Em 3/12, oito empresas, entre elas Amazon, Google, Apple, Microsoft, OpenAI e Anthropic, assinaram nota pedindo migração rápida. Em 4/12, o Bitcoin caiu abaixo de 50 mil dólares pela primeira vez desde agosto de 2024: 5,6% no dia e 16,9% em cinco dias, segundo a Fox Business.
+
+2. Nvidia: Huang admite ao Senado que chips podem ser contrabandeados para a China; Trump o defende
+Em 3/12, Jensen Huang, presidente-executivo da Nvidia, disse ao Senado dos EUA que acredita que computadores com chips da empresa estão sendo contrabandeados para a China; foi interrogado por três horas. Republicanos e democratas o acusaram de pôr em risco a segurança nacional. Em 4/12, Donald Trump disse não ter visto irregularidade criminal e defendeu Huang; no mesmo dia, a ação da Nvidia caiu mais de 8%, depois do anúncio de atraso no relatório trimestral, segundo o El País.
+
+3. Rússia convoca embaixadores do Reino Unido e da França por suposta ligação entre Burnham e Macron
+Em 4/12, os embaixadores do Reino Unido e da França compareceram convocados ao Ministério das Relações Exteriores da Rússia por causa de um suposto transcrito de ligação de 16/10 entre o primeiro-ministro britânico, Andy Burnham, e o presidente francês, Emmanuel Macron. O texto surgiu na plataforma Medium, em japonês, e não há registro de ligação naquele dia. Reino Unido e França condenaram o caso como desinformação, e a França convocou o encarregado de negócios russo em protesto, segundo a BBC.</content>
+  </entry>
   <entry>
     <title>INFOCENARIUM 02/12/2026 · nível 2 ATENÇÃO</title>
     <id>https://jeandsprestes.github.io/INFOCENARIUM/#/edicao/2026-12-02</id>
