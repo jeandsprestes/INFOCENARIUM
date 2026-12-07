@@ -1,0 +1,1104 @@
+{
+  "versao": 1,
+  "data": "2026-12-07",
+  "gerada_em": "2026-12-07T21:28:19Z",
+  "estado": "completa",
+  "resumo": "Irã diz que minas atingiram três petroleiros em Ormuz, e caça dos EUA cai por fogo próprio; Nvidia atrasa relatório e ações caem até 7%; Tesla e SpaceX encerram negociações de fusão; Ataque hacker derruba sistema de portos da África do Sul",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 7/12, a Guarda Revolucionária do Irã disse que três petroleiros escoltados por caças dos EUA bateram em minas e pegaram fogo no Estreito de Ormuz, e um caça dos EUA caiu ali por fogo próprio. Na África do Sul, ataque hacker derrubou o sistema de terminais de portos como Durban e Cidade do Cabo. A Microsoft avisou que falha sem correção no Exchange Server já é explorada em ataques.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "p1",
+            "texto": "Em 7/12, a Guarda Revolucionária do Irã disse que três petroleiros escoltados por caças dos EUA bateram em minas e pegaram fogo em Ormuz."
+          }
+        ],
+        "leitura": "Em 7/12, a Guarda Revolucionária do Irã disse que três petroleiros escoltados pelos EUA bateram em minas em Ormuz. Brent a 91,63 dólares em 4/12, 4,0% abaixo em 7 dias, segundo a CNBC. Petróleo mais caro lá fora encarece diesel e gasolina importados; diesel caro encarece frete e comida.",
+        "vigiar": "Petroleiro afundado ou parado em Ormuz confirmado pelos dois campos; instalação saudita de petróleo atingida; Brent com alta de 10% ou mais em 7 dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Trigo a 214,8 dólares por tonelada em 4/12, 1,1% abaixo em 7 dias; milho, 0,6% abaixo; soja, 0,7% abaixo, segundo a CNBC. Nenhuma restrição nova de grande exportador no noticiário do dia. Trigo e fertilizante o Brasil compra de fora; soja e milho o Brasil vende.",
+        "vigiar": "Alta de 5% ou mais em 7 dias em trigo, milho ou soja, ou restrição de exportador grande a grão ou fertilizante."
+      },
+      {
+        "id": "cambio",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-04",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 4/12, o dólar subiu 1,5% no dia. Em 7/12, está a 5,67 reais, 0,4% abaixo no dia e 2,2% acima em 7 dias, segundo o Banco Central; manchete do Poder360 liga a queda ao pacote fiscal. Dólar mais caro encarece o que é importado: combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "Alta de 1,5% ou mais no dia ou de 3% em 7 dias; decisão de juros diferente do esperado; tarifa ou sanção contra o Brasil."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 2,
+        "tendencia": "subindo",
+        "desde": "2026-12-07",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "suprimentos.2",
+            "ref": "r3",
+            "texto": "Em 6/12, a operadora de portos da África do Sul declarou força maior após ataque hacker que derrubou o sistema de seis terminais, como Durban e Cidade do Cabo; dois voltaram ao normal em 7/12.",
+            "excecao": true
+          }
+        ],
+        "leitura": "Em 6 e 7/12, ataque hacker derrubou o sistema de terminais portuários da África do Sul, como Durban e Cidade do Cabo, e a operadora declarou força maior. Frete marítimo sem cotação. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante, e encarece o frete.",
+        "vigiar": "Porto sul-africano com navio desviado ou fila de mais de uma semana; controle de exportação novo dos EUA ou da China sobre chips ou terras raras."
+      },
+      {
+        "id": "conflito",
+        "nivel": 1,
+        "tendencia": "descendo",
+        "desde": "2026-12-07",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 29/11, o Paquistão anunciou tropas para a Arábia Saudita. Em 7/12, um caça dos EUA caiu em Ormuz por fogo próprio depois de ameaças de drones e mísseis do Irã, e hutis atingiram Riade; sem frente nova. Guerra longe chega ao Brasil pelos outros domínios: petróleo, grão, dólar e rotas.",
+        "vigiar": "Ataque entre Estados em frente nova; petroleiro afundado em Ormuz confirmado pelos dois campos; tropa paquistanesa ou turca em combate no Iêmen."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r4",
+            "texto": "Em 6/12, a Microsoft avisou que falha crítica sem correção no Exchange Server é explorada em ataques; em 7/12, o CERT-EU, centro de resposta a incidentes da União Europeia, emitiu alerta."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r2",
+            "texto": "Em 7/12, a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, suspendeu a produção em suas 15 fábricas no mundo após ataque hacker; 10 voltaram a operar à noite."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r3",
+            "texto": "Em 6/12, a operadora de portos da África do Sul, controlada pelo Estado, confirmou ataque hacker que derrubou o sistema de seis terminais, entre eles os de Durban."
+          }
+        ],
+        "leitura": "Em 6 e 7/12, três ataques: falha sem correção no Exchange Server, e-mail corporativo da Microsoft, já explorada; ataque que parou as fábricas da LG Energy Solution; e ataque que derrubou terminais de portos na África do Sul. Ataque ou pane em banco ou nuvem atinge serviço do dia a dia.",
+        "vigiar": "Serviço essencial (banco, pagamento, hospital, energia) parado por ataque; autoridade brasileira alertando sobre a falha do Exchange; criptografia quebrada em uso real."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 91.63,
+      "unidade": "US$ por barril",
+      "variacao_pct": -1.4,
+      "variacao_7d_pct": -4.0,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 83.15,
+      "unidade": "US$ por barril",
+      "variacao_pct": -1.4,
+      "variacao_7d_pct": 0.1,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.58,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": -2.0,
+      "variacao_7d_pct": 2.7,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 214.8,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.8,
+      "variacao_7d_pct": -1.1,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 181.2,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -1.0,
+      "variacao_7d_pct": -0.6,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 462.2,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.3,
+      "variacao_7d_pct": -0.7,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.6706,
+      "unidade": "R$ por US$",
+      "variacao_pct": -0.4,
+      "variacao_7d_pct": 2.2,
+      "data": "2026-12-07",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3783.3,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": 0.3,
+      "variacao_7d_pct": 3.9,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 21.67,
+      "unidade": "pontos",
+      "variacao_pct": 17.4,
+      "variacao_7d_pct": -9.0,
+      "data": "2026-12-04",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Irã diz que minas atingiram três petroleiros em Ormuz; EUA confirmam que caça caiu por fogo próprio",
+      "fato": "Em 4/12, um caça F-16 dos EUA caiu perto do Estreito de Ormuz; o piloto se ejetou e foi resgatado em bom estado. Em 6/12, o Comando Central dos EUA disse, em avaliação preliminar, que outra aeronave americana atingiu o caça por erro de pontaria. Em 7/12, a Guarda Revolucionária do Irã disse que três petroleiros escoltados por caças dos EUA bateram em minas e pegaram fogo no estreito.",
+      "nao_confirmado": [
+        "Segundo a TASS e a Jovem Pan, os três petroleiros ficaram imobilizados e foram abandonados depois das explosões, sem relato de vítimas, e os EUA ainda não tinham se pronunciado sobre o caso.",
+        "Segundo o Ars Technica, o Irã divulgou fotos e vídeo de um barco sem tripulação controlado a distância, encalhado, e diz ter capturado a embarcação que resgatou o piloto do F-16.",
+        "Segundo título de entrada do Times of Israel, um monitor marítimo relatou navio-tanque de gás natural liquefeito atingido por projétil e em chamas perto de Omã, no Estreito de Ormuz."
+      ],
+      "ataques": [
+        {
+          "veiculo": "wsj",
+          "lado": "centrao",
+          "alvo": "outro",
+          "alvo_nome": "Forças Armadas dos EUA",
+          "enquadramento": "No título: dá os EUA confirmando que fogo próprio derrubou o F-16 perto de Ormuz; no resumo, diz que o Pentágono atribui a queda a erro de pontaria de outro avião americano.",
+          "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews"
+        },
+        {
+          "veiculo": "cgtn",
+          "lado": "eixo_revisionista",
+          "alvo": "outro",
+          "alvo_nome": "Forças Armadas dos EUA",
+          "enquadramento": "No título, dá o caça dos EUA derrubado por avião dos EUA; no texto, cita as ameaças da Guarda Revolucionária, registra a troca do termo fogo próprio por erro de pontaria e destaca a disposição do Irã para negociar.",
+          "omite": "Não menciona os três petroleiros que a Guarda Revolucionária disse terem batido em minas no mesmo dia.",
+          "url": "https://news.cgtn.com/news/2026-12-07/US-F-16-mistakenly-downed-by-US-aircraft-near-Strait-of-Hormuz-1SFFviMJA7C/p.html"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "outro",
+          "alvo_nome": "Forças Armadas dos EUA",
+          "enquadramento": "No título, dá a Guarda Revolucionária como fonte e os petroleiros sob escolta dos EUA; no texto, reproduz o aviso de que nenhuma escolta garante navegação segura e não traz reação americana.",
+          "omite": "Não diz se há feridos, nem o nome ou a bandeira dos petroleiros, nem a reação dos EUA.",
+          "url": "https://tass.com/world/2230941"
+        }
+      ],
+      "realmente": "A manchete dos veículos do campo da ordem dá um avião americano derrubado por outro avião americano. O chão da própria nota do Comando Central mostra o que a manchete deixa em segundo plano: a queda veio depois de várias ameaças de drones e mísseis da Guarda Revolucionária contra navios e forças dos EUA perto do estreito; ou seja, os EUA escoltam navios sob fogo. E o que nenhum veículo do campo da ordem da mesa pôs na manchete é a outra metade do dia: a Guarda Revolucionária diz que três petroleiros sob escolta de caças dos EUA bateram em minas, pegaram fogo e ficaram imobilizados. Quem levou o quê: os EUA perderam um caça e ganharam o piloto de volta, em bom estado; o Irã levou a cena da escolta que não protegeu, mas só pela conta da própria Guarda, repetida pela TASS e pela Jovem Pan, e os EUA não tinham se pronunciado. Ninguém cedeu nada medido: não há trégua, corredor novo nem navio libertado em fonte do dia, e o Pentágono mudou só o nome do fato, trocando fogo próprio por erro de pontaria. Quem ficou fora da mesa: o mediador. O Catar diz, por título na página da Jovem Pan, que a mediação entre EUA e Irã encontra muitos desafios. O desenho na assembleia é o de costume: Rússia e China dão o mesmo lado, a TASS abrindo pelos petroleiros sob escolta dos EUA e a CGTN pelo caça derrubado por avião próprio; os dois campos contam metades diferentes do mesmo dia. Esta leitura cai se veículo do campo da ordem ou o Comando Central confirmar petroleiro afundado ou parado em Ormuz.",
+      "na_pratica": [
+        "Em 4/12, os EUA perderam um caça F-16 em Ormuz; o piloto foi resgatado em bom estado, segundo o Comando Central.",
+        "Em 7/12, a Guarda Revolucionária do Irã disse que três petroleiros escoltados pelos EUA bateram em minas em Ormuz.",
+        "Até 7/12, não há trégua nem acordo entre EUA e Irã para a passagem de navios em fonte do dia."
+      ],
+      "no_brasil": "Petróleo mais caro lá fora encarece o diesel e a gasolina importados, e o repasse depende da Petrobras e dos importadores. Até 4/12, o Brent estava 4,0% abaixo em 7 dias: o preço ainda não sentiu as minas. Sem prazo de repasse em fonte.",
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "tropa",
+          "porque": "Estados Unidos, de Donald Trump: perderam um caça F-16 em Ormuz, derrubado por avião próprio em 4/12, segundo o Comando Central."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito",
+        "suprimentos"
+      ],
+      "vigiar": [
+        "Veículo do campo da ordem ou o Comando Central dos EUA confirmará até 14/12 que petroleiro afundou ou ficou parado em Ormuz?",
+        "EUA e Irã anunciarão trégua ou acordo para a passagem de navios em Ormuz até 31/12?",
+        "O Brent fechará acima de 100 dólares até 31/12?"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "cgtn",
+          "titulo": "US F-16 mistakenly downed by US aircraft near Strait of Hormuz",
+          "url": "https://news.cgtn.com/news/2026-12-07/US-F-16-mistakenly-downed-by-US-aircraft-near-Strait-of-Hormuz-1SFFviMJA7C/p.html",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Three US-escorted tankers strike mines in Strait of Hormuz — IRGC",
+          "url": "https://tass.com/world/2230941",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "jovem_pan",
+          "titulo": "Irã anuncia que mais três petroleiros foram atingidos por minas no Estreito de Ormuz",
+          "url": "https://jovempan.com.br/mundo/ira-anuncia-que-mais-tres-petroleiros-foram-atingidos-por-minas-no-estreito-de-ormuz/",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
+          "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+          "publicado_em": "2026-12-06"
+        },
+        {
+          "veiculo": "ars_technica",
+          "titulo": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+          "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Blast heard in Riyadh after authorities warned of aerial threat",
+          "url": "https://www.timesofisrael.com/liveblog_entry/blast-heard-in-riyadh-after-authorities-warned-of-aerial-threat/",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "ia",
+      "titulo": "Nvidia atrasa relatório trimestral por falhas em controles internos, e ações caem até 7%",
+      "fato": "Em 4/12, a Nvidia avisou à Comissão de Valores Mobiliários dos EUA (SEC) que não pôde entregar o relatório trimestral por falhas materiais nos controles internos; a empresa disse que a alta administração falhou em dar o tom adequado e que Jensen Huang não comunicou seus relacionamentos, como pedia o código de conduta. Em 7/12, as ações caíram até 7%, depois de queda de quase 8% em 4/12, segundo a BBC. A Nvidia também disse rever certos envios de produtos controlados em Taiwan.",
+      "nao_confirmado": [
+        "Segundo o South China Morning Post, o vice-presidente dos EUA, JD Vance, disse que o governo avisou a Jensen Huang que ele não está sob investigação.",
+        "Segundo a Bloomberg, o conselho-geral da Nvidia, Tim Teter, deixou os parlamentares com mais perguntas sobre o tratamento das exportações pela empresa.",
+        "Segundo a Semafor, a intervenção de Trump para reconduzir Huang mobilizou os parlamentares contra o executivo e o conselho da Nvidia."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título, liga a queda das ações ao caso pessoal de Huang e ao atraso do relatório; no texto, detalha as falhas de controles, cita a empresa sobre o tom dado pela alta administração e lembra que a ação está perto da mínima de 20/11.",
+          "omite": "Não traz a declaração de Vance de que Huang não está sob investigação nem o que disse o conselho-geral da Nvidia ao Congresso.",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "newsmax",
+          "lado": "soberanistas",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título: dá a Nvidia revelando falhas de controles financeiros e de ética; no resumo, fala em falhas significativas no relatório financeiro.",
+          "url": "https://www.newsmax.com/newsfront/nvidia-reveals-financial/2026/12/07/id/1278712"
+        }
+      ],
+      "realmente": "A manchete dá um escândalo pessoal: o caso de Huang atrasa o relatório da Nvidia. O chão do documento é mais institucional do que a manchete sugere. A empresa diz que a alta administração não deu o tom adequado, que o controle interno falhou e que o próprio Huang não comunicou relacionamentos como pedia o código de conduta; ou seja, o defeito apontado está no processo, não só no executivo. E há uma linha que as manchetes deixaram de fora: a Nvidia disse rever certos envios de produtos controlados em Taiwan, para cumprir leis dos EUA, que é o ponto que toca a disputa de chips com a China. Quem levou o quê: Huang levou a queda da ação, até 7% no dia, depois de quase 8% em 4/12, e volta ao Capitólio na quinta-feira para audiência fechada no comitê de Inteligência da Câmara; pelo South China Morning Post, o vice-presidente dos EUA diz que o governo avisou a Huang que ele não está sob investigação. Ninguém cedeu nada medido: não há multa, indiciamento nem regra de exportação nova. Quem ficou fora da mesa: nenhum cliente da Nvidia fala nas fontes do dia. O desenho na assembleia corta o campo da contestação pelo meio: o governo de Trump defende o executivo, e o Newsmax, que serve a Trump, ataca a empresa no título. Esta leitura cai se o Departamento de Justiça abrir investigação de Huang ou se a Nvidia perder prazo de bolsa por causa do relatório.",
+      "na_pratica": [
+        "Em 7/12, as ações da Nvidia caíram até 7%, depois de queda de quase 8% em 4/12, segundo a BBC.",
+        "Em 4/12, a Nvidia avisou que não pôde entregar o relatório trimestral à SEC por falhas materiais nos controles internos."
+      ],
+      "no_brasil": "A Nvidia disse que reverá certos envios de produtos controlados em Taiwan para cumprir leis dos EUA. Controle novo de exportação de chip atrasa eletrônico, peça e equipamento no Brasil; até 7/12, nenhuma regra mudou.",
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "preco",
+          "porque": "Nvidia, de Jensen Huang: a ação caiu até 7% em 7/12, depois de quase 8% em 4/12, com o relatório trimestral atrasado."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "vigiar": [
+        "O Departamento de Justiça dos EUA abrirá investigação sobre Jensen Huang até 31/12?",
+        "A Nvidia entregará o relatório trimestral atrasado à SEC até 31/12?",
+        "A ação da Nvidia fechará abaixo de 125,53 dólares até 31/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-04/p2",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "US told Nvidia's Jensen Huang he is not under investigation, Vance says",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "newsmax",
+          "titulo": "Nvidia Reveals Financial Controls, Ethics Failures",
+          "url": "https://www.newsmax.com/newsfront/nvidia-reveals-financial/2026/12/07/id/1278712",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "ft",
+          "titulo": "Nvidia shares fall 7% after delay to quarterly report",
+          "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "the_information",
+          "titulo": "Nvidia Delays Quarterly Filing, Citing 'Material Weaknesses' in Internal Controls",
+          "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+          "publicado_em": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Tesla e SpaceX encerram negociações de fusão por impasse no valor das empresas",
+      "fato": "Em 7/12, a Tesla anunciou que encerrou as negociações com a SpaceX sobre uma fusão, as duas empresas comandadas por Elon Musk. Em documento enviado à Comissão de Valores Mobiliários dos EUA (SEC), a montadora disse que os comitês especiais das duas empresas não chegaram a acordo sobre os termos, entre eles a avaliação de valor, e que o comitê especial do seu conselho foi dissolvido e os contratos com os assessores do grupo foram encerrados. Os comitês foram constituídos em outubro.",
+      "nao_confirmado": [
+        "Segundo o Wall Street Journal, citado pela Jovem Pan, as negociações envolviam transação integralmente em ações, que poderia ser concluída até o fim do ano.",
+        "Segundo a BBC, cada empresa valia mais de 1 trilhão de dólares e a fusão seria uma das maiores da história.",
+        "Segundo título de vídeo da Bloomberg, a colaboração entre Tesla e SpaceX continua apesar do fim da fusão."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc_brasil",
+          "lado": "centro_atlantico",
+          "alvo": "musk",
+          "enquadramento": "No título: dá as duas empresas de Musk desistindo da maior fusão da história; só o título e o resumo da mesa estavam legíveis.",
+          "url": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "guardian",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "No título: dá as empresas de Musk encerrando as negociações e diz que a montadora apontou a avaliação como ponto de empasse; só o título e o resumo da mesa estavam legíveis.",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+        },
+        {
+          "veiculo": "jovem_pan",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "Relata: no título, dá o fim das negociações por impasse no valor; no texto, cita a nota da Tesla, o documento na SEC e lembra que a operação era defendida por Musk.",
+          "omite": "Não diz quanto valeria a fusão nem quanto vale cada empresa.",
+          "url": "https://jovempan.com.br/mundo/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-sobre-valor/"
+        }
+      ],
+      "realmente": "A manchete dá Musk desistindo da maior fusão da história. O chão do documento é mais simples: quem negociava eram dois comitês especiais, um em cada empresa, criados em outubro, e o impasse foi de preço, ou seja, quanto vale cada lado. O documento só fala em termos e avaliação de valor; nenhuma fonte do dia cita obstáculo regulatório. Quem levou o quê: ninguém levou nada medido. A Tesla dissolveu o comitê especial e encerrou o contrato dos assessores, e a fusão nunca foi assinada. Pelo Wall Street Journal, citado pela Jovem Pan, a operação seria toda em ações e poderia fechar até o fim do ano, e pela BBC cada empresa valeria mais de 1 trilhão de dólares; nenhum desses números vem de documento aberto. Quem ficou fora da mesa: o acionista, que só conhece o impasse pela frase de que não houve acordo sobre os termos. O desenho na assembleia é de cobertura ampla e sem briga: sete partidos noticiaram, o campo da ordem põe Musk no título, e a Jovem Pan, do campo da contestação, só relata. Um sinal contra a leitura de ruptura: em título de vídeo, a Bloomberg diz que a colaboração entre as duas empresas continua. Esta leitura cai se as duas empresas anunciarem acordo de parceria ou voltarem a negociar.",
+      "na_pratica": [
+        "Em 7/12, a Tesla dissolveu o comitê especial que negociava a fusão com a SpaceX e encerrou os contratos com os assessores, segundo a Jovem Pan.",
+        "Até 7/12, nada foi assinado: não há fusão nem mudança de controle em fonte do dia."
+      ],
+      "placar": [],
+      "sem_placar": "Nada mudou na prática até 7/12: a fusão não foi assinada; acabou só a negociação, e as duas empresas são de Musk.",
+      "vetores": [],
+      "dominios": [],
+      "vigiar": [
+        "Tesla e SpaceX voltarão a negociar fusão até 31/12?",
+        "Tesla e SpaceX anunciarão acordo de parceria até 31/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "jovem_pan",
+          "titulo": "Tesla e SpaceX encerram negociações sobre fusão após impasse sobre valor",
+          "url": "https://jovempan.com.br/mundo/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-sobre-valor/",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "guardian",
+          "titulo": "Elon Musk's Tesla and SpaceX end merger talks",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
+          "url": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Tesla-SpaceX Collaboration to Continue Despite Merger Collapse",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Elon Musk's plans hit as Tesla, SpaceX merger called off over valuation deadlock",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "Explosão em Riade após aviso de ameaça aérea, um dia depois de ataque hutita a torre do centro",
+      "fato": "Em 7/12, uma explosão foi ouvida em Riade, capital da Arábia Saudita, depois de aviso de ameaça aérea das autoridades, levantado logo em seguida, segundo a agência AFP. No dia anterior, hutis do Iêmen haviam atingido uma torre do centro; foto da AFP mostra danos na torre Al-Faisaliah.",
+      "ataque": {
+        "veiculo": "times_of_israel",
+        "lado": "centro_atlantico",
+        "alvo": "outro",
+        "alvo_nome": "Hutis (Ansar Allah)",
+        "enquadramento": "Relata: no título, dá a explosão e o aviso de ameaça aérea; no texto, ouve uma moradora e lembra o ataque hutita à torre no dia anterior; a entrada é da AFP.",
+        "url": "https://www.timesofisrael.com/liveblog_entry/blast-heard-in-riyadh-after-authorities-warned-of-aerial-threat/"
+      },
+      "placar": [],
+      "sem_placar": "Segundo dia de ataque à capital saudita: até 7/12, nenhuma fonte mostra instalação de petróleo atingida.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-04/r1",
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Blast heard in Riyadh after authorities warned of aerial threat",
+          "url": "https://www.timesofisrael.com/liveblog_entry/blast-heard-in-riyadh-after-authorities-warned-of-aerial-threat/",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "geopolitica",
+      "titulo": "Ataque hacker para produção da LG Energy Solution em 15 fábricas; 10 voltam a operar",
+      "fato": "Em 7/12, a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou a produção em suas 15 fábricas após detectar ataque externo à sua rede; à noite, 10 retomaram, segundo a Yonhap. A empresa reportou o caso às autoridades e não confirmou o ransomware, programa que sequestra dados.",
+      "ataque": {
+        "veiculo": "yonhap",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "Relata: no título, dá a retomada em 10 das 15 fábricas; no texto, diz que a empresa detectou o ataque no domingo, reportou às autoridades e não confirmou o ransomware, e traz a queda de 2,74% da ação.",
+        "omite": "Não diz quem atacou nem estima perda ou prazo de retomada total.",
+        "url": "https://en.yna.co.kr/view/AEN20261207004055320"
+      },
+      "placar": [],
+      "sem_placar": "Empresa fora da régua: até 7/12, 5 das 15 fábricas seguiam paradas e não há autor nem perda estimada em fonte forte.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia",
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "yonhap",
+          "titulo": "(5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack",
+          "url": "https://en.yna.co.kr/view/AEN20261207004055320",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "LG Energy Solution cyberattack disrupts global production",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "the_record",
+          "titulo": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+          "url": "https://therecord.media/lg-energy-cyberattack-factories",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Ataque hacker derruba sistema de seis terminais de portos da África do Sul; operadora declara força maior",
+      "fato": "Em 6/12, a Transnet Port Terminals, estatal sul-africana, declarou força maior após detectar software malicioso num sistema de terminais. Seis terminais foram afetados, entre eles os de Durban e Cidade do Cabo. Em 7/12, dois voltaram ao normal; a empresa disse que não houve perda de dados.",
+      "ataque": {
+        "veiculo": "daily_maverick",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Transnet",
+        "enquadramento": "No título, trata o caso de contenção de crise e diz que o terminal de Durban administrado por terceiro escapou por pouco; no texto, detalha a força maior, os seis terminais afetados e a retomada em etapas, e cita fonte anônima do setor.",
+        "url": "https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/"
+      },
+      "placar": [],
+      "sem_placar": "Porto com operação manual e retomada em etapas: até 7/12, quatro dos seis terminais seguiam fora do sistema.",
+      "vetores": [],
+      "dominios": [
+        "suprimentos",
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "daily_maverick",
+          "titulo": "CRISIS CONTAINMENT: Ports cyberattack, and how troubled Durban terminal dodged the bullet (almost)",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Microsoft avisa que falha crítica sem correção no Exchange Server já é explorada em ataques",
+      "fato": "Em 6/12, a Microsoft publicou aviso de falha crítica no Exchange Server, programa de e-mail corporativo, sem correção definitiva; pelo BleepingComputer, já é explorada em ataques. Em 7/12, o CERT-EU, centro de resposta a incidentes da União Europeia, pediu aplicação imediata da mitigação.",
+      "ataque": {
+        "veiculo": "cert_eu",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "Relata: no título, dá falha crítica sem correção no Exchange Server; no texto, recomenda verificar a mitigação em todos os servidores e aconselha migrar quem usa as versões 2016 e 2019.",
+        "omite": "Não diz quantos servidores foram atingidos nem quem explora a falha.",
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+      },
+      "placar": [],
+      "sem_placar": "Alerta de agência de segurança: até 7/12, nenhuma fonte mostra serviço essencial parado por causa da falha.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "cert_eu",
+          "titulo": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+          "publicado_em": "2026-12-07",
+          "primaria": true
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "ia",
+      "titulo": "OpenAI e Anthropic dizem que descoberta própria motivou aviso dos EUA sobre criptografia",
+      "fato": "Em 5/12, OpenAI e Anthropic disseram que descobriram fraquezas em sistemas criptográficos em uso e as comunicaram à Agência de Segurança Nacional dos EUA, e emitiram nota conjunta para acalmar o receio sobre o efeito imediato da IA, segundo a BBC, o BleepingComputer e o The Information.",
+      "ataque": {
+        "veiculo": "bbc",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título: dá as duas empresas dizendo que a própria descoberta motivou o aviso dos EUA; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Declaração das duas empresas: até 7/12, nenhuma fonte mostra criptografia em uso real quebrada.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-04/p1",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-05"
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "publicado_em": "2026-12-05"
+        },
+        {
+          "veiculo": "the_information",
+          "titulo": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
+          "url": "https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
+          "publicado_em": "2026-12-05"
+        },
+        {
+          "veiculo": "bloomberg",
+          "titulo": "AI Breakthroughs Raise New Encryption Fears",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/ai-breakthroughs-raise-new-encryption-fears-video",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "ia",
+      "titulo": "Chefe da Anthropic pede pausa global no desenvolvimento de IA, com cláusula sobre a China",
+      "fato": "Em 6/12, o chefe da Anthropic, Dario Amodei, defendeu uma pausa global e verificável no desenvolvimento de IA, com cláusula sobre a China, segundo a NDTV. No título, o ZeroHedge registra indignação com a admissão de Amodei de que defendeu leis de IA nos bastidores sem ler o próprio projeto.",
+      "ataque": {
+        "veiculo": "ndtv",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "No título: destaca que a proposta de pausa global traz uma cláusula sobre a China; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.ndtv.com/world-news/anthropic-ceo-pushes-for-global-ai-pause-but-theres-a-china-clause-12429946"
+      },
+      "placar": [],
+      "sem_placar": "Proposta de laboratório: até 7/12, nenhum governo aderiu à pausa em fonte do dia.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "ndtv",
+          "titulo": "Anthropic CEO Pushes For Global AI Pause, But There's A China Clause",
+          "url": "https://www.ndtv.com/world-news/anthropic-ceo-pushes-for-global-ai-pause-but-theres-a-china-clause-12429946",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "zerohedge",
+          "titulo": "Outrage Erupts After Anthropic CEO Admits Pushing AI Laws Behind The Scenes, Never Read His Own Federal Bill",
+          "url": "https://www.zerohedge.com/ai/outrage-erupts-after-anthropic-ceo-admits-pushing-ai-laws-behind-scenes-never-read-his-own",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "ia",
+      "titulo": "Le Monde: espionagem entre EUA e China se intensifica à sombra do caso Nvidia",
+      "fato": "Em 7/12, o Le Monde noticiou que o jogo de espionagem entre EUA e China se intensifica à sombra do caso Nvidia: a CIA, agência de inteligência dos EUA, de um lado, e a segurança de Estado chinesa, do outro. No título, o Newsmax dá empresas chinesas montando centros de IA com rede da Nvidia.",
+      "ataque": {
+        "veiculo": "lemonde",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: liga o jogo de espionagem entre as duas potências ao caso Nvidia; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/07/in-the-shadow-of-the-nvidia-case-spy-games-intensify-between-the-us-and-china_6797947_4.html"
+      },
+      "placar": [],
+      "sem_placar": "Reportagem sem ato novo: até 7/12, nenhuma prisão, sanção ou regra mudou em fonte do dia.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "lemonde",
+          "titulo": "In the shadow of the Nvidia case, spy games intensify between the US and China",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/07/in-the-shadow-of-the-nvidia-case-spy-games-intensify-between-the-us-and-china_6797947_4.html",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "newsmax",
+          "titulo": "Report: Chinese Firms Built AI Clusters on Nvidia Networking Gear",
+          "url": "https://www.newsmax.com/newsfront/china-nvidia-ai/2026/12/07/id/1278723",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "Reino Unido promete mais mísseis de longo alcance à Ucrânia durante visita de Zelenskyy",
+      "fato": "Em 7/12, o primeiro-ministro do Reino Unido, Andy Burnham, prometeu à Ucrânia um pacote significativo de mísseis de cruzeiro de longo alcance, com entregas a partir do mês que vem, durante a visita do presidente Volodymyr Zelenskyy a Londres, segundo o Financial Times e o South China Morning Post.",
+      "ataque": {
+        "veiculo": "ft",
+        "lado": "centro_atlantico",
+        "alvo": "russia",
+        "enquadramento": "No título: dá Burnham prometendo mísseis; no resumo, diz que o apoio vem com estoques caindo de mísseis Patriot dos EUA e com a Rússia intensificando o bombardeio de Kiev; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1"
+      },
+      "placar": [],
+      "sem_placar": "Promessa com entrega só no mês que vem: até 7/12, nenhum míssil novo chegou em fonte do dia.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "ft",
+          "titulo": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+          "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "UK to supply Ukraine with more long-range missiles, Burnham says during Zelensky visit",
+          "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "dw",
+          "titulo": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-xml-mrss",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "Eisenkot anuncia governo formado para substituir Netanyahu e enfrenta voto no Parlamento",
+      "fato": "Em 6/12, o líder da oposição israelense, Gadi Eisenkot, anunciou que formou governo para substituir o primeiro-ministro Benjamin Netanyahu; precisa vencer votação no Parlamento na próxima semana, segundo o New York Times e a CGTN.",
+      "ataque": {
+        "veiculo": "daily_wire",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "Gadi Eisenkot",
+        "enquadramento": "No título: dá Eisenkot dependendo de partido árabe que quer derrubar a lei do Estado-nação judaico; no resumo, chama o governo de minoritário e instável.",
+        "url": "https://www.dailywire.com/news/on-hanukkah-israels-eisenkot-leans-on-arab-party-pushing-to-kill-jewish-nation-state-law"
+      },
+      "placar": [],
+      "sem_placar": "Governo anunciado, mas não empossado: até 7/12, o Parlamento de Israel não votou.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-01/p1",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Israel's Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "cgtn",
+          "titulo": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+          "url": "https://news.cgtn.com/news/2026-12-07/Israel-s-Eisenkot-announces-new-government-set-to-unseat-Netanyahu-1SFGE4cP8Kk/p.html",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "daily_wire",
+          "titulo": "On Hanukkah, Israel's Eisenkot Leans On Arab Party Pushing To Kill Jewish Nation-State Law",
+          "url": "https://www.dailywire.com/news/on-hanukkah-israels-eisenkot-leans-on-arab-party-pushing-to-kill-jewish-nation-state-law",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Enviados de Trump levantaram transcrito falso de ligação Macron–Burnham em conversas sobre a Ucrânia, diz reportagem",
+      "fato": "Em 7/12, o Kyiv Independent noticiou, com fontes não identificadas, que os enviados de Donald Trump, Steve Witkoff e Jared Kushner, levantaram em 4/12 um transcrito fabricado da ligação entre Macron e Burnham. Pela Meduza, citando o Washington Post, funcionários russos zombam dos enviados.",
+      "ataque": {
+        "veiculo": "kyiv_independent",
+        "lado": "centro_atlantico",
+        "alvo": "outro",
+        "alvo_nome": "Steve Witkoff e Jared Kushner",
+        "enquadramento": "No título: dá os enviados de Trump levantando ligação falsa nas conversas de paz e a reação de choque; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/"
+      },
+      "placar": [],
+      "sem_placar": "Reportagem com fontes anônimas: nenhuma mudança medida até 7/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "baixa",
+      "continuacao_de": "2026-12-04/p3",
+      "fontes": [
+        {
+          "veiculo": "kyiv_independent",
+          "titulo": "Exclusive: 'Everyone was in shock' — Trump envoys raised fake Macron-Burnham call in Ukraine peace talks",
+          "url": "https://kyivindependent.com/exclusive-everyone-was-in-shock-trump-envoys-raised-fake-macron-burnham-call-in-ukraine-peace-talks/",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "meduza",
+          "titulo": "'We are all laughing at them': Russian officials mock Trump's peace envoys Witkoff and Kushner, according to The Washington Post",
+          "url": "https://meduza.io/en/feature/2026/12/07/we-are-all-laughing-at-them-russian-officials-mock-trump-s-peace-envoys-witkoff-and-kushner-according-to-the-washington-post",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "wapo",
+          "titulo": "Witkoff and Kushner tout 'progress' on Ukraine. Critics say they're out of their depth.",
+          "url": "https://www.washingtonpost.com/world/2026/12/06/witkoff-kushner-tout-progress-ukraine-critics-say-theyre-out-their-depth/",
+          "publicado_em": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "Casa Branca usa 300 milhões de dólares de acordo com a TikTok em projetos de Washington",
+      "fato": "Em 7/12, a BBC noticiou que a Casa Branca usa 300 milhões de dólares de um acordo judicial com a TikTok em projetos da capital, sob a gestão de Donald Trump. Pela Al Jazeera, legisladores e organizações de fiscalização dizem que a destinação é ilegal.",
+      "ataque": {
+        "veiculo": "bbc",
+        "lado": "centro_atlantico",
+        "alvo": "trump",
+        "enquadramento": "No título: liga a Casa Branca e Trump ao uso de 300 milhões de dólares de acordo judicial em projetos da capital; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Destinação questionada por legisladores: até 7/12, nenhuma fonte mostra obra contratada com esse dinheiro.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "White House uses $300m in settlement funds for Trump's DC projects",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-07"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Trump administration diverts $300m TikTok settlement to DC projects",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "categoria": "geopolitica",
+      "titulo": "STF forma maioria para manter lei que pode reduzir a pena de Bolsonaro",
+      "fato": "Em 6/12, o Supremo Tribunal Federal formou maioria para validar a Lei da Dosimetria, que pode reduzir a pena de Jair Bolsonaro, segundo o g1. Em 7/12, Bolsonaro pediu ao ministro Alexandre de Moraes a inclusão do deputado eleito Major Vitor Hugo na equipe de defesa, segundo a Gazeta do Povo.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: dá a maioria do STF e a possibilidade de redução da pena; só o título e o resumo da mesa estavam legíveis.",
+        "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml"
+      },
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "lei",
+          "porque": "Bolsonaro: o STF formou maioria, em 6/12, para validar a lei que pode reduzir a pena dele."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
+          "publicado_em": "2026-12-06"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Bolsonaro pede inclusão do deputado eleito Major Vitor Hugo na sua equipe de defesa no STF",
+          "url": "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-inclusao-do-deputado-eleito-major-vitor-hugo-na-sua-equipe-de-defesa-no-stf/",
+          "publicado_em": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "soberanistas",
+      "saldo": 0,
+      "narrativa": 0,
+      "frase": "Perdeu um caça por fogo próprio em Ormuz e ganhou a maioria do STF para a lei que pode reduzir a pena de Bolsonaro."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": -2,
+      "narrativa": 0,
+      "frase": "Perdeu na bolsa: a Nvidia atrasou o relatório trimestral e a ação caiu até 7% em 7/12."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [
+    {
+      "edicao": "2026-11-23",
+      "item": "p1",
+      "pergunta": "Estados Unidos e Irã anunciarão, até 07/12, trégua ou acordo para a passagem de navios em Ormuz?",
+      "resposta": "nao",
+      "texto": "Até 7/12, não houve anúncio de trégua nem acordo: a Guarda Revolucionária do Irã disse que três petroleiros escoltados pelos EUA bateram em minas em Ormuz, e o chanceler do país só disse que negocia se perceber intenção sincera dos EUA.",
+      "url": "https://news.cgtn.com/news/2026-12-07/US-F-16-mistakenly-downed-by-US-aircraft-near-Strait-of-Hormuz-1SFFviMJA7C/p.html"
+    }
+  ],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 33,
+    "feeds_ok": 115,
+    "feeds_falhos": 20,
+    "paginas_lidas": 12,
+    "buscas": 5,
+    "minutos": 20,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "israel",
+        "nome": "Israel",
+        "motivo": "Eisenkot anunciou em 6/12 governo formado para substituir Netanyahu, pendente de voto no Parlamento; radar r9; sem ficha na régua."
+      },
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Recebeu promessa de mísseis de longo alcance do Reino Unido em 7/12, na visita de Zelenskyy a Londres; radar r8; sem ficha na régua."
+      },
+      {
+        "id": "reino_unido",
+        "nome": "Reino Unido",
+        "motivo": "Prometeu mísseis de cruzeiro de longo alcance à Ucrânia em 7/12; radar r8; sem ficha na régua."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Explosão em Riade em 7/12, um dia depois de ataque hutita a torre do centro; radar r1; sem ficha na régua."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutis (Ansar Allah)",
+        "motivo": "Atingiram torre importante de Riade em 6/12, segundo a AFP; radar r1; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "The Hill (thehill.com)",
+      "USA Today (usatoday.com)",
+      "CBS News (cbsnews.com)",
+      "Microsoft (techcommunity.microsoft.com)",
+      "Transnet (transnet.net)"
+    ],
+    "limites": "Guardian, The Hill e Ars Technica não abriram (403 e 405): só título e resumo da mesa. Os três petroleiros atingidos por minas em Ormuz vêm só do campo da contestação; sem confirmação do campo da ordem, a parada dos navios não subiu de nível. Fora do radar por falta de vaga ou de segunda fonte: Hezbollah, Meta na Austrália, NYT e Letterboxd, Blue Origin, pacote fiscal e chefe do braço militar do Hamas (só título). Sem boa notícia consumada. Frete e índice do dólar sem cotação."
+  }
+}

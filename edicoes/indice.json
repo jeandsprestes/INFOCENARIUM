@@ -1,7 +1,44 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T21:37:24Z",
+  "atualizado_em": "2026-12-07T21:28:19Z",
   "edicoes": [
+    {
+      "data": "2026-12-07",
+      "arquivo": "edicoes/2026-12-07.json",
+      "texto": "edicoes/2026-12-07.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 2,
+        "suprimentos": 2,
+        "conflito": 1,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "soberanistas": 0,
+        "bancada_talento": -2
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 91.63,
+        "wti": 83.15,
+        "gas_natural": 3.58,
+        "trigo": 214.8,
+        "milho": 181.2,
+        "soja": 462.2,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.6706,
+        "ouro": 3783.3,
+        "vix": 21.67
+      },
+      "resumo": "Irã diz que minas atingiram três petroleiros em Ormuz, e caça dos EUA cai por fogo próprio; Nvidia atrasa relatório e ações caem até 7%; Tesla e SpaceX encerram negociações de fusão; Ataque hacker derruba sistema de portos da África do Sul",
+      "gerada_em": "2026-12-07T21:28:19Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-04",
       "arquivo": "edicoes/2026-12-04.json",
