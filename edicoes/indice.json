@@ -1,7 +1,57 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T21:28:19Z",
+  "atualizado_em": "2026-12-08T21:32:16Z",
   "edicoes": [
+    {
+      "data": "2026-12-08",
+      "arquivo": "edicoes/2026-12-08.json",
+      "texto": "edicoes/2026-12-08.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 2,
+        "suprimentos": 2,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "soberanistas": 3,
+        "bancada_talento": -2
+      },
+      "eixos": {
+        "imigracao": {
+          "azul": 0,
+          "vermelho": 1
+        },
+        "ia_depois": {
+          "azul": 1,
+          "vermelho": 0
+        },
+        "moderacao": {
+          "azul": 1,
+          "vermelho": 0
+        }
+      },
+      "indicadores": {
+        "brent": 89.89,
+        "wti": 81.59,
+        "gas_natural": 3.48,
+        "trigo": 213.0,
+        "milho": 180.4,
+        "soja": 461.0,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.7726,
+        "ouro": 3784.8,
+        "vix": 23.26
+      },
+      "resumo": "Catar acusa o Irã de atacar seu navio de gás em Ormuz; AfD assume governo de estado alemão pela 1ª vez desde 1945; EUA denunciam três por desvio de chips da Nvidia para a China; dólar fecha a R$ 5,77 com desconfiança no pacote fiscal",
+      "gerada_em": "2026-12-08T21:32:16Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-07",
       "arquivo": "edicoes/2026-12-07.json",
