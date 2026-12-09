@@ -1,7 +1,48 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T21:32:16Z",
+  "atualizado_em": "2026-12-09T21:28:30Z",
   "edicoes": [
+    {
+      "data": "2026-12-09",
+      "arquivo": "edicoes/2026-12-09.json",
+      "texto": "edicoes/2026-12-09.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 2,
+        "suprimentos": 2,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "soberanistas": -2
+      },
+      "eixos": {
+        "moderacao": {
+          "azul": 1,
+          "vermelho": 0
+        }
+      },
+      "indicadores": {
+        "brent": 90.75,
+        "wti": 82.29,
+        "gas_natural": 3.61,
+        "trigo": 213.0,
+        "milho": 178.5,
+        "soja": 464.6,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.6853,
+        "ouro": 3797.1,
+        "vix": 21.83
+      },
+      "resumo": "Hutis atingem torre no centro de Riade e deixam 13 feridos; Paquistão e Afeganistão trocam ataques aéreos após ataque a mina; banco central dos EUA sobe juros para 4% a 4,25%; Reino Unido alerta para falha da Microsoft já explorada",
+      "gerada_em": "2026-12-09T21:28:30Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-08",
       "arquivo": "edicoes/2026-12-08.json",
