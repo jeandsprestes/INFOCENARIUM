@@ -1,7 +1,45 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T21:28:30Z",
+  "atualizado_em": "2026-12-10T21:30:43Z",
   "edicoes": [
+    {
+      "data": "2026-12-10",
+      "arquivo": "edicoes/2026-12-10.json",
+      "texto": "edicoes/2026-12-10.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 2,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "ordem_global": 2,
+        "bancada_talento": -2,
+        "eixo_revisionista": -2
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 89.7,
+        "wti": 82.01,
+        "gas_natural": 3.65,
+        "trigo": 207.8,
+        "milho": 179.3,
+        "soja": 466.5,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.7344,
+        "ouro": 3801.8,
+        "vix": 20.73
+      },
+      "resumo": "Eisenkot substitui Netanyahu como primeiro-ministro de Israel; ataques com IA derrubam portais de seguro-desemprego em 7 estados dos EUA; Nvidia corta salário de Jensen Huang para 1 dólar; ataque ucraniano a Taganrog deixa 14 mortos",
+      "gerada_em": "2026-12-10T21:30:43Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-09",
       "arquivo": "edicoes/2026-12-09.json",

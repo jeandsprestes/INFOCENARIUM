@@ -1,0 +1,1048 @@
+{
+  "versao": 1,
+  "data": "2026-12-10",
+  "gerada_em": "2026-12-10T21:30:43Z",
+  "estado": "completa",
+  "resumo": "Eisenkot substitui Netanyahu como primeiro-ministro de Israel; ataques com IA derrubam portais de seguro-desemprego em 7 estados dos EUA; Nvidia corta salário de Jensen Huang para 1 dólar; ataque ucraniano a Taganrog deixa 14 mortos",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 10/12, uma onda de ataques com inteligência artificial atingiu o seguro-desemprego de ao menos 17 estados dos EUA; as agências de cibersegurança dos EUA e da União Europeia pediram correção imediata de falhas da Microsoft e da Cisco já exploradas; Zelensky disse que a Rússia planeja 40 mil tropas em Kaliningrado; e um ataque ucraniano deixou 14 mortos em Taganrog.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 9/12, o Irã noticiou dois petroleiros em chamas em Ormuz; a Guarda Revolucionária disse que seguirá controlando o estreito. Sem notícia nova em 10/12. O Brent caiu 5,9% em 7 dias. Se o petróleo subir lá fora, sobem o diesel e a gasolina importados, e o repasse à bomba depende da Petrobras.",
+        "vigiar": "Ataque paralisará terminal de exportação de petróleo ou gás no Golfo até 31/12?"
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Trigo, milho e soja seguem estáveis: em 7 dias, o trigo caiu 4,6%, a 207,80 dólares por tonelada, o milho caiu 2,0% e a soja caiu 0,3%. Trigo e fertilizante o Brasil compra de fora; alta ou falta lá chega ao pão e à safra seguinte.",
+        "vigiar": "Grande exportador anunciará restrição à venda de grão ou de fertilizante até 31/12?"
+      },
+      {
+        "id": "cambio",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-04",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 8/12, o dólar em reais tinha subido 3,7% em 7 dias. Em 10/12, está a 5,73 reais, com alta de 0,9% no dia e de 2,3% em 7 dias. O Senado aprovou o ajuste fiscal, que segue para a Câmara. Dólar mais caro encarece combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "O dólar subirá 3% ou mais em 7 dias até 31/12?"
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "descendo",
+        "desde": "2026-12-10",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 6/12, ataque hacker derrubou seis terminais de portos na África do Sul; dois voltaram ao normal em 7/12 e não saiu notícia nova em 10/12. A Nvidia vai manter a propriedade dos servidores de nova geração que entrega. Porto parado atrasa peça, chip, remédio e fertilizante, e encarece o frete.",
+        "vigiar": "China ou EUA anunciarão novo controle de exportação de chip ou terra rara até 31/12?"
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-08",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "conflito.2",
+            "ref": "r4",
+            "texto": "Em 10/12, Zelensky disse que a Rússia planeja formar um exército de mais de 40 mil tropas em Kaliningrado, e o TASS noticiou ordem de Putin para reforçar o componente militar da região."
+          }
+        ],
+        "leitura": "Em 10/12, Zelensky disse que a Rússia planeja 40 mil tropas em Kaliningrado; o TASS noticiou ordem de Putin para reforçar a região. Ataque ucraniano a Taganrog deixou 14 mortos, segundo o governador. Guerra longe chega ao Brasil pelo petróleo, pelos grãos, pelo dólar e pelas rotas.",
+        "vigiar": "Rússia ou OTAN, a aliança militar do Atlântico Norte, anunciarão deslocamento de tropa para Kaliningrad ou para os países bálticos até 31/12?"
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r1",
+            "texto": "Em 10/12, a Fox News noticiou ataques com IA ao seguro-desemprego de ao menos 17 estados dos EUA; ao menos sete tiraram os portais do ar, e Nova Jérsei confirmou invasão."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r2",
+            "texto": "Em 10/12, a agência de cibersegurança dos EUA pediu correção imediata de falha crítica da Microsoft já explorada, e o CERT-EU alertou para falhas nos servidores IIS e HTTP.sys da empresa."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r3",
+            "texto": "Em 10/12, o CERT-EU alertou para falha crítica de injeção de código no filtro de e-mail da Cisco; segundo o BleepingComputer, a falha já é explorada em ataques."
+          }
+        ],
+        "leitura": "Em 10/12, ataques com inteligência artificial atingiram o seguro-desemprego em 17 estados dos EUA e bancos e lojas na Austrália; agências dos EUA e da União Europeia pediram correção de falhas da Microsoft e da Cisco já exploradas. Pane em banco ou nuvem atinge serviço que o brasileiro usa todo dia.",
+        "vigiar": "Empresa ou autoridade confirmará banco, pagamento ou nuvem parado por horas até 31/12?"
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 89.7,
+      "unidade": "US$ por barril",
+      "variacao_pct": -1.2,
+      "variacao_7d_pct": -5.9,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 82.01,
+      "unidade": "US$ por barril",
+      "variacao_pct": -0.3,
+      "variacao_7d_pct": -5.7,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.65,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": 1.1,
+      "variacao_7d_pct": 2.7,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 207.8,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -2.5,
+      "variacao_7d_pct": -4.6,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 179.3,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.4,
+      "variacao_7d_pct": -2.0,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 466.5,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.4,
+      "variacao_7d_pct": -0.3,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.7344,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.9,
+      "variacao_7d_pct": 2.3,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3801.8,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": 0.1,
+      "variacao_7d_pct": 4.1,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 20.73,
+      "unidade": "pontos",
+      "variacao_pct": -5.0,
+      "variacao_7d_pct": 13.8,
+      "data": "2026-12-09",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Eisenkot substitui Netanyahu como primeiro-ministro de Israel",
+      "fato": "Em 10/12, o Parlamento de Israel aprovou o governo de coalizão de Gadi Eisenkot, ex-chefe do Exército e líder do partido de centro Yashar, e ele tomou posse como primeiro-ministro no próprio Parlamento. Foram 58 votos a favor e 50 contra. Benjamin Netanyahu, que chefiou o governo por 19 anos em três períodos, vai para a oposição. No discurso, Eisenkot disse que vai mandar abrir uma investigação sobre os ataques do Hamas de 7 de outubro de 2023.",
+      "nao_confirmado": [
+        "Segundo a Agência EFE, houve 12 abstenções na votação; segundo a BBC News Brasil, 11.",
+        "Segundo a BBC News Brasil, Netanyahu acusou os deputados do Yashar de desonestos e disse que gritos de alegria já são ouvidos em Teerã, Damasco, Beirute, Gaza e Ramallah.",
+        "Segundo a BBC News Brasil, Eisenkot pretende mudar a relação com a Autoridade Palestina, que administra parte da Cisjordânia, e não apoia a solução de dois Estados."
+      ],
+      "ataques": [
+        {
+          "veiculo": "guardian",
+          "lado": "ordem_global",
+          "alvo": "outro",
+          "alvo_nome": "Benjamin Netanyahu",
+          "enquadramento": "No título: Eisenkot é empossado no lugar de Netanyahu e promete curar a ruptura e a divisão nacionais depois de anos de governo de extrema-direita.",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Relata: no título, Eisenkot substitui Netanyahu depois da votação; no texto, ele sai bem: vai mudar os rumos do país e investigar 7 de outubro; a ficha lembra que, como Netanyahu, ele exclui o Hamas do futuro de Gaza.",
+          "url": "https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "Relata: no título, o Parlamento elege Eisenkot e encerra a gestão de Netanyahu, sem adjetivo; o texto curto, da Agência EFE, traz só o placar.",
+          "omite": "Não traz a posse no mesmo dia, a promessa de investigação sobre 7 de outubro nem o discurso de Netanyahu.",
+          "url": "https://www.gazetadopovo.com.br/mundo/parlamento-de-israel-elege-gadi-eisenkot-primeiro-ministro-e-encerra-gestao-de-netanyahu/"
+        },
+        {
+          "veiculo": "brasil_247",
+          "lado": "ordem_global",
+          "alvo": "outro",
+          "alvo_nome": "Benjamin Netanyahu",
+          "enquadramento": "No título: Eisenkot assume o governo de Israel e põe fim a 19 anos de gestão genocida de Netanyahu; o resumo diz que o novo governo tem 25 ministros.",
+          "url": "https://www.brasil247.com/mundo/gadi-eisenkot-assume-governo-de-israel-e-poe-fim-a-era-netanyahu/"
+        }
+      ],
+      "realmente": "A manchete dá a troca como fim da era Netanyahu. O chão confirma a troca e mostra o que ela não é: o novo primeiro-ministro é ex-chefe do Exército, está na política desde 2022 e, como Netanyahu, defende que o Hamas fique fora de qualquer futuro em Gaza e não apoia dois Estados. O que o chão mostra e não foi para a manchete: a coalizão é minoritária, com 58 dos 120 assentos, e Netanyahu discursou contra ela dizendo que há gritos de alegria em Teerã, Damasco, Beirute, Gaza e Ramallah. Quem levou o quê: Eisenkot levou o cargo e a posse no mesmo dia; Netanyahu levou a saída depois de 19 anos como primeiro-ministro em três períodos e manteve a bancada na oposição. Ninguém cedeu nada medido: até 10/12 não há cessar-fogo novo nem mudança anunciada em guerra; por enquanto é voto. Quem ficou fora da mesa foram os palestinos da Autoridade Palestina, que só receberam a promessa de outra relação, e quem espera a investigação sobre 7 de outubro. Na assembleia, o Guardian e o Brasil 247, do campo da ordem, atiram contra Netanyahu e lembram anos de extrema-direita; a BBC é neutra e a Gazeta do Povo, do campo da contestação, só relata o placar. Não é a coalizão de costume: a contestação não atira em ninguém e a ordem atira no líder que sai. Avança a Manutenção da ordem: o Parlamento, instituição estabelecida, decidiu e foi obedecido. O que derruba esta leitura: se o novo governo anunciar cessar-fogo ou mudança na guerra, deixa de ser só troca de governo.",
+      "na_pratica": [
+        "Eisenkot: tomou posse em 10/12 como primeiro-ministro de Israel, com 58 votos a favor e 50 contra.",
+        "Netanyahu: deixou o cargo depois de 19 anos como primeiro-ministro, em três períodos, e vai para a oposição.",
+        "Investigação sobre os ataques de 7 de outubro de 2023: prometida em discurso, ainda não aberta."
+      ],
+      "no_brasil": "Guerra longe chega ao Brasil pelo petróleo, pelos grãos, pelo dólar e pelas rotas. Nenhuma fonte aberta mostra frente ou rota mudada até 10/12: nada encareceu nem atrasou. Se o novo governo mudar alguma guerra, o petróleo mexe primeiro.",
+      "placar": [],
+      "sem_placar": "Israel não tem ficha na régua e nenhum partido da régua é parte: mudou o chefe de governo de um país em guerra, sem efeito medido em outro player.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "O governo de Eisenkot anunciará cessar-fogo ou trégua até 31/12?",
+        "O novo governo abrirá investigação formal sobre os ataques de 7 de outubro de 2023 até 31/12?",
+        "A coalizão de Eisenkot perderá votação no Parlamento até 31/12?"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-09/r6",
+      "fontes": [
+        {
+          "veiculo": "guardian",
+          "titulo": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
+          "url": "https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Parlamento de Israel elege Gadi Eisenkot primeiro-ministro e encerra gestão de Netanyahu",
+          "url": "https://www.gazetadopovo.com.br/mundo/parlamento-de-israel-elege-gadi-eisenkot-primeiro-ministro-e-encerra-gestao-de-netanyahu/",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "brasil_247",
+          "titulo": "Gadi Eisenkot assume o governo de Israel e põe fim a 19 anos de gestão genocida de Benjamin Netanyahu",
+          "url": "https://www.brasil247.com/mundo/gadi-eisenkot-assume-governo-de-israel-e-poe-fim-a-era-netanyahu/",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "ia",
+      "titulo": "Nvidia corta salário de Jensen Huang para 1 dólar",
+      "fato": "Em 10/12, o chefe da Nvidia, Jensen Huang, depôs a portas fechadas no comitê de inteligência da Câmara dos EUA e, em declaração preparada obtida pela Fox News, admitiu que chips da empresa chegaram à China por canais irregulares e pediu desculpas pelo caso com uma executiva da Megaspeed, de Cingapura. Em documento de 9/12, a Nvidia cortou o salário-base dele de 1,5 milhão de dólares para 1 dólar, sem bônus até 2028. A empresa avisou que pode pagar multas por violar regras de exportação.",
+      "nao_confirmado": [
+        "Segundo a BBC, a Nvidia revelou que recebeu, em dezembro de 2025, ordem de um júri de investigação sobre a Megaspeed e que investiga vendas a um cliente em Taiwan.",
+        "Segundo uma pessoa próxima da estratégia da Nvidia ouvida pela Fox News, a empresa vai criar cargos de diretor de conformidade e de segurança e um comitê do conselho para exportações.",
+        "Segundo a Fox News, Huang disse não ter visto evidência de que seus aparelhos tenham sido comprometidos."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título: a Nvidia corta o salário de Huang para 1 dólar e avisa que pode pagar multas depois do caso da suposta espiã chinesa; no texto, professores leem o corte como gesto para acalmar críticos.",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título dos posts: Huang admite julgamento errado no cuidado com os aparelhos e restringe a venda da próxima geração de chips; ao lado, um especialista diz que o chefe da Nvidia deve prestar contas.",
+          "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10"
+        },
+        {
+          "veiculo": "guardian",
+          "lado": "ordem_global",
+          "alvo": "huang_nvidia",
+          "enquadramento": "No título: Huang diz à comissão da Câmara que o caso com a suposta espiã chinesa refletiu julgamento errado sobre segurança.",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+        }
+      ],
+      "realmente": "A manchete vende o salário de 1 dólar como punição. O chão mostra o tamanho real: o corte tira 1,5 milhão de dólares de salário-base de quem a Forbes estima valer mais de 116 bilhões; ele já havia aberto mão de 189 milhões de dólares em ações ao pedir demissão, em 11/11, e voltou ao cargo em 22/11. Outros executivos receberam bônus de permanência de 15 milhões cada. O que o chão mostra e não foi para a manchete: a Nvidia revelou que recebeu, em dezembro de 2025, ordem de um júri de investigação sobre a Megaspeed; investiga vendas a um cliente em Taiwan, de onde veio um terço da receita do último trimestre. Quem levou o quê: Huang levou a volta ao cargo e perdeu salário, bônus até 2028 e novas ações; no depoimento, admitiu que chips chegaram à China e anunciou que a Nvidia vai manter a propriedade dos servidores de nova geração e identificar os usuários finais. O Congresso levou o depoimento a portas fechadas; multa e denúncia nova não saíram até 10/12. Ninguém cedeu nada além disso: por enquanto é gesto. Quem ficou fora da mesa foram os provedores de nuvem e o cliente de Taiwan, nenhum ouvido. Na assembleia, a BBC, do campo da ordem, abre pelo corte e pelas multas; a Fox News, do campo da contestação, abre pela desculpa e pelas regras novas e dá palco a quem cobra a cabeça de Huang. É a coalizão de costume ao contrário: os dois campos apertam o mesmo alvo. O que derruba esta leitura: se a Justiça dos EUA denunciar a Nvidia ou Huang, deixa de ser gesto e vira processo.",
+      "na_pratica": [
+        "Nvidia: salário-base de Jensen Huang cortado de 1,5 milhão de dólares para 1 dólar, sem bônus nem novas ações até 2028.",
+        "Nvidia: anunciou em 10/12 que vai manter a propriedade dos servidores de próxima geração entregues a provedores de nuvem e fiscalizar onde estão os chips.",
+        "Nvidia: avisou que pode pagar multas por violação das regras de exportação dos EUA e que pode rever contas passadas.",
+        "Ações da Nvidia: mais de 20% abaixo do preço de um mês antes, segundo a BBC."
+      ],
+      "no_brasil": "Os chips da Nvidia são o insumo dos serviços de inteligência artificial que o Brasil importa. Regra mais dura de venda e fiscalização tendem a encarecer ou atrasar servidor e nuvem que rodam IA no país; nenhuma fonte do dia dá prazo.",
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "contrato",
+          "porque": "Jensen Huang, da Nvidia: teve o salário-base cortado para 1 dólar e admitiu em 10/12 ao Congresso que chips da empresa chegaram à China."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "vigiar": [
+        "A Justiça dos EUA denunciará a Nvidia ou Jensen Huang até 31/12?",
+        "A Nvidia pagará multa por violação de regras de exportação até 31/12?",
+        "O governo dos EUA anunciará nova regra de exportação de chips até 31/12?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-07/p2",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
+          "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "guardian",
+          "titulo": "Jensen Huang says affair with alleged Chinese spy ‘reflected poor judgment about security’ in statement to House committee – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Ataque ucraniano a Taganrog deixa 14 mortos, dizem autoridades da Rússia",
+      "fato": "Em 9/12, a Ucrânia atacou a cidade de Taganrog, no sul da Rússia. Segundo o governador da região de Rostov, Yuri Slyusar, 14 pessoas morreram, 69 estão hospitalizadas e 9 continuam desaparecidas, em 10/12. O ataque danificou nove prédios residenciais, uma casa, 11 estabelecimentos comerciais e 78 carros, além de um prédio escolar e uma oficina.",
+      "nao_confirmado": [
+        "Segundo o Exército da Ucrânia, o alvo era a fábrica de drones Altant-Aero; a BBC diz que não conseguiu verificar nem o relato ucraniano sobre o alvo nem o russo sobre os danos.",
+        "Segundo uma manchete na página aberta do TASS, o número de feridos em Taganrog subiu a 101; a BBC fala em 69 hospitalizados."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "outro",
+          "alvo_nome": "a Ucrânia",
+          "enquadramento": "No título: ataque ucraniano a cidade russa mata 14, dizem autoridades; o texto diz que é um dos mais letais da Ucrânia contra a Rússia desde o início da guerra e dá a explicação do Exército ucraniano sobre o alvo militar.",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "outro",
+          "alvo_nome": "a Ucrânia",
+          "enquadramento": "No título e no primeiro parágrafo: sobe para 14 o número de mortos no ataque que chama de inimigo, com nove desaparecidos; o texto lista prédios, comércios e carros atingidos e não fala em alvo militar.",
+          "omite": "Não traz a declaração do Exército da Ucrânia de que o alvo era a fábrica de drones Altant-Aero.",
+          "url": "https://tass.com/politics/2233205"
+        }
+      ],
+      "realmente": "A manchete dá os 14 mortos de Taganrog como fato fechado. O chão mostra que todos os números vêm de uma fonte só, o governador da região de Rostov, e que subiram ao longo do dia: uma manchete anterior do TASS falava em oito mortos e dia 11/12 de luto na cidade. A BBC diz que não conseguiu verificar nem o relato russo sobre os danos nem o ucraniano sobre o alvo. O que o chão mostra e não foi para a manchete: a Ucrânia afirma que visava a fábrica de drones Altant-Aero, e os danos listados pelas autoridades russas são em prédios residenciais, uma escola técnica e uma oficina. Quem levou o quê: a Ucrânia obteve o alcance, um ataque a uma cidade do sul da Rússia, e ainda não há confirmação de oficina destruída. A Rússia levou 14 mortos, 69 hospitalizados e nove desaparecidos. Ninguém cedeu nada: não houve trégua, negociação nem frente nova; por enquanto é ataque dentro da guerra em curso. Quem ficou fora da mesa foi quem mora em Taganrog, que aparece só como número de vítimas e dia de luto. Na assembleia, a BBC, do campo da ordem, abre com o balanço do governador e dá a justificativa da Ucrânia; o TASS, do campo da contestação, chama o ataque de inimigo e não menciona o alvo militar. É a coalizão de costume: cada campo fica com a parte que lhe convém e os dois contam os mesmos mortos. O que derruba esta leitura: se a Rússia interromper rota de grãos ou de fertilizante em resposta, deixa de ser ataque isolado e vira golpe no abastecimento.",
+      "na_pratica": [
+        "Rússia: 14 mortos, 69 hospitalizados e 9 desaparecidos em Taganrog após o ataque de 9/12, segundo o governador.",
+        "Ucrânia: disse que atingiu a fábrica de drones Altant-Aero; não há confirmação independente do dano."
+      ],
+      "no_brasil": "Guerra longe chega ao Brasil pelo petróleo, pelos grãos, pelo dólar e pelas rotas. Nenhuma página aberta fala em porto ou rota atingida: nada encareceu nem atrasou até 10/12. Se a Rússia fechar corredor de grãos, o trigo mexe primeiro.",
+      "placar": [
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "tropa",
+          "porque": "Rússia: ataque ucraniano a Taganrog, em 9/12, deixou 14 mortos, 69 hospitalizados e 9 desaparecidos, segundo o governador da região."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "A Rússia interromperá rota de grãos ou de fertilizante no Mar Negro em resposta até 31/12?",
+        "O balanço de mortos em Taganrog passará de 20 até 31/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Death toll from Ukrainian attack on Taganrog rises to 14",
+          "url": "https://tass.com/politics/2233205",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "meduza",
+          "titulo": "Death toll from Ukrainian strike on the southern Russian city of Taganrog rises to 14, with nine people still missing, Rostov Governor Yuri Slyusar says",
+          "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "ia",
+      "titulo": "Ataques com IA derrubam portais de seguro-desemprego em ao menos 7 estados",
+      "fato": "Em 10/12, a Fox News noticiou ataques com inteligência artificial contra o seguro-desemprego de ao menos 17 estados dos EUA; ao menos sete tiraram os portais do ar, segundo funcionário ouvido pela Associated Press. Na Austrália, o primeiro-ministro pediu resposta global após onda de invasões.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "os autores dos ataques, não identificados",
+        "enquadramento": "No título: o Fed, banco central dos EUA, alerta que ataques com IA são risco ao sistema financeiro enquanto estados tiram do ar sistemas de seguro-desemprego; nos posts, senadores cobram regras para laboratórios de IA.",
+        "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10"
+      },
+      "placar": [],
+      "sem_placar": "Nenhum partido da régua é parte; em Nova Jérsei, segundo a Fox News, o pedido do benefício por telefone seguia funcionando.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "fox_news",
+          "titulo": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
+          "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "tasnim",
+          "titulo": "Cyberattacks Hit Unemployment Systmes in 17 US States: Reports",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/10/3769477/cyberattacks-hit-unemployment-systmes-in-17-us-states-reports",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "geopolitica",
+      "titulo": "EUA e União Europeia pedem correção de falhas da Microsoft já exploradas",
+      "fato": "Em 10/12, a agência de cibersegurança dos EUA pediu correção imediata de falha crítica nos programas ASP.NET e .NET Framework, da Microsoft. No mesmo dia, o CERT-EU, centro da União Europeia, alertou para falhas críticas no IIS e no HTTP.sys, servidores da mesma empresa, corrigidas em 8/12.",
+      "ataque": {
+        "veiculo": "cisa",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "a Microsoft",
+        "enquadramento": "Relata: no título, falha crítica em ASP.NET e .NET Framework pede correção imediata; o órgão recomenda que organizações apliquem a correção.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+      },
+      "placar": [],
+      "sem_placar": "Alerta de agências: até 10/12, nenhuma fonte mostra serviço essencial parado por causa dessas falhas.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-09/r1",
+      "fontes": [
+        {
+          "veiculo": "cisa",
+          "titulo": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "cert_eu",
+          "titulo": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "sans_isc",
+          "titulo": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+          "url": "https://isc.sans.edu/diary/rss/33600",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Cisco alerta para falha em filtro de e-mail já explorada em ataques",
+      "fato": "Em 10/12, o CERT-EU, centro da União Europeia, alertou para falha crítica de injeção de código no Cisco Secure Email Gateway, filtro de e-mail da Cisco; segundo o aviso, a empresa divulgou comunicado de segurança em 9/12. Segundo o BleepingComputer, a Cisco pediu a correção aos clientes.",
+      "ataque": {
+        "veiculo": "cert_eu",
+        "lado": "centro_atlantico",
+        "alvo": "outro",
+        "alvo_nome": "a Cisco",
+        "enquadramento": "Relata: no título, falha crítica de injeção de código no filtro de e-mail da Cisco; o texto diz que a empresa publicou aviso de segurança em 9/12.",
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+      },
+      "placar": [],
+      "sem_placar": "Aviso de agência e de fabricante: até 10/12, nenhuma fonte mostra serviço essencial parado por causa da falha.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "cert_eu",
+          "titulo": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Zelensky diz que Rússia planeja 40 mil tropas em Kaliningrado",
+      "fato": "Em 10/12, o presidente da Ucrânia, Volodymyr Zelensky, disse, citando fontes de inteligência, que a Rússia planeja formar um exército de mais de 40 mil tropas em Kaliningrado, enclave russo. Uma manchete da agência TASS diz que Putin ordenou reforçar o componente militar da região.",
+      "ataque": {
+        "veiculo": "lemonde",
+        "lado": "ordem_global",
+        "alvo": "russia",
+        "enquadramento": "No título: Zelensky diz que a Rússia planeja estacionar 40 mil tropas no enclave de Kaliningrado; o resumo diz que ele citou fontes de inteligência.",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/10/zelensky-says-russia-plans-to-station-40-000-troops-in-kaliningrad-exclave_6800521_4.html"
+      },
+      "placar": [],
+      "sem_placar": "Nada mudou na prática até 10/12: é a afirmação de uma parte em guerra e uma ordem anunciada; não há tropa deslocada confirmada.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "lemonde",
+          "titulo": "Zelensky says Russia plans to station 40,000 troops in Kaliningrad exclave",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/10/zelensky-says-russia-plans-to-station-40-000-troops-in-kaliningrad-exclave_6800521_4.html",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "kyiv_independent",
+          "titulo": "Russia plans to form new army of over 40,000 troops in Kaliningrad, Zelensky says",
+          "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "Zelenskyy says Russia plans to deploy 40,000 troops in Kaliningrad exclave",
+          "url": "https://www.aa.com.tr/en/world/zelenskyy-says-russia-plans-to-deploy-40-000-troops-in-kaliningrad-exclave/4154957",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "geopolitica",
+      "titulo": "Senado aprova o ajuste fiscal de Lula; textos seguem para a Câmara",
+      "fato": "Em 10/12, o Senado aprovou em dois turnos a proposta de emenda à Constituição (PEC) do ajuste fiscal, por 68 a 7 e 66 a 8, e, por 47 a 25, o projeto que sobe o imposto dos bancos de 20% para 25% e cria imposto de renda de 5% sobre títulos isentos de imóveis e do agro. Ambos seguem para a Câmara.",
+      "ataque": {
+        "veiculo": "gazeta_do_povo",
+        "lado": "soberanistas",
+        "alvo": "lula",
+        "enquadramento": "No título, sobre o projeto de impostos: o Senado aprova o pacote de Lula que aumenta impostos sobre bancos, grandes empresas de tecnologia e investimentos; o texto detalha as alíquotas.",
+        "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-pacote-lula-aumenta-impostos/"
+      },
+      "placar": [
+        {
+          "partido": "ordem_global",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "voto",
+          "porque": "Lula: o Senado aprovou em 10/12, em dois turnos, a PEC do ajuste fiscal de seu governo, por 68 votos a 7 e 66 a 8, e o projeto de impostos do pacote, por 47 a 25."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "cambio"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "agencia_brasil",
+          "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Senado aprova PEC do ajuste fiscal: como votaram os senadores nos dois turnos",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-como-votaram-os-senadores.ghtml",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Senado aprova pacote de Lula que aumenta impostos sobre bancos, big techs e investimentos",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-pacote-lula-aumenta-impostos/",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "geopolitica",
+      "titulo": "EUA confirmam visita do diretor do FBI à Rússia",
+      "fato": "Em 10/12, o procurador-geral dos EUA, Todd Blanche, confirmou que o diretor do FBI, Kash Patel, esteve na Rússia, depois de reportagens de 9/12 sobre visita não anunciada a Moscou. Uma manchete do TASS diz que Patel tratou de cibersegurança e antiterrorismo no país.",
+      "ataque": {
+        "veiculo": "bbc",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título: o diretor do FBI fez visita não anunciada à Rússia, e os EUA confirmam; o resumo diz que Blanche confirmou depois de rumores por causa de um avião americano em Moscou.",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+      },
+      "placar": [],
+      "sem_placar": "Nada mudou na prática até 10/12: foi reunião confirmada; nenhum acordo aparece nas fontes.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-09/r7",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "FBI director Kash Patel made unannounced Russia visit, US confirms",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "moscow_times",
+          "titulo": "FBI Director Patel Traveled to Russia for Talks With Russian Officials, Blanche Confirms",
+          "url": "https://www.themoscowtimes.com/2026/12/09/fbi-director-patel-traveled-to-russia-for-talks-with-russian-officials-blanche-a812493",
+          "publicado_em": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "geopolitica",
+      "titulo": "Falhas em sistemas de fronteira expõem passaportes de líderes mundiais",
+      "fato": "Em 10/12, a Wired noticiou que falhas em sistemas de controle de fronteira de seis países expuseram dados de passaporte e de viagem de milhões de pessoas, entre elas líderes de governo e altos executivos. O resumo fala em milhões de viajantes, entre eles funcionários públicos e altos executivos.",
+      "ataque": {
+        "veiculo": "wired",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "os sistemas de fronteira de seis países",
+        "enquadramento": "No título: dados de passaporte de líderes mundiais e de altos executivos ficaram expostos por falhas em sistemas de fronteira de seis países; o resumo fala em milhões de viajantes.",
+        "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+      },
+      "placar": [],
+      "sem_placar": "Vazamento relatado por um veículo: até 10/12, nenhuma fonte mostra governo dos seis países confirmando o caso.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "wired",
+          "titulo": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "Coreia do Sul afasta o presidente do Supremo Tribunal pela 1ª vez",
+      "fato": "Em 10/12, o New York Times noticiou que o presidente do Supremo Tribunal da Coreia do Sul foi afastado por impeachment, a primeira vez que isso acontece no país; segundo o jornal, a Corte Constitucional tem a palavra final.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "o presidente do Supremo Tribunal da Coreia do Sul",
+        "enquadramento": "No título: pela primeira vez, o presidente do Supremo Tribunal da Coreia do Sul é afastado por impeachment; o resumo liga o caso à polarização política do país.",
+        "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html"
+      },
+      "placar": [],
+      "sem_placar": "Nenhum partido da régua é parte: mudou a composição da corte de um país, sem efeito medido em outro player.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+          "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "Rubio confirma ida à cúpula do G20 em Miami",
+      "fato": "Em 10/12, o Departamento de Estado dos EUA anunciou que o secretário Marco Rubio vai à cúpula do G20, grupo das 20 maiores economias, em Miami. Segundo o South China Morning Post, o Brasil pode se recusar a endossar a declaração final e se alinhar à China e ao Canadá em tarifas.",
+      "ataque": {
+        "veiculo": "departamento_estado",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "Relata: nota oficial de 10/12 diz que o secretário de Estado vai à cúpula dos líderes do G20 em Miami.",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-to-attend-the-g20-leaders-summit-in-miami/"
+      },
+      "placar": [],
+      "sem_placar": "Nada mudou na prática até 10/12: é participação anunciada em cúpula e intenção atribuída à imprensa; nenhuma tarifa nova foi anunciada.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "departamento_estado",
+          "titulo": "Secretary Rubio to Attend the G20 Leaders’ Summit in Miami",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-to-attend-the-g20-leaders-summit-in-miami/",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs",
+          "url": "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "Trump says he will meet Erdogan on sidelines of G20 summit in Miami",
+          "url": "https://www.aa.com.tr/en/economy/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami/4154769",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "ia",
+      "titulo": "Chefe da Anthropic, Dario Amodei, é a Pessoa do Ano da revista Time",
+      "fato": "Em 10/12, a revista Time escolheu Dario Amodei, presidente-executivo da Anthropic, como Pessoa do Ano de 2026, segundo G1, NDTV e Breitbart. Segundo a Fox News, a empresa pausou por seis semanas seu próximo treino principal de modelo e deslocou mais de 100 funcionários para segurança.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "Promove: no título, o criador do modelo de inteligência artificial Claude é eleito a Pessoa do Ano pela revista Time.",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Prêmio de revista: nada mudou na prática até 10/12 por causa da escolha.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "Anthropic CEO Dario Amodei Named TIME's 2026 Person Of The Year",
+          "url": "https://www.ndtv.com/world-news/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year-12445604",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Time Magazine Names Anthropic CEO Dario Amodei as 2026 Person of the Year",
+          "url": "https://www.breitbart.com/tech/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-as-2026-person-of-the-year/",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
+          "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "ia",
+      "titulo": "Nscale paralisa centro de dados destinado à Anthropic nos EUA",
+      "fato": "Em 10/12, Bloomberg, The Information e TechCrunch noticiaram que a Nscale, empresa que aluga computação para inteligência artificial, paralisou as obras de um centro de dados na Virgínia Ocidental que a Anthropic planeja usar. Segundo o TechCrunch, a paralisação vem do aperto de gastos da Nvidia.",
+      "ataque": {
+        "veiculo": "bloomberg",
+        "lado": "centrao",
+        "alvo": "outro",
+        "alvo_nome": "a Nscale",
+        "enquadramento": "No título: a Nscale paralisa o centro de dados da Anthropic em meio a crise de caixa.",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+      },
+      "placar": [],
+      "sem_placar": "Nada mudou para os partidos até 10/12: é a obra parada de um fornecedor; a Anthropic não aparece se manifestando nas fontes.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Nscale Pauses Anthropic Data Center Amid Cash Crunch",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-anthropic-data-center-amid-cash-crunch-video",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "the_information",
+          "titulo": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic",
+          "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "categoria": "ia",
+      "titulo": "OpenAI divulga quanto de água e energia o ChatGPT gasta por consulta",
+      "fato": "Em 10/12, a OpenAI divulgou pela primeira vez o consumo por consulta ao ChatGPT: uma consulta mediana usa 0,33 watt-hora de eletricidade e 0,002 mililitro de água no centro de dados, segundo a Fox News. Segundo o G1, o dado sai enquanto Europa e EUA buscam regulação comum para o ChatGPT.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: pergunta quanto água e energia o ChatGPT gasta; o resumo diz que a OpenAI divulgou os dados sobre o impacto ambiental.",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Relatório da própria empresa: cobre pouco mais de um quarto da capacidade, segundo a Fox News; nada mudou em regra ou preço.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
+          "publicado_em": "2026-12-10"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
+          "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "ordem_global",
+      "saldo": 2,
+      "narrativa": 0,
+      "frase": "O Senado aprovou o ajuste fiscal de Lula: a PEC em dois turnos e o projeto que aumenta impostos de bancos, de grandes empresas de tecnologia e de aplicações."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": -2,
+      "narrativa": 0,
+      "frase": "A Nvidia cortou o salário de Jensen Huang para 1 dólar, e ele admitiu ao Congresso que chips da empresa chegaram à China."
+    },
+    {
+      "partido": "eixo_revisionista",
+      "saldo": -2,
+      "narrativa": 0,
+      "frase": "A Rússia levou em Taganrog um dos ataques mais letais da Ucrânia em seu território: 14 mortos, segundo o governador."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 28,
+    "feeds_ok": 116,
+    "feeds_falhos": 19,
+    "paginas_lidas": 11,
+    "buscas": 6,
+    "minutos": 21,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "israel",
+        "nome": "Israel",
+        "motivo": "Parlamento empossou Eisenkot em 10/12, no lugar de Netanyahu; principal p1; sem ficha na régua."
+      },
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Ataque a Taganrog deixou 14 mortos, segundo a Rússia; principal p3; nenhuma posição de tema achada; sem ficha na régua."
+      },
+      {
+        "id": "australia",
+        "nome": "Austrália",
+        "motivo": "Onda de invasões com IA atingiu varejo, banco e governo, segundo a Fox News; radar r1; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "CNBC (cnbc.com)",
+      "Investing.com Brasil (br.investing.com)",
+      "UOL Notícias (noticias.uol.com.br)",
+      "Brisbane Times (brisbanetimes.com.au)"
+    ],
+    "limites": "O Guardian devolveu 403, e Newsmax e Santa Maria Times não responderam: Israel ficou sem página aberta do campo da ordem (Guardian só no título da mesa) e o caso dos 17 estados saiu só pela Fox News; a BBC saiu antes do depoimento de Huang. Ficaram de fora por falta de vaga: vazamento do FBI, Canadá, Gemini Transcribe, Claude Duet e supervisão de IA. Sem boa notícia: o Brent caiu 5,9% em 7 dias, mas nenhum veículo do mapa noticiou a queda. A coleta marcou 1 suspeita sem apontar a manchete."
+  }
+}
