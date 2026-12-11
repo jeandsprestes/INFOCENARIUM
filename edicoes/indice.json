@@ -1,7 +1,49 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T21:30:43Z",
+  "atualizado_em": "2026-12-11T21:28:56Z",
   "edicoes": [
+    {
+      "data": "2026-12-11",
+      "arquivo": "edicoes/2026-12-11.json",
+      "texto": "edicoes/2026-12-11.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "ordem_global": 3,
+        "bancada_talento": -2
+      },
+      "eixos": {
+        "ia_depois": {
+          "azul": 0,
+          "vermelho": 1
+        }
+      },
+      "indicadores": {
+        "brent": 90.18,
+        "wti": 81.91,
+        "gas_natural": 3.97,
+        "trigo": 208.2,
+        "milho": 175.8,
+        "soja": 467.4,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.7407,
+        "ouro": 3744.3,
+        "vix": 26.23
+      },
+      "resumo": "Congresso promulga PEC do ajuste fiscal com corte de R$ 70 bilhões; ataques russos matam 25 em Zaporizhzhia enquanto Putin propõe tréguas a Trump; passaportes vazam em seis países; Microsoft corrige falha crítica no IIS",
+      "gerada_em": "2026-12-11T21:28:56Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-10",
       "arquivo": "edicoes/2026-12-10.json",

@@ -1,0 +1,1039 @@
+{
+  "versao": 1,
+  "data": "2026-12-11",
+  "gerada_em": "2026-12-11T21:28:56Z",
+  "estado": "completa",
+  "resumo": "Congresso promulga PEC do ajuste fiscal com corte de R$ 70 bilhões; ataques russos matam 25 em Zaporizhzhia enquanto Putin propõe tréguas a Trump; passaportes vazam em seis países; Microsoft corrige falha crítica no IIS",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 11/12, Maryland decretou estado de emergência após ataques com inteligência artificial a portais estaduais nos Estados Unidos, agências americana e europeia alertaram para falha explorada em servidores da Microsoft, seis países tiveram sistemas de imigração expostos e a Guarda Revolucionária do Irã relatou dois petroleiros atingidos por minas no Estreito de Ormuz.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "r6",
+            "texto": "Em 11/12, a Marinha da Guarda Revolucionária do Irã afirmou que dois petroleiros pegaram fogo após atingir minas no Estreito de Ormuz, sem confirmação independente."
+          }
+        ],
+        "leitura": "Em 11/12, o Irã relatou dois petroleiros atingidos por minas em Ormuz, mas o petróleo Brent ficou em 90,18 dólares em 10/12 (-3,0% em sete dias). Petróleo caro encarece diesel e gasolina importados; o repasse depende da Petrobras e eleva frete e comida.",
+        "vigiar": "Confirmação independente de ataque que pare navio-tanque ou terminal em Ormuz, ou alta do Brent de 5% ou mais em sete dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 11/12, trigo (-3,9%), milho (-4,0%) e soja (+0,8%) seguiram sem alta forte em sete dias nem restrição nova de exportação; a fome no Sudão do Sul é crise local. Alta lá fora encarece pão, safra, ração, carne e óleo no Brasil.",
+        "vigiar": "Restrição nova à exportação de grãos ou fertilizantes por grande produtor, ou alta de 5% ou mais em sete dias em trigo, milho ou soja."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "descendo",
+        "desde": "2026-12-11",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 11/12, o dólar ficou em R$ 5,74 (+0,8% em sete dias), sem nova pressão cambial após a promulgação da emenda do ajuste fiscal no Brasil; faltou o dado do índice do dólar lá fora. Dólar mais caro encarece o que o Brasil importa, como combustível, trigo, fertilizante, remédio e eletrônico.",
+        "vigiar": "Alta do dólar em reais de 1,5% no dia ou 3% em sete dias, decisão inesperada de juros no Brasil ou nos Estados Unidos, ou tarifa contra o Brasil."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-10",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 11/12, o depoimento da Nvidia nos Estados Unidos e o acordo do Canadá com a Stellantis não criaram nova trava comercial nem pararam portos; faltou o indicador de frete marítimo. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante no Brasil e encarece o frete.",
+        "vigiar": "Novo controle de exportação sobre chips ou terras raras, greve em grande porto ou desvio confirmado de rota marítima."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-08",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 10/12, a Ucrânia disse que a Rússia planeja 40 mil tropas em Kaliningrado e o TASS noticiou ordem de Putin para reforçar a região. Em 11/12, ataques russos mataram 25 em Zaporizhzhia enquanto Putin e Trump falaram em tréguas. Guerra longe chega ao Brasil por petróleo, grãos, dólar e rotas.",
+        "vigiar": "Rejeição das tréguas propostas na Ucrânia, abertura de frente nova em guerra em curso ou deslocamento confirmado de tropas para fronteira."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r3",
+            "texto": "Em 11/12, Maryland decretou estado de emergência após ataques atribuídos a ferramentas de inteligência artificial tirarem do ar sistemas de seguro-desemprego nos Estados Unidos."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r5",
+            "texto": "Em 11/12, a agência de cibersegurança dos Estados Unidos atualizou alerta sobre falha crítica já explorada em servidores da Microsoft, com aviso também da União Europeia."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "p3",
+            "texto": "Em 11/12, o Reino Unido abriu investigação após exposição de passaportes em sistemas de imigração de seis países, com invasão confirmada pela Nigéria."
+          }
+        ],
+        "leitura": "Em 11/12, Maryland decretou emergência por ataques com inteligência artificial (IA), agências alertaram para falha na Microsoft e seis países tiveram vistos expostos. Ataque ou pane em banco, nuvem ou governo para serviços cotidianos no Brasil, e golpe com IA chega pelo celular.",
+        "vigiar": "Paralisação por horas de banco, pagamento, hospital ou rede elétrica confirmada por autoridade, ou vazamento oficial confirmado de dados de milhões de pessoas."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 90.18,
+      "unidade": "US$ por barril",
+      "variacao_pct": 0.5,
+      "variacao_7d_pct": -3.0,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 81.91,
+      "unidade": "US$ por barril",
+      "variacao_pct": -0.1,
+      "variacao_7d_pct": -2.9,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.97,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": 8.9,
+      "variacao_7d_pct": 8.6,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 208.2,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.2,
+      "variacao_7d_pct": -3.9,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 175.8,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -2.0,
+      "variacao_7d_pct": -4.0,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 467.4,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.2,
+      "variacao_7d_pct": 0.8,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.7407,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.1,
+      "variacao_7d_pct": 0.8,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3744.3,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": 0.0,
+      "variacao_7d_pct": -1.0,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 26.23,
+      "unidade": "pontos",
+      "variacao_pct": 26.5,
+      "variacao_7d_pct": 42.1,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Congresso promulga PEC do ajuste fiscal com corte de R$ 70 bilhões e volta de doações empresariais",
+      "fato": "Em 11/12, a Câmara aprovou em segundo turno (362 a 121 e 2 abstenções) e o Congresso promulgou a Proposta de Emenda à Constituição (PEC) do ajuste fiscal do governo Lula. Tramitada em quatro dias, a emenda reduz a economia anual de R$ 78,4 bilhões para R$ 70 bilhões, limita gastos reais a 1,8% quando a dívida subir, reduz o corte em emendas parlamentares de 30% para 10%, preserva repasses a estados e municípios e libera doações empresariais a campanhas sem teto.",
+      "nao_confirmado": [
+        "Segundo o ministro do Planejamento e Orçamento, Bruno Moretti, citado por G1 e CNN Brasil, o conjunto da PEC com o projeto de lei que eleva impostos sobre grandes empresas de tecnologia e bancos poderá alcançar R$ 92 bilhões em 2027."
+      ],
+      "ataques": [
+        {
+          "veiculo": "g1_globo",
+          "lado": "ordem_global",
+          "alvo": "outro",
+          "alvo_nome": "Congresso Nacional",
+          "enquadramento": "Veículo ligado a Lula, que é parte: chama a emenda de 'desidratada' no título, destaca que parlamentares reduziram os cortes propostos pelo governo e ressalta a votação de cinco minutos que liberou doações empresariais sem limite.",
+          "omite": "Não traz o placar exato do segundo turno na Câmara (362 a 121 e 2 abstenções) nem que a tramitação completa nas duas Casas levou quatro dias.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "Relata a aprovação na Câmara por 362 a 121 sem criticar diretamente o governo no título, frisando a retomada do financiamento empresarial sem limite e a retirada da trava a repasses municipais após críticas de prefeitos e governadores.",
+          "omite": "Não traz a promulgação concluída horas depois, a queda da economia estimada de R$ 78,4 bilhões para R$ 70 bilhões nem o anúncio de recurso ao Supremo Tribunal Federal pelo PSOL.",
+          "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/"
+        }
+      ],
+      "realmente": "As manchetes dividem-se entre tratar a votação de 11/12 como vitória rápida do governo em quatro dias ou texto desidratado pelo Parlamento, mas o chão mostra uma troca clara de moeda política. O governo Luiz Inácio Lula da Silva abriu mão de R$ 8,4 bilhões na economia prevista da emenda, baixou o corte nas emendas parlamentares de 30% para 10% (reduzindo esse item de R$ 17,2 bilhões para R$ 5,7 bilhões) e recuou na trava aos repasses para estados e municípios. Em troca, pôs na Constituição o limite real de 1,8% ao ano nas despesas de todos os Poderes quando a dívida pública subir sobre o Produto Interno Bruto (PIB), além de proibir até 2030 novas leis criando despesas obrigatórias. A cúpula do Congresso, com Davi Alcolumbre no Senado e Hugo Motta na Câmara, levou a volta sem teto do financiamento empresarial de campanhas, vencendo a orientação conjunta de bancadas normalmente opostas como PT, PSOL, PCdoB e PL. Na assembleia do INFOCENARIUM, o Partido da Ordem Global assegura uma regra constitucional difícil de desfazer, enquanto o trecho eleitoral fica sob risco de contestação judicial no Supremo Tribunal Federal (STF). O que derruba esta leitura de estabilidade fiscal é o STF suspender a promulgação ou o financiamento empresarial, ou o dólar disparar por descrédito no corte efetivo.",
+      "na_pratica": [
+        "A emenda constitucional entrou em vigor em 11/12 com trava de crescimento real de despesas a 1,8% ao ano para todos os Poderes quando a dívida bruta subir em relação ao PIB.",
+        "O corte previsto nas emendas parlamentares caiu de 30% para 10%, e os repasses excedentes aos fundos de estados, municípios e educação básica ficaram fora do bloqueio.",
+        "O financiamento privado de campanhas por empresas voltou a ser permitido sem teto na Constituição, com promessa do PSOL de contestar a votação no STF."
+      ],
+      "no_brasil": "O ajuste constitucional menor que o original pesa na confiança fiscal e nos juros futuros; se o risco subir e o dólar encarecer, sobem os preços de combustível, trigo, fertilizante, remédio e eletrônicos importados.",
+      "placar": [
+        {
+          "partido": "ordem_global",
+          "efeito": "ganha",
+          "forca": 3,
+          "evidencia": "lei",
+          "porque": "Lula: promulgou em quatro dias a emenda constitucional do ajuste fiscal com trava real de 1,8% e economia estimada de R$ 70 bilhões, apesar das concessões feitas ao Congresso."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "cambio"
+      ],
+      "vigiar": [
+        "O Supremo Tribunal Federal suspenderá a promulgação da PEC do ajuste fiscal ou o trecho sobre financiamento empresarial até 10/01?",
+        "A Câmara dos Deputados aprovará destaques remanescentes na sessão de 14/12 que alterem o texto fiscal até 20/12?",
+        "O dólar em reais subirá 3% ou mais em sete dias após a promulgação do ajuste fiscal até 31/12?"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-10/r5",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno e texto segue à promulgação",
+          "url": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "cnn_brasil",
+          "titulo": "Congresso promulga PEC do ajuste fiscal proposta pelo governo Lula",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "geopolitica",
+      "titulo": "Ataques russos a ônibus em Zaporizhzhia matam 25 no dia em que Putin propõe tréguas a Trump",
+      "fato": "Em 11/12, dois ataques russos a ônibus em Zaporizhzhia, na Ucrânia, mataram 25 pessoas e feriram ao menos 18, segundo autoridades locais; um carro-bomba em Kiev matou quatro pessoas, incluindo três oficiais militares. Horas depois, em telefonema com Donald Trump, Vladimir Putin propôs duas tréguas (31/12 a 02/01 e 06/01 a 08/01) e troca de prisioneiros em 15 e 16/12. Trump apoiou e ligou para Volodymyr Zelensky, sem resposta pública de Kiev até o fechamento.",
+      "nao_confirmado": [
+        "Segundo o Ministério da Defesa da Rússia, citado pela BBC, forças russas visavam 'posições inimigas' em Zaporizhzhia, sem comentar os ônibus atingidos.",
+        "Segundo Donald Trump, na rede Truth Social, os Estados Unidos pediram incluir de 24/12 a 26/12 na pausa e a troca envolveria 1.702 prisioneiros de cada lado; a Ucrânia não confirmou adesão."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "russia",
+          "enquadramento": "Destaca no título a fala de Zelensky chamando o ataque de 'insano' e contrapõe os 25 mortos nos ônibus à conversa sobre cessar-fogo de Natal, citando análise de que pausas curtas dificilmente geram paz duradoura.",
+          "url": "https://www.bbc.com/news/live/cr5y1xe2q6vwt"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "nenhum",
+          "enquadramento": "Agência do Estado russo, que é parte: promove a iniciativa diplomática de Putin, destacando que Trump apoiou 'imediatamente' as duas tréguas de fim de ano e a troca de prisioneiros marcada para 15 e 16/12.",
+          "omite": "Omite os dois ataques russos contra ônibus civis em Zaporizhzhia que deixaram 25 mortos no mesmo dia.",
+          "url": "https://tass.com/world/2233949"
+        },
+        {
+          "veiculo": "guardian",
+          "lado": "ordem_global",
+          "alvo": "russia",
+          "enquadramento": "No título: destaca os 25 mortos nos ataques russos a ônibus em Zaporizhzhia, a morte de um general ucraniano em Kiev e a classificação do ataque por Zelensky como selvagem.",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        }
+      ],
+      "realmente": "As manchetes alternam entre o anúncio de cessar-fogo de festas por Donald Trump e a chacina em dois ônibus civis em Zaporizhzhia, mas o chão mostra que nenhuma arma calou e a linha de frente pouco se moveu em 2026. Enquanto a agência estatal russa destaca o apoio imediato do presidente americano às pausas de Ano Novo e do Natal ortodoxo russo em 7 de janeiro, o calendário proposto ignora o Natal oficial ucraniano de 25 de dezembro e chega no dia em que a Organização das Nações Unidas (ONU) registra o ano mais letal para civis na Ucrânia desde 2022, com mais de 3 mil mortos. Em termos medidos, por enquanto é foto: a Rússia não suspendeu bombardeios nem cedeu território, os Estados Unidos não assinaram acordo vinculante e a Ucrânia ficou fora da conversa entre Moscou e Washington até receber o telefonema posterior de Trump. Mesmo a troca anunciada para 15 e 16/12 depende de confirmação pública de Kiev. Na assembleia do INFOCENARIUM, Eixo Revisionista e Soberanistas convergem na condução bilateral da agenda de trégua por fora das instituições europeias, enquanto Partido da Ordem Global e Centro Atlântico permanecem alinhados a Kiev na denúncia dos ataques a civis e na desconfiança de pausas curtas. É a mesma divisão observada ao longo do ano. O que derruba esta leitura de que a trégua é apenas gestual é a Ucrânia aceitar formalmente as pausas e a troca de prisioneiros ocorrer nas datas anunciadas sem novos ataques.",
+      "na_pratica": [
+        "Dois ataques russos a ônibus em Zaporizhzhia mataram 25 pessoas e feriram ao menos 18 em 11/12; um carro-bomba em Kiev matou quatro pessoas, incluindo três oficiais militares ucranianos.",
+        "Nenhuma trégua entrou em vigor em 11/12: as pausas propostas por Putin para 31/12 a 02/01 e 06/01 a 08/01 e a troca de prisioneiros de 15 e 16/12 dependem de aceitação da Ucrânia."
+      ],
+      "no_brasil": "A continuidade de ataques na Ucrânia sem cessar-fogo efetivo mantém o risco de novas travas nas rotas de grãos e fertilizantes do Mar Negro, o que pressionaria o custo do pão, do frete e da safra agrícola no Brasil.",
+      "placar": [],
+      "sem_placar": "Os bombardeios não alteraram a linha de frente e as tréguas propostas por Putin e apoiadas por Trump ainda não foram aceitas pela Ucrânia nem assinadas.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "A Ucrânia confirmará adesão à troca de prisioneiros em 15 e 16/12 e às tréguas propostas até 17/12?",
+        "Haverá violação registrada por observadores ou governos durante a janela de 31/12 a 02/01 até 03/01?",
+        "A Rússia interromperá rotas marítimas de grãos no Mar Negro em resposta a ataques ucranianos até 10/01?"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+          "url": "https://www.bbc.com/news/live/cr5y1xe2q6vwt",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Trump calls Zelensky after his phone conversation with Putin",
+          "url": "https://tass.com/world/2233949",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "ukrinform",
+          "titulo": "Russian forces strike bus in Zaporizhzhia, killing 20, injuring 11",
+          "url": "https://www.ukrinform.net/rubric-ato/4194317-russian-forces-strike-bus-in-zaporizhzhia-killing-20-injuring-11.html",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "guardian",
+          "titulo": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Falhas em sistemas de imigração de seis países expõem passaportes de líderes mundiais e viajantes",
+      "fato": "Em 11/12, o Reino Unido abriu investigação após um pesquisador americano publicar imagens tarjadas de passaportes e vistos obtidos por falhas de interface de programação (API) nos sistemas de imigração de Nigéria, Etiópia, Gana, Zâmbia, Fiji e Sri Lanka. A Nigéria confirmou invasão de 2025; entre os citados constam Boris Johnson, Tony Blair, Emmanuel Macron, Narendra Modi, Bill Gates e Sam Altman (OpenAI), que trocou o passaporte. Segundo o autor, todas as brechas foram corrigidas.",
+      "nao_confirmado": [
+        "Segundo o pesquisador, a brecha na Nigéria deu acesso a 830 mil passaportes e mais de 400 mil pedidos de visto e, no total dos seis países, a dados de milhões de pessoas; a BBC não verificou os números de forma independente.",
+        "Segundo o Departamento de Estado dos Estados Unidos (EUA) e o serviço de imigração do Sri Lanka, seus bancos de passaportes não foram comprometidos."
+      ],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Adota tom cauteloso no título ('parecem ter sido expostos'), registra o aviso do premiê britânico Andy Burnham sobre segurança nacional e frisa que a invasão ocorreu fora do Reino Unido e que cidadãos não precisam trocar passaportes.",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "outro",
+          "alvo_nome": "Sistemas de imigração dos seis países",
+          "enquadramento": "Chama o pesquisador de 'hacker' que despejou dados de 'milhões' no título, agrupa celebridades e políticos democratas americanos e enfatiza a vulnerabilidade de fronteiras internacionais.",
+          "omite": "Omite a abertura de investigação pelo Ministério do Interior britânico, a declaração do premiê Andy Burnham e o comunicado dos EUA de que seus sistemas de passaporte não foram afetados.",
+          "url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems"
+        }
+      ],
+      "realmente": "As manchetes focam celebridades e políticos famosos como se um ataque tivesse derrubado fronteiras ocidentais, mas o chão mostra outro problema: sistemas de visto em seis países fora do centro ocidental repetiam falhas básicas conhecidas há décadas e guardavam cópias de passaportes de quem viajou para lá. Os bancos dos Estados Unidos e do Reino Unido não foram invadidos; a exposição ocorreu nas pontas externas onde viajantes e autoridades entregam documentos. Na prática, ninguém obteve vantagem comercial ou diplomática medida até 11/12: a Nigéria confirmou a invasão de 2025 e anunciou software novo, Gana disse ter trocado a plataforma e o pesquisador declarou todas as brechas fechadas, com números ocultados nas imagens publicadas. O ponto pouco destacado nas manchetes é o alerta do autor de que levou meses manualmente, mas modelos atuais de inteligência artificial achariam falhas iguais em menos de um dia. Na assembleia do INFOCENARIUM, nenhum partido moveu peça contra outro: Centro Atlântico e Partido da Ordem Global tratam o caso como risco técnico contido fora de suas redes, enquanto Soberanistas acentuam fragilidades no controle fronteiriço. O que derruba esta leitura de incidente contido é uma autoridade confirmar uso criminoso dos passaportes expostos ou vazamento ativo em milhões de registros sem correção.",
+      "na_pratica": [
+        "O Ministério do Interior do Reino Unido abriu revisão sobre o acesso a dados de cidadãos britânicos em bancos de imigração no exterior, sem mandar trocar passaportes.",
+        "A Nigéria confirmou invasão ocorrida em 2025 e afirmou ter instalado novo software de segurança; o chefe da OpenAI, Sam Altman, trocou seu passaporte segundo a empresa.",
+        "Segundo o pesquisador e autoridades de Nigéria e Gana, as falhas de interface que permitiram o acesso já foram corrigidas."
+      ],
+      "no_brasil": "Não há brasileiros nem sistemas do Brasil citados nas falhas confirmadas até 11/12, mas a exposição de cópias de passaporte em portais de visto estrangeiros eleva o risco de golpes direcionados contra quem viajou a esses destinos.",
+      "placar": [],
+      "sem_placar": "As falhas atingiram sistemas de imigração de seis países fora da régua e já estariam corrigidas; até 11/12 não houve multa, sanção nem mudança de poder.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "vigiar": [
+        "Alguma autoridade governamental confirmará fraude real com os passaportes expostos ou vazamento ainda aberto de milhões de registros até 10/01?",
+        "O Reino Unido anunciará novas regras de proteção a dados de passaportes britânicos em viagens oficiais após a revisão do Ministério do Interior até 10/01?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-10/r7",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Hacker dumps passport info of millions of people, including Bill Gates, Prince Harry, Angelina Jolie",
+          "url": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "g1_globo",
+          "titulo": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Angelina Jolie, Bill Gates, Prince Harry, Sam Altman Among Millions Whose Passport info was Dumped by Hacker",
+          "url": "https://www.breitbart.com/entertainment/2026/12/11/angelina-jolie-bill-gates-prince-harry-sam-altman-among-millions-whose-passport-info-was-dumped-by-hacker/",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "ia",
+      "titulo": "OpenAI lança modelo GPT-6.3 Astra com vídeo e áudio nativos e modo persistente de mais de um dia",
+      "fato": "Em 11/12, menos de um mês após recepção fria à atualização anterior, a OpenAI começou a liberar o GPT-6.3 Astra, seu novo modelo principal de inteligência artificial (IA), com processamento direto de áudio e vídeo e um modo persistente capaz de trabalhar mais de um dia em um único problema.",
+      "ataque": {
+        "veiculo": "ndtv",
+        "lado": "independentes",
+        "alvo": "altman",
+        "enquadramento": "No título: contrapõe o lançamento do GPT-6.3 Astra aos pedidos crescentes para desacelerar a corrida da inteligência artificial, destacando o modo de operação contínua por mais de um dia.",
+        "url": "https://www.ndtv.com/world-news/openai-launches-new-model-gpt-6-3-astra-amid-growing-calls-to-slow-ai-race-12452350"
+      },
+      "eixo": {
+        "tema": "ia_depois",
+        "sentido": "vermelho",
+        "porque": "A OpenAI liberou novo modelo principal com modo autônomo contínuo de mais de um dia menos de um mês após o lançamento anterior."
+      },
+      "placar": [],
+      "sem_placar": "Lançamento comercial sem dado de receita ou contrato assinado; efeito competitivo depende da adoção após as críticas à versão anterior.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "bloomberg",
+          "titulo": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "the_verge",
+          "titulo": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "Amid AI Slowdown Calls, OpenAI Launches New GPT-6.3 Astra",
+          "url": "https://www.ndtv.com/world-news/openai-launches-new-model-gpt-6-3-astra-amid-growing-calls-to-slow-ai-race-12452350",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "ia",
+      "titulo": "Depoimento fechado de Jensen Huang na Câmara dos EUA irrita deputados dos dois partidos",
+      "fato": "Em 10/12, Jensen Huang (Nvidia) depôs a portas fechadas na Câmara dos Estados Unidos (EUA), pediu desculpas por aparelhos deixados sem vigilância na China e prometeu reter a propriedade de sistemas de inteligência artificial no exterior. Em 11/12, deputados criticaram as respostas e a ação caiu.",
+      "ataque": {
+        "veiculo": "breitbart",
+        "lado": "soberanistas",
+        "alvo": "huang_nvidia",
+        "enquadramento": "No título: destaca que parlamentares de ambos os partidos nos EUA atacaram duramente o chefe da Nvidia após a audiência fechada na Comissão de Inteligência da Câmara.",
+        "url": "https://www.breitbart.com/tech/2026/12/11/both-sides-of-the-aisle-blast-nvidia-boss-jensen-huang-after-house-intelligence-committee-hearing/"
+      },
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "preco",
+          "porque": "Jensen Huang (Nvidia): ações caíram em 11/12 abaixo da mínima de novembro após críticas bipartidárias ao depoimento fechado sobre desvio de chips para a China."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-10/p2",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Both Sides of the Aisle Blast Nvidia Boss Jensen Huang After House Intelligence Committee Hearing",
+          "url": "https://www.breitbart.com/tech/2026/12/11/both-sides-of-the-aisle-blast-nvidia-boss-jensen-huang-after-house-intelligence-committee-hearing/",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+          "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "ia",
+      "titulo": "Maryland decreta estado de emergência após ataques com IA derrubarem portais de seguro-desemprego nos EUA",
+      "fato": "Em 11/12, o governador de Maryland, Wes Moore, decretou estado de emergência e mobilizou a Guarda Nacional cibernética após ataques atribuídos a inteligência artificial (IA) derrubarem portais de seguro-desemprego nos EUA. Ao menos 17 estados foram atingidos desde 04/12.",
+      "ataque": {
+        "veiculo": "bloomberg",
+        "lado": "centrao",
+        "alvo": "nenhum",
+        "enquadramento": "No título: destaca a decretação do estado de emergência em Maryland diante da onda de ciberataques que atingiu governos estaduais americanos.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states"
+      },
+      "placar": [],
+      "sem_placar": "Ataques sem autoria atribuída e sem impacto direto medido sobre players da régua até 11/12.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-10/r1",
+      "fontes": [
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Maryland Declares Emergency After Cyberattacks Hit States",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "outro",
+          "nome": "WSLS 10 (Associated Press)",
+          "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+          "url": "https://www.wsls.com/business/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "ia",
+      "titulo": "Austrália registra ciberataques a cada seis minutos e premiê levará tema de IA ao G20",
+      "fato": "Em 11/12, autoridades da Austrália informaram que o país enfrenta ciberataques a cada seis minutos, e o primeiro-ministro Anthony Albanese declarou que levará preocupações sobre riscos ligados à inteligência artificial (IA) aos líderes reunidos na cúpula do G20 (grupo das 20 maiores economias).",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: enfatiza a frequência de um ciberataque a cada seis minutos na Austrália e associa a pressão do governo australiano ao debate sobre IA no G20.",
+        "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+      },
+      "placar": [],
+      "sem_placar": "Declaração prévia à cúpula do G20 sem medida regulatória ou sanção aprovada até 11/12.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "geopolitica",
+      "titulo": "Microsoft libera correção emergencial para falha crítica no IIS já explorada; CISA atualiza alerta",
+      "fato": "A Microsoft liberou atualização emergencial para falha crítica dia-zero no servidor web Internet Information Services (IIS). Em 11/12, a agência de cibersegurança dos EUA (CISA) incluiu a CVE-2026-105519 na lista de brechas exploradas, ao lado de aviso do centro europeu CERT-EU.",
+      "ataque": {
+        "veiculo": "cisa",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "No título: agência oficial de cibersegurança dos Estados Unidos cobra correção imediata para falhas críticas em ASP.NET e .NET Framework, atualizando o aviso em 11/12.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+      },
+      "placar": [],
+      "sem_placar": "Correção técnica emergencial e alertas oficiais de segurança sem impacto medido em players da régua.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-10/r2",
+      "boa_noticia": true,
+      "fontes": [
+        {
+          "veiculo": "cisa",
+          "titulo": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "cert_eu",
+          "titulo": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+          "publicado_em": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "geopolitica",
+      "titulo": "Guarda Revolucionária do Irã afirma que dois petroleiros atingiram minas no Estreito de Ormuz",
+      "fato": "Em 11/12, a Marinha da Guarda Revolucionária Islâmica do Irã declarou que dois petroleiros classificados como 'infratores' explodiram e pegaram fogo após atingirem minas navais no Estreito de Ormuz. Nenhum navio foi identificado e não houve confirmação independente do episódio.",
+      "ataque": {
+        "veiculo": "irna",
+        "lado": "eixo_revisionista",
+        "alvo": "nenhum",
+        "enquadramento": "No título: agência do Estado iraniano, que é parte: chama os dois navios de 'infratores' ao relatar que atingiram minas no Estreito de Ormuz, sem identificar bandeira nem confirmar danos por terceiros.",
+        "url": "https://en.irna.ir/news/86346964/Two-offending-tankers-hit-mines-in-Hormuz-Strait"
+      },
+      "placar": [],
+      "sem_placar": "Relato unilateral de força militar iraniana sem identificação de embarcações nem alta no petróleo Brent, que caiu 3,0% em sete dias.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-09/r5",
+      "fontes": [
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Iran war live: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?update=5235768",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "irna",
+          "titulo": "Two offending tankers hit mines in Hormuz Strait",
+          "url": "https://en.irna.ir/news/86346964/Two-offending-tankers-hit-mines-in-Hormuz-Strait",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "tasnim",
+          "titulo": "Two Tankers Hit Sea Mines near Strait of Hormuz",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/11/3770241/two-tankers-hit-sea-mines-near-strait-of-hormuz",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "geopolitica",
+      "titulo": "Príncipe herdeiro saudita cancela ida ao G20 em Miami em meio a ataques hutis e bombardeios no Iêmen",
+      "fato": "Em 11/12, o príncipe herdeiro saudita Mohammed bin Salman cancelou a ida à cúpula do G20 (grupo das 20 maiores economias) em Miami, Itália e Grécia em meio a ataques hutis; os hutis acusaram a coalizão saudita de mais de 100 ataques sobre áreas civis.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "Hutis",
+        "enquadramento": "No título: classifica as ações hutis como 'ataques terroristas' que abalam o reino ao noticiar a desistência de Mohammed bin Salman de ir à cúpula do G20 sediada por Trump em Miami.",
+        "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
+      },
+      "placar": [],
+      "sem_placar": "Cancelamento diplomático e acusação de bombardeios no Iêmen envolvem atores sem ficha na régua e sem medida formal de players da régua até 11/12.",
+      "vetores": [],
+      "dominios": [
+        "conflito",
+        "energia"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-09/p2",
+      "fontes": [
+        {
+          "veiculo": "fox_news",
+          "titulo": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+          "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "semafor",
+          "titulo": "Saudi Arabia’s MBS to skip G20 in Miami",
+          "url": "https://www.semafor.com/article/12/11/2026/saudi-crown-prince-to-skip-g20",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-launching-more-100-strikes-civilian-areas",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "geopolitica",
+      "titulo": "Trump convida novo premiê israelense Eisenkot à Casa Branca e embaixador de Israel nos EUA renuncia",
+      "fato": "Em 11/12, após a posse de Gadi Eisenkot no lugar de Benjamin Netanyahu, Donald Trump disse que 'era hora' de Netanyahu sair e convidou o novo premiê israelense à Casa Branca, enquanto o embaixador de Israel em Washington renunciou.",
+      "ataque": {
+        "veiculo": "times_of_israel",
+        "lado": "centro_atlantico",
+        "alvo": "outro",
+        "alvo_nome": "Benjamin Netanyahu",
+        "enquadramento": "No título: destaca a frase de Trump de que 'era hora' de Netanyahu sair e a expectativa de que Eisenkot melhore a imagem internacional de Israel.",
+        "url": "https://www.timesofisrael.com/trump-says-it-was-time-for-netanyahu-to-go-hopes-eisenkot-can-improve-israels-global-standing/"
+      },
+      "placar": [],
+      "sem_placar": "Convite diplomático e troca de embaixador ainda não alteraram tratado, ajuda militar ou posição em campo.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-10/p1",
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Trump says ‘it was time’ for Netanyahu to go, hopes Eisenkot can improve Israel’s global standing",
+          "url": "https://www.timesofisrael.com/trump-says-it-was-time-for-netanyahu-to-go-hopes-eisenkot-can-improve-israels-global-standing/",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting",
+          "url": "https://www.ndtv.com/world-news/donald-trump-invites-new-israeli-pm-gadi-eisenkot-to-white-house-for-first-meeting-12451771",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "Canadá fecha acordo de cerca de US$ 330 milhões com Stellantis para manter fábrica e trabalhadores",
+      "fato": "Em 11/12, autoridades do Canadá e da província de Ontário concordaram em pagar cerca de US$ 330 milhões ao longo de três anos à montadora Stellantis para cancelar a venda de uma fábrica e manter a unidade preservada e seus trabalhadores vinculados diante das tarifas dos Estados Unidos.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "trump",
+        "enquadramento": "No título: enquadra o subsídio canadense como pagamento para manter a fábrica paralisada e os trabalhadores 'até Trump sair', associando o impasse às tarifas americanas.",
+        "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html"
+      },
+      "placar": [],
+      "sem_placar": "Acordo industrial entre Canadá e montadora privada não atinge diretamente players da régua.",
+      "vetores": [],
+      "dominios": [
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+          "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
+          "url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=rss_worldnews",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Modi faz primeira visita bilateral de um premiê da Índia ao Canadá em 11 anos visando acordo comercial",
+      "fato": "Em 11/12, o premiê indiano Narendra Modi iniciou visita de dois dias ao Canadá, a primeira bilateral em 11 anos, em busca de acordo comercial com o governo de Mark Carney antes da cúpula do G20 (grupo das 20 maiores economias) nos Estados Unidos.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: retrata a viagem de Modi ao Canadá e aos Estados Unidos como esforço para acalmar relações às vezes turbulentas da Índia com dois grandes aliados ocidentais.",
+        "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+      },
+      "placar": [],
+      "sem_placar": "Visita bilateral em andamento sem tratado ou acordo comercial assinado até 11/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "Trade Deal In Focus As PM Modi Visits Canada For First Bilateral In 11 Years",
+          "url": "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "F5 e centro europeu alertam para falhas críticas já exploradas no BIG-IP e em ferramentas de segurança de IA",
+      "fato": "Em 10/12 e 11/12, o centro europeu de cibersegurança (CERT-EU) e a F5 Networks pediram correções urgentes para falhas críticas dia-zero já exploradas no BIG-IP APM e nas ferramentas de segurança de inteligência artificial da empresa.",
+      "ataque": {
+        "veiculo": "bleepingcomputer",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "No título: destaca o alerta da F5 sobre falhas dia-zero no BIG-IP APM e em sistemas de segurança de inteligência artificial já exploradas em ataques.",
+        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+      },
+      "placar": [],
+      "sem_placar": "Alerta técnico de correção em equipamentos corporativos de rede, sem impacto direto sobre players da régua.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "cert_eu",
+          "titulo": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "bleepingcomputer",
+          "titulo": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "categoria": "geopolitica",
+      "titulo": "ONU projeta recorde de 8,7 milhões de pessoas sob fome aguda no Sudão do Sul em 2027",
+      "fato": "Em 10/12 e 11/12, a Organização das Nações Unidas (ONU) projetou um recorde de 8,7 milhões de pessoas em insegurança alimentar aguda no Sudão do Sul no próximo ano, com risco de fome extrema em cinco condados do país.",
+      "ataque": {
+        "veiculo": "onu_news",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: serviço de notícias da ONU enfatiza o número recorde de 8,7 milhões de pessoas em fome aguda e o risco iminente em cinco condados sul-sudaneses.",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+      },
+      "placar": [],
+      "sem_placar": "Projeção humanitária localizada no Sudão do Sul, sem decisão comercial ou efeito sobre players da régua.",
+      "vetores": [],
+      "dominios": [
+        "alimentos"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "onu_news",
+          "titulo": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+          "publicado_em": "2026-12-10",
+          "primaria": true
+        },
+        {
+          "veiculo": "daily_sabah",
+          "titulo": "South Sudan braces for worsening hunger as 8.7M face food shortages",
+          "url": "https://www.dailysabah.com/world/africa/south-sudan-braces-for-worsening-hunger-as-87m-face-food-shortages",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "ordem_global",
+      "saldo": 3,
+      "narrativa": 0,
+      "frase": "Lula promulgou em quatro dias a emenda constitucional do ajuste fiscal no Brasil, mesmo cedendo em emendas e financiamento eleitoral."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": -2,
+      "narrativa": 0,
+      "frase": "Ações da Nvidia recuaram abaixo da mínima de novembro após críticas bipartidárias ao depoimento fechado de Jensen Huang na Câmara dos EUA."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 25,
+    "feeds_ok": 97,
+    "feeds_falhos": 38,
+    "paginas_lidas": 11,
+    "buscas": 10,
+    "minutos": 15,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Sofreu ataques russos a ônibus em Zaporizhzhia com 25 mortos em 11/12 e avalia tréguas propostas por Putin a Trump; principal p2; sem ficha na régua."
+      },
+      {
+        "id": "reino_unido",
+        "nome": "Reino Unido",
+        "motivo": "Ministério do Interior abriu investigação em 11/12 sobre exposição de passaportes britânicos em sistemas de imigração estrangeiros; principal p3; sem ficha."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Príncipe herdeiro cancelou ida ao G20 em Miami em 11/12 em meio a ataques hutis e acusação de mais de 100 bombardeios no Iêmen; radar r7; sem ficha."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutis (Ansar Allah)",
+        "motivo": "Escalada de ataques levou príncipe saudita a cancelar ida ao G20 em 11/12; acusaram coalizão saudita de mais de 100 ataques; radar r7; sem ficha."
+      },
+      {
+        "id": "israel",
+        "nome": "Israel",
+        "motivo": "Novo premiê Eisenkot foi convidado por Trump à Casa Branca em 11/12 enquanto embaixador israelense nos EUA renunciou; radar r8; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "WSLS 10 (wsls.com)"
+    ],
+    "limites": "Faltaram os indicadores dxy e frete_seco (HTTP 429 no Yahoo Finance). As três listas do X vieram vazias. Em p2, a página ao vivo do Guardian retornou erro 403 e a imprensa russa omitiu os ataques a ônibus em Zaporizhzhia. Em r6 (Ormuz), o campo da ordem não confirmou de forma independente o relato iraniano. Em p3 e no radar de IA, a confiança ficou no máximo em média por envolver OpenAI, Nvidia ou temas de inteligência artificial."
+  }
+}
