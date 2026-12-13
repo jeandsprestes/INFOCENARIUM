@@ -1,0 +1,1086 @@
+{
+  "versao": 1,
+  "data": "2026-12-13",
+  "gerada_em": "2026-12-13T21:25:23Z",
+  "estado": "completa",
+  "resumo": "Xi pousa em Miami para o G20 com Putin por vídeo e Ucrânia fora; explosões em fábrica de explosivos na Sérvia matam 13 e ferem mais de 1.700; democratas fecham Câmara dos EUA em 260 a 175 após turnos na Louisiana",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 12/12, os hutis reivindicaram ataques ao oleoduto Leste-Oeste e ao porto de Jidá na Arábia Saudita enquanto a coalizão saudita interceptou mísseis e drones; no mesmo dia, a França confirmou invasão hacker no Tesouro explorando falha da Microsoft.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "r1",
+            "texto": "Em 12/12, os hutis reivindicaram ataques ao oleoduto Leste-Oeste e ao porto de Jidá na Arábia Saudita; a coalizão saudita relatou interceptar dois mísseis e dois drones."
+          }
+        ],
+        "leitura": "Em 12 e 13/12, ataques reivindicados ao oleoduto saudita e alegações iranianas em Ormuz, negadas pelos Estados Unidos, mantêm o risco nas rotas, embora o petróleo Brent tenha caído 7,5% em sete dias. Petróleo caro lá fora encarece diesel e gasolina importados no Brasil, elevando frete e comida.",
+        "vigiar": "Confirmação independente de dano que interrompa bombeamento no oleoduto Leste-Oeste, operação no porto de Jidá ou tráfego de petroleiros em Ormuz."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Nenhuma restrição nova de exportação ou choque de oferta surgiu em 13/12, e trigo (-4,1% em sete dias), milho (-3,5%) e soja (+0,3%) seguiram sem alta forte até 11/12. Trigo e fertilizante importados chegam ao pão e à safra no Brasil, e grãos mais caros lá fora encarecem ração, carne e óleo.",
+        "vigiar": "Anúncio de restrição à exportação de grãos ou fertilizantes, quebra oficial de safra ou alta de 5% ou mais em sete dias em trigo, milho ou soja."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-11",
+        "sem_preco": [
+          "usd_brl"
+        ],
+        "gatilhos": [],
+        "leitura": "Faltou o preço atualizado do dólar em reais e do índice global do dólar em 13/12 (último registro é R$ 5,6746 em 04/12), com o índice de medo da bolsa americana em 26,23 pontos em 10/12 e ação da Ordem dos Advogados no Supremo contra o ajuste fiscal. Dólar caro encarece importados no Brasil.",
+        "vigiar": "Retomada da cotação do dólar com alta de 1,5% ou mais no dia ou 3% em sete dias, ou decisão do Supremo Tribunal Federal que suspenda o ajuste fiscal."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-10",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Faltou o preço do frete marítimo em 13/12. Os hutis alegaram ataque ao porto de Jidá sem confirmação de parada, e a trégua comercial Estados Unidos-China vence em 10/01 sem confirmação chinesa de prorrogação. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante no Brasil.",
+        "vigiar": "Confirmação de paralisação no porto de Jidá ou anúncio de novas tarifas ou controles de exportação após o encontro entre Donald Trump e Xi Jinping em 15/12."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-08",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 10/12, Volodymyr Zelensky e a agência russa TASS relataram planos de reforço militar russo em Kaliningrado; em 12 e 13/12 somaram-se explosões na fábrica de explosivos da Sérvia e ofensiva no Iêmen. Guerras distantes chegam ao Brasil pelo petróleo, grãos, dólar e rotas marítimas.",
+        "vigiar": "Atribuição oficial de sabotagem na Sérvia a outro Estado, mobilização militar em fronteira ou ataque direto envolvendo potência nuclear ou país do G20 (grupo das 20 maiores economias)."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r2",
+            "texto": "Em 12/12, o Ministério da Economia da França confirmou invasão hacker ao sistema da Direção-Geral do Tesouro via falha crítica da Microsoft, levando à retirada preventiva de serviços do ar."
+          }
+        ],
+        "leitura": "A invasão confirmada no Tesouro da França expõe exploração ativa de falha crítica da Microsoft em órgão público europeu, sem relato de parada de serviços essenciais ao público. Ataque ou pane em banco, nuvem, operadora ou governo pode atingir serviços do cotidiano no Brasil e abrir espaço a golpes.",
+        "vigiar": "Confirmação de vazamento de dados de milhões de pessoas ou paralisação prolongada de bancos, hospitais, energia, operadoras ou nuvem por ataque explorando a falha."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 84.77,
+      "unidade": "US$ por barril",
+      "variacao_pct": -6.0,
+      "variacao_7d_pct": -7.5,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 77.2,
+      "unidade": "US$ por barril",
+      "variacao_pct": -5.8,
+      "variacao_7d_pct": -7.2,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.97,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": -0.1,
+      "variacao_7d_pct": 10.8,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 205.9,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -1.1,
+      "variacao_7d_pct": -4.1,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 174.8,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.6,
+      "variacao_7d_pct": -3.5,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 463.4,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.8,
+      "variacao_7d_pct": 0.3,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.6746,
+      "unidade": "R$ por US$",
+      "variacao_pct": 1.0,
+      "variacao_7d_pct": 2.5,
+      "data": "2026-12-04",
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXBZUS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3743.7,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": -0.1,
+      "variacao_7d_pct": -1.0,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 26.23,
+      "unidade": "pontos",
+      "variacao_pct": 26.5,
+      "variacao_7d_pct": 42.1,
+      "data": "2026-12-10",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "Xi chega a Miami para cúpula do G20 com Putin por vídeo e Ucrânia excluída",
+      "fato": "Em 13/12, o presidente da China, Xi Jinping, pousou em Miami para a cúpula do G20 (grupo das 20 maiores economias), marcada para 14 e 15/12 no resort de Donald Trump em Doral, nos Estados Unidos. O Kremlin e Trump confirmaram que o presidente da Rússia, Vladimir Putin, participará por videoconferência enquanto o chanceler Sergei Lavrov chefia a delegação presencial. A Ucrânia não foi convidada; os líderes do Reino Unido e da Comissão Europeia disseram que ficarão na sala para confrontar Putin.",
+      "nao_confirmado": [
+        "Segundo o Financial Times, citado pelo G1, o telefonema de 12/12 entre Donald Trump e Volodymyr Zelensky foi tenso e incluiu pressão para ir a Moscou; Trump descreveu o tom como positivo e a Casa Branca não comentou.",
+        "Segundo Donald Trump, a trégua comercial entre Estados Unidos e China prevista para expirar em 10/01 será prorrogada; o governo chinês não confirmou a extensão até 13/12."
+      ],
+      "ataques": [
+        {
+          "veiculo": "g1_globo",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "Relata o formato da cúpula, mas concentra o texto na frustração de Volodymyr Zelensky com a exclusão da Ucrânia, na versão do Financial Times sobre pressão de Donald Trump e na falta de confirmação chinesa sobre a trégua comercial.",
+          "omite": "Não informa que os Estados Unidos convidaram 14 a 15 países extras, incluindo quatro nações eurasiáticas, nem detalha as críticas da delegação russa contra sanções e confisco de ativos europeus.",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml"
+        },
+        {
+          "veiculo": "ft",
+          "lado": "centro_atlantico",
+          "alvo": "russia",
+          "enquadramento": "No título: destaca que o primeiro-ministro britânico Andy Burnham e a presidente da Comissão Europeia Ursula von der Leyen não boicotarão a videochamada de Vladimir Putin para confrontá-lo sobre a invasão da Ucrânia.",
+          "url": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "ue",
+          "enquadramento": "Agência do Estado russo, que é parte: promove a ida de Sergei Lavrov para buscar consenso em Miami e acusa União Europeia e Reino Unido de desestabilizar a economia com sanções, confisco de ativos e interceptação de navios.",
+          "omite": "Omite a exclusão da Ucrânia da cúpula, o protesto de Volodymyr Zelensky e o anúncio de Andy Burnham e Ursula von der Leyen de que permanecerão na sala para cobrar Vladimir Putin.",
+          "url": "https://tass.com/politics/2234157"
+        }
+      ],
+      "realmente": "As manchetes tratam a entrada de Vladimir Putin por vídeo e o jantar de Donald Trump com Xi Jinping em 15/12 como virada capaz de destravar a guerra na Ucrânia e a disputa comercial, mas o chão até 13/12 mostra o oposto: nenhum acordo foi assinado, a Casa Branca admitiu não esperar grandes anúncios com Pequim e a China silenciou sobre prorrogar a trégua tarifária que vence em 10/01. O detalhe fora das capas é o desenho da sala feito por Washington: países externos ao bloco, como Azerbaijão, Armênia, Cazaquistão e Uzbequistão, foram convidados enquanto a Ucrânia ficou fora, e o negociador russo Kirill Dmitriev já atua em Miami antes da abertura. Em ganhos medidos, por enquanto é foto: a Rússia volta à mesa sem suspender ataques nem ceder território, a China ganha encontro bilateral sem conceder em terras raras ou chips de inteligência artificial, e Luiz Inácio Lula da Silva embarca para reuniões com China, México e Canadá à margem do atrito central. Na assembleia dos partidos, repete-se o desalinhamento recente: Soberanistas americanos abrem canal com o Eixo Revisionista, enquanto Partido da Ordem Global e Centro Atlântico europeu se unem para conter Moscou na pauta ucraniana. O que derruba esta leitura de encenação sem concessão real é a assinatura, até 16/12, de acordo vinculante prorrogando a trégua comercial Estados Unidos-China ou fixando cessar-fogo na Ucrânia.",
+      "na_pratica": [
+        "Nada mudou na prática até 13/12: a cúpula começa em 14/12, nenhuma tarifa foi alterada e a trégua de feriado citada por Volodymyr Zelensky ainda não tem assinatura nem início."
+      ],
+      "no_brasil": "Acordo ou rompimento entre Estados Unidos e China em Miami sobre tarifas, chips e terras raras mexe com o comércio exterior brasileiro e com o preço de eletrônicos e insumos importados, além da agenda de Lula com Pequim.",
+      "placar": [
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Rússia: a agência TASS usa o envio de Sergei Lavrov e o convite para Vladimir Putin falar por vídeo no G20 para projetar retomada diplomática e atacar sanções da União Europeia."
+        },
+        {
+          "partido": "ordem_global",
+          "efeito": "perde",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Ucrânia e campo multilateral: o portal G1 destaca a exclusão de Kiev da cúpula nos Estados Unidos como perda de voz na agenda global enquanto a Rússia participa."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito",
+        "suprimentos"
+      ],
+      "vigiar": [
+        "Estados Unidos e China assinarão em Miami acordo formal prorrogando a trégua comercial ou haverá cessar-fogo assinado na Ucrânia até 16/12?",
+        "A China confirmará oficialmente a extensão da trégua comercial prevista para vencer em 10/01 até 10/01?",
+        "A troca de prisioneiros entre Rússia e Ucrânia anunciada por Volodymyr Zelensky será concluída até 20/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Trump diz que Putin participará do G20 por vídeo; Zelensky lamenta exclusão da Ucrânia",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "ft",
+          "titulo": "Burnham and von der Leyen will not boycott Putin’s G20 summit video call",
+          "url": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Lavrov to set off for Miami for G20 summit as head of Russian delegation",
+          "url": "https://tass.com/politics/2234157",
+          "publicado_em": "2026-12-12"
+        },
+        {
+          "veiculo": "guardian",
+          "titulo": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "agencia_brasil",
+          "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "geopolitica",
+      "titulo": "Explosões em fábrica estatal de explosivos na Sérvia matam 13 e ferem mais de 1.700",
+      "fato": "Na madrugada de 12/12, explosões destruíram a fábrica estatal de explosivos Prva Iskra-Namenska em Barič, a 20 quilômetros de Belgrado, na Sérvia. Em 13/12, o balanço subiu para 13 mortos e mais de 1.700 feridos (1.772 buscaram atendimento e cerca de 240 seguiam internados), com moradores retirados e água contaminada. O presidente em exercício Aleksandar Čupić convocou o Conselho de Segurança Nacional; o ministro interino da Defesa Bratislav Gašić não descartou sabotagem.",
+      "nao_confirmado": [
+        "Segundo autoridades sérvias citadas nos dois campos, a causa das explosões ainda é desconhecida; o ministro interino da Defesa Bratislav Gašić disse não descartar sabotagem, sem apontar responsável nem apresentar indício público.",
+        "Segundo o Wall Street Journal e relatos de agências citados pelo Daily Maverick, explosivos da indústria sérvia abasteceram a Ucrânia; o governo da Sérvia nega envio direto de armas a Kiev."
+      ],
+      "ataques": [
+        {
+          "veiculo": "daily_maverick",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "Publica despacho da Reuters com 13 mortos e mais de 1.700 feridos, destacando alertas de segurança sobre ameaças a fornecedores da Ucrânia e a perda de uma rara produtora europeia de trinitrotolueno fora da Rússia.",
+          "omite": "Não menciona a oferta de assistência feita pela Rússia em 12/12 nem a declaração de solidariedade e oferta de ajuda da presidente da Comissão Europeia, Ursula von der Leyen.",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-13-corrected-update-6-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause/"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "Põe a hipótese de sabotagem no título, enfatiza a evacuação de Barič, as 41 crianças feridas, a contaminação da água e a oferta de ajuda da Comissão Europeia, lembrando acidentes anteriores em fábricas de armas sérvias.",
+          "omite": "Não menciona o papel estratégico da planta na produção europeia de trinitrotolueno ligada à Ucrânia, a oferta de assistência da Rússia nem o aumento do total de mortos para 13 em 13/12.",
+          "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
+        },
+        {
+          "veiculo": "tass",
+          "lado": "eixo_revisionista",
+          "alvo": "nenhum",
+          "enquadramento": "Agência do Estado russo: promove a oferta de solidariedade e assistência de Moscou à Sérvia divulgada pela porta-voz Maria Zakharova, mencionando de passagem que o ministro interino da Defesa citou a hipótese de sabotagem.",
+          "omite": "Omite que a fábrica era uma das poucas produtoras europeias de trinitrotolueno fora da Rússia e os alertas ocidentais sobre ameaças a fornecedores europeus ligados à Ucrânia.",
+          "url": "https://tass.com/politics/2234121"
+        }
+      ],
+      "realmente": "As manchetes se dividem entre a tragédia industrial nos arredores de Belgrado e a hipótese de sabotagem citada pelo ministro interino da Defesa, mas o chão até 13/12 não trouxe prova de ataque externo nem perícia concluída em um setor que já teve acidentes fatais. O que o terreno confirma e quase ninguém pôs no alto das capas é o estrangulamento material da munição europeia: fundada em 1938, a Prva Iskra-Namenska era uma das poucas fábricas do continente capazes de produzir trinitrotolueno (TNT, explosivo base de projéteis), e sua perda deixa apenas a estatal polonesa Nitro-Chem e a turca MKE como grandes produtoras fora da Rússia. Acidente ou sabotagem, o dano já ocorreu e leva anos para repor. Quem perdeu capacidade medida foi a cadeia europeia de defesa que tenta repor estoques e suprir a Ucrânia, além de uma Sérvia em transição política frágil, sem novo governo desde a derrota eleitoral de Aleksandar Vučić em outubro. Tanto a Comissão Europeia quanto Moscou ofereceram ajuda rápida a Belgrado, disputando espaço sobre um país que evita romper com ambos os lados. Na assembleia dos partidos, o Centro Atlântico sofre perda prática na oferta de explosivos enquanto Eixo Revisionista e Soberanistas narram o caso sem frisar o gargalo bélico europeu. O que derruba esta leitura de perda ainda sem causa provada é a Sérvia concluir oficialmente por sabotagem de Estado estrangeiro ou por acidente industrial até 12/01.",
+      "na_pratica": [
+        "A fábrica estatal Prva Iskra-Namenska foi destruída em 12/12, deixando apenas Polônia e Turquia como grandes produtoras europeias de trinitrotolueno fora da Rússia.",
+        "Treze pessoas morreram, mais de 1.700 ficaram feridas (cerca de 240 ainda hospitalizadas em 13/12), mais de 300 foram abrigadas em Obrenovac e a água local foi contaminada."
+      ],
+      "no_brasil": "Um gargalo maior em explosivos e munições na Europa pressiona gastos militares europeus e o risco de escalada na guerra da Ucrânia, que chega ao Brasil via dólar, grãos, fertilizantes e petróleo se o conflito se ampliar.",
+      "placar": [
+        {
+          "partido": "centro_atlantico",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "tropa",
+          "porque": "Defesa europeia e aliados da Ucrânia: a destruição da planta sérvia em 12/12 retira uma das poucas produtoras de trinitrotolueno da Europa fora da Rússia."
+        },
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Rússia: a agência TASS usa o desastre para destacar a oferta de solidariedade e ajuda de Moscou à Sérvia sem citar o peso da planta na cadeia europeia de munições."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "As autoridades da Sérvia apresentarão conclusão oficial atribuindo as explosões em Barič a sabotagem de Estado estrangeiro ou a acidente industrial até 12/01?",
+        "A União Europeia ou países da OTAN (aliança militar do Atlântico Norte) anunciarão pacote para ampliar a produção de trinitrotolueno até 12/01?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "daily_maverick",
+          "titulo": "CORRECTED-UPDATE 6-Death toll from Serbian blasts rises to 13, government seeks cause",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-13-corrected-update-6-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+          "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+          "publicado_em": "2026-12-12"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
+          "url": "https://tass.com/politics/2234121",
+          "publicado_em": "2026-12-12"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700",
+          "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Sobe para 13 o número de mortos em explosões na Sérvia; governo investiga causas",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/explosao-fabrica-servia.ghtml",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Republicanos vencem na Louisiana e Câmara dos EUA fecha em 260 a 175 para democratas",
+      "fato": "Em 12/12, os republicanos Gabe Firment e Blake Miguez venceram os dois últimos segundos turnos das eleições de meio de mandato na Louisiana para a Câmara dos Estados Unidos, dando ao partido um ganho líquido de uma vaga no estado após redesenho distrital. Com todas as 435 cadeiras definidas, o Partido Democrata fecha a próxima legislatura com maioria de 260 a 175 na Câmara (a maior desde 1992), além de 56 a 44 no Senado. Donald Trump parabenizou ambos na rede Truth Social.",
+      "nao_confirmado": [],
+      "ataques": [
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Relata as duas vitórias republicanas na Louisiana, mas destaca a amplitude da derrota nacional do partido (260 a 175 na Câmara e 56 a 44 no Senado) e descreve o voto como referendo contra Donald Trump pelo custo de vida e a guerra no Irã.",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "daily_wire",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "No título: veículo alinhado a Donald Trump destaca as duas vitórias finais republicanas na Louisiana como encerramento positivo após eleições de meio de mandato difíceis, sem mencionar o placar geral amplamente democrata.",
+          "url": "https://www.dailywire.com/news/republicans-secure-two-final-victories-in-louisiana-after-bruising-midterms"
+        }
+      ],
+      "realmente": "O título de duas vitórias republicanas na Louisiana suaviza o tamanho do mapa fechado em 12/12: os democratas entram na próxima legislatura dos Estados Unidos com 260 cadeiras contra 175 na Câmara dos Representantes, sua maior vantagem desde 1992, somada a um Senado de 56 a 44 com vitórias em redutos republicanos como Texas, Ohio e Kansas. O dado de chão que derruba a leitura de recuperação republicana é o redesenho de distritos: mesmo depois de mapas eleitorais refeitos criarem dez distritos mais favoráveis aos republicanos no país e entregarem uma vaga líquida a mais na Louisiana, o partido caiu de 219 para 175 deputados. Em poder medido, os republicanos garantem dois votos na Louisiana, mas a Casa Branca de Donald Trump sai cercada por oposição com maioria larga nas duas Casas, ampliando o peso de comissões para investigar exportações de chips, tarifas e decisões militares no Irã, além de pautar regras de inteligência artificial. Na assembleia dos partidos, o resultado sela o recuo dos Soberanistas diante do Centro Atlântico no Legislativo americano, na disputa habitual dos dois blocos sem troca de alianças. O que derruba esta leitura de Congresso hostil à Casa Branca é a oposição deixar passar projetos centrais de Donald Trump ou o governo rachar a maioria democrata em votações de orçamento ou guerra até 12/01.",
+      "na_pratica": [
+        "As 435 cadeiras da Câmara dos Estados Unidos foram definitivamente fechadas em 12/12 em 260 democratas contra 175 republicanos (ante 219 a 214 na legislatura anterior).",
+        "O Partido Republicano ganhou uma cadeira líquida na Louisiana após o redesenho de distritos, sem alterar o controle democrata da Câmara e do Senado (56 a 44)."
+      ],
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "voto",
+          "porque": "Partido Republicano (base de Donald Trump): venceu os dois segundos turnos da Louisiana em 12/12 e somou uma cadeira líquida no estado, fechando com 175 vagas na Câmara."
+        },
+        {
+          "partido": "centro_atlantico",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "voto",
+          "porque": "Partido Democrata: cedeu a vaga do 6º distrito da Louisiana no segundo turno de 12/12, mantendo porém a maioria final de 260 a 175 na Câmara dos Estados Unidos."
+        }
+      ],
+      "vetores": [],
+      "dominios": [],
+      "vigiar": [
+        "O Congresso dos Estados Unidos de maioria democrata aprovará medida que limite poderes tarifários ou militares de Donald Trump até 12/01?",
+        "Comissões do Congresso formalizarão intimações a ministros de Donald Trump sobre chips ou a guerra contra o Irã até 12/01?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "bbc",
+          "titulo": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "daily_wire",
+          "titulo": "Republicans Secure Two Final Victories In Louisiana After Bruising Midterms",
+          "url": "https://www.dailywire.com/news/republicans-secure-two-final-victories-in-louisiana-after-bruising-midterms",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Republicans win Louisiana run-offs to settle final balance in US House",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "Hutis reivindicam ataques a porto e oleoduto sauditas enquanto ofensiva no Iêmen escala",
+      "fato": "Em 12/12, os hutis alegaram cinco ataques na Arábia Saudita, incluindo o porto de Jidá e o oleoduto Leste-Oeste; a coalizão saudita relatou interceptar dois mísseis e dois drones. Em 13/12, o Exército iemenita afirmou matar 271 hutis em 1.057 ataques, e os hutis acusaram 133 bombardeios sauditas.",
+      "ataque": {
+        "veiculo": "rt",
+        "lado": "eixo_revisionista",
+        "alvo": "outro",
+        "alvo_nome": "Arábia Saudita",
+        "enquadramento": "Destaca os ataques não verificados dos hutis como resposta a um bombardeio saudita a prisão em Saada atribuído a bombas americanas, frisando a exposição das rotas sauditas de petróleo no Mar Vermelho.",
+        "omite": "Não traz o balanço divulgado pelo Exército do Iêmen em 13/12 sobre 1.057 ataques e 271 combatentes hutis mortos.",
+        "url": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/"
+      },
+      "placar": [],
+      "sem_placar": "Os danos reivindicados na Arábia Saudita e o número de baixas no Iêmen não têm confirmação independente, e não há parada confirmada no oleoduto ou no porto.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito",
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-11/r7",
+      "fontes": [
+        {
+          "veiculo": "rt",
+          "titulo": "Houthis claim attacks on Saudi port and oil pipeline (VIDEOS, PHOTOS)",
+          "url": "https://rt-english.com/news/650094-houthi-attack-saudi-port-oil-pipeline/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "Yemen’s army says it killed 271 Houthi fighters in 1,057 strikes",
+          "url": "https://www.arabnews.com/middle-east/yemens-army-says-it-killed-271-houthi-fighters-in-1057-strikes-3016351",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Houthis say Saudi-led coalition carried out 133 air attacks in Yemen",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-133-air-attacks-yemen",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "geopolitica",
+      "titulo": "França confirma ciberataque ao Tesouro via falha da Microsoft e tira serviços do ar",
+      "fato": "Em comunicado publicado em 12/12 (datado de 11/12), o Ministério da Economia da França confirmou invasão ao sistema da Direção-Geral do Tesouro na noite de 9 para 10/12 por meio de falha crítica recente em aplicativo da Microsoft. Serviços foram tirados do ar por precaução durante a apuração.",
+      "ataque": {
+        "veiculo": "infobae",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "No título: enquadra a invasão ao Tesouro francês como mais um episódio de uma onda de ataques cibernéticos na Europa após roubos de dados registrados no verão europeu.",
+        "url": "https://www.infobae.com/america/mundo/2026/12/13/nuevo-hackeo-en-europa-el-tesoro-frances-sufrio-un-ciberataque-tras-los-robos-de-datos-del-verano/"
+      },
+      "placar": [],
+      "sem_placar": "O governo francês retirou serviços do ar por precaução e ainda investiga o alcance da invasão, sem confirmar roubo de dados nem apontar responsáveis.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "outro",
+          "nome": "Ministério da Economia e Finanças da França",
+          "titulo": "Accès illégitime au système d'information de la direction générale du Trésor",
+          "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
+          "publicado_em": "2026-12-12",
+          "primaria": true
+        },
+        {
+          "veiculo": "infobae",
+          "titulo": "Nuevo hackeo en Europa: el Tesoro francés sufrió un ciberataque tras los robos de datos del verano",
+          "url": "https://www.infobae.com/america/mundo/2026/12/13/nuevo-hackeo-en-europa-el-tesoro-frances-sufrio-un-ciberataque-tras-los-robos-de-datos-del-verano/",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Irã diz que cinco petroleiros atingiram minas em Ormuz e que derrubou drone; EUA negam",
+      "fato": "Em 13/12, a Guarda Revolucionária Islâmica do Irã afirmou que cinco petroleiros atingiram minas e pegaram fogo no Estreito de Ormuz e que abateu o 21º drone militar MQ-1 dos Estados Unidos perto da ilha de Qeshm. O Comando Central americano negou que cinco petroleiros tenham atingido minas.",
+      "ataque": {
+        "veiculo": "irna",
+        "lado": "eixo_revisionista",
+        "alvo": "trump",
+        "enquadramento": "No título: agência estatal do Irã, que é parte: apresenta as explosões em petroleiros e o suposto abate do drone americano como fatos consumados sob controle iraniano no Estreito de Ormuz.",
+        "url": "https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of"
+      },
+      "placar": [],
+      "sem_placar": "As versões da Guarda Revolucionária do Irã e do Comando Central dos Estados Unidos se chocam, sem confirmação independente de dano a navios ou perda de drone.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-11/r6",
+      "fontes": [
+        {
+          "veiculo": "irna",
+          "titulo": "Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC",
+          "url": "https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Iran shoots down another US MQ-1 drone near Strait of Hormuz",
+          "url": "https://tass.com/world/2234335",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Eisenkot anuncia inquérito do 7 de outubro, nomeia embaixador nos EUA e negocia ida a Mar-a-Lago",
+      "fato": "Em 13/12, o primeiro-ministro de Israel, Gadi Eisenkot, anunciou para esta semana investigação sobre as falhas de segurança nos ataques de 7 de outubro de 2023, nomeou Ron Prosor embaixador nos Estados Unidos e negocia encontro com Donald Trump em Mar-a-Lago na próxima semana.",
+      "ataque": {
+        "veiculo": "gazeta_do_povo",
+        "lado": "soberanistas",
+        "alvo": "ira",
+        "enquadramento": "No título: destaca a previsão de encontro de Gadi Eisenkot com Donald Trump em Mar-a-Lago enquanto Washington avalia atacar o Irã, deixando em segundo plano o inquérito interno do 7 de outubro.",
+        "url": "https://www.gazetadopovo.com.br/mundo/trump-recebera-premie-eisenkot-em-mar-a-lago-na-proxima-semana-enquanto-avalia-atacar-o-ira/"
+      },
+      "placar": [],
+      "sem_placar": "O encontro com Donald Trump e a abertura do inquérito do 7 de outubro ainda estão previstos para os próximos dias, sem decisão militar ou política fechada.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-11/r8",
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Eisenkot and Trump working on first meeting next week, to be held at Mar-a-Lago",
+          "url": "https://www.timesofisrael.com/eisenkot-and-trump-working-on-first-meeting-next-week-to-be-held-at-mar-a-lago/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Trump receberá premiê Eisenkot em Mar-a-Lago na próxima semana, enquanto avalia atacar o Irã",
+          "url": "https://www.gazetadopovo.com.br/mundo/trump-recebera-premie-eisenkot-em-mar-a-lago-na-proxima-semana-enquanto-avalia-atacar-o-ira/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Israeli PM Gadi Eisenkot announces an inquiry into October 7 security failures",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "cgtn",
+          "titulo": "Israel names Ron Prosor as next ambassador to US",
+          "url": "https://news.cgtn.com/news/2026-12-13/Israel-names-Ron-Prosor-as-next-ambassador-to-US-1SPIp5vyIW4/p.html",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "geopolitica",
+      "titulo": "OAB aciona o STF contra novas regras de precatórios e previdência na emenda do ajuste fiscal",
+      "fato": "Em 12 e 13/12, o Conselho Federal da Ordem dos Advogados do Brasil (OAB) acionou o Supremo Tribunal Federal (STF) contra trechos da emenda constitucional do ajuste fiscal promulgada pelo Congresso, contestando as novas regras sobre precatórios e ações previdenciárias.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: destaca o recurso da Ordem dos Advogados do Brasil contra precatórios e ações previdenciárias, acrescentando no resumo que o Congresso reduziu a economia prevista pelo governo no pacote.",
+        "url": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "A ação judicial apenas iniciou o questionamento; as regras promulgadas na emenda seguem válidas até decisão do Supremo Tribunal Federal.",
+      "vetores": [],
+      "dominios": [
+        "cambio"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-11/p1",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "poder360",
+          "titulo": "OAB aciona STF contra emenda constitucional do ajuste fiscal",
+          "url": "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "geopolitica",
+      "titulo": "Papa Leão XIV anuncia os sete primeiros novos cardeais de seu pontificado",
+      "fato": "Em 13/12, o papa Leão XIV anunciou a criação dos sete primeiros novos cardeais de seu pontificado, incluindo os arcebispos de Nova York (Ronald A. Hicks), Paris e Londres, vindos da Europa, da África e da América do Norte. A cerimônia está marcada para 22/02/2027.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: foca a nomeação do arcebispo de Nova York, Ronald A. Hicks, como destaque americano entre os sete primeiros cardeais escolhidos pelo papa Leão XIV.",
+        "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html"
+      },
+      "placar": [],
+      "sem_placar": "As nomeações só serão oficializadas no consistório de 22/02/2027 e não alteram governos, mercados ou normas civis em 13/12.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "dw",
+          "titulo": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+          "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-xml-mrss",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "jovem_pan",
+          "titulo": "Papa Leão XIV anuncia criação de sete novos cardeais; veja os nomes",
+          "url": "https://jovempan.com.br/mundo/papa-leao-xiv-anuncia-criacao-de-sete-novos-cardeais-veja-os-nomes/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
+          "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "ia",
+      "titulo": "Presidente da Microsoft pede ao Congresso dos EUA urgência para aprovar regras de IA",
+      "fato": "Em 13/12, o presidente da Microsoft, Brad Smith, pediu ao próximo Congresso dos Estados Unidos (de maioria democrata eleita) que acelere a aprovação de regras para a inteligência artificial (IA) e alertou para o risco de catástrofe cibernética sem limites legais.",
+      "ataque": {
+        "veiculo": "brasil_247",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove a defesa de limites legais feita pelo presidente da Microsoft, destacando no resumo o alerta de risco de catástrofe cibernética.",
+        "url": "https://www.brasil247.com/tecnologia-e-ia/presidente-da-microsoft-pede-urgencia-a-congresso-dos-eua-em-regras-de-ia/"
+      },
+      "placar": [],
+      "sem_placar": "Trata-se apenas de apelo público de executivo; nenhuma lei federal de inteligência artificial foi votada ou aprovada pelo Congresso dos Estados Unidos.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "brasil_247",
+          "titulo": "Presidente da Microsoft pede urgência a Congresso dos EUA em regras de IA",
+          "url": "https://www.brasil247.com/tecnologia-e-ia/presidente-da-microsoft-pede-urgencia-a-congresso-dos-eua-em-regras-de-ia/",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "ia",
+      "titulo": "Senado dos EUA pode convocar Rubio e Bessent para depor sobre o caso dos chips da Nvidia",
+      "fato": "Em 13/12, o senador republicano John Kennedy afirmou que o Senado dos Estados Unidos pode convocar os secretários Marco Rubio (Estado) e Scott Bessent (Tesouro) sobre o escândalo de controles de exportação de chips da Nvidia, antes do depoimento de Howard Lutnick.",
+      "ataque": {
+        "veiculo": "newsmax",
+        "lado": "soberanistas",
+        "alvo": "nenhum",
+        "enquadramento": "No título: veículo alinhado a Donald Trump relata em tom moderado que o senador John Kennedy mencionou a possibilidade de depoimentos de Marco Rubio e Scott Bessent, sem usar a palavra escândalo.",
+        "url": "https://www.newsmax.com/newsfront/john-kennedy-testimony-marco-rubio/2026/12/13/id/1279404"
+      },
+      "placar": [],
+      "sem_placar": "A convocação de Marco Rubio e Scott Bessent ainda é possibilidade levantada por um senador; não houve intimação formal nem nova regra de exportação de chips.",
+      "vetores": [],
+      "dominios": [
+        "suprimentos",
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-11/r2",
+      "fontes": [
+        {
+          "veiculo": "newsmax",
+          "titulo": "Sen. Kennedy: Rubio, Bessent May Be Asked to Testify on Nvidia",
+          "url": "https://www.newsmax.com/newsfront/john-kennedy-testimony-marco-rubio/2026/12/13/id/1279404",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "US Senate may summon Rubio, Bessent over Nvidia chip scandal",
+          "url": "https://www.aa.com.tr/en/world/us-senate-may-summon-rubio-bessent-over-nvidia-chip-scandal/4157543",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "semafor",
+          "titulo": "Lutnick’s bid to blame Bessent on Nvidia faces hurdles",
+          "url": "https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles",
+          "publicado_em": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "ia",
+      "titulo": "Pesquisa da Anthropic com 490 mil usuários do Claude aponta segurança como maior pedido",
+      "fato": "Em pesquisa divulgada até 13/12 com 490.074 usuários do Claude e do Claude Code em 180 países, a Anthropic registrou segurança de inteligência artificial como o maior pedido; cerca de 215 mil participantes citaram espontaneamente receio de dependência e de perder autonomia de pensamento.",
+      "ataque": {
+        "veiculo": "techcrunch",
+        "lado": "bancada_talento",
+        "alvo": "nenhum",
+        "enquadramento": "No título: destaca a segurança de inteligência artificial como o maior pedido dos usuários do Claude na pesquisa conduzida pela própria Anthropic.",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      },
+      "placar": [],
+      "sem_placar": "O levantamento da própria Anthropic retrata opiniões de usuários e não altera leis, contratos nem o funcionamento prático dos modelos.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "ia",
+      "titulo": "OpenAI detalha modo persistente do GPT-6.3 Astra e teste mostra controle de scanner em 20 minutos",
+      "fato": "Em 12 e 13/12, a OpenAI detalhou o Modo Persistente do Codex para manter o GPT-6.3 Astra atuando em projetos longos sem comandos repetidos, enquanto teste de um historiador mostrou o modelo de inteligência artificial aprendendo sozinho a operar um scanner de microfilme em 20 minutos.",
+      "ataque": {
+        "veiculo": "the_decoder",
+        "lado": "independentes",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove a capacidade autônoma do GPT-6.3 Astra ao destacar que o modelo aprendeu a operar um scanner robótico de microfilme em apenas 20 minutos.",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+      },
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "ganha",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "OpenAI: o site The Decoder destaca o teste do GPT-6.3 Astra operando um scanner em 20 minutos e o detalhamento do Modo Persistente após recepção morna ao modelo anterior."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-11/r1",
+      "fontes": [
+        {
+          "veiculo": "the_information",
+          "titulo": "OpenAI Aims for a Rebound With New Astra Model",
+          "url": "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
+          "publicado_em": "2026-12-11"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "publicado_em": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "Chanceler do Irã visita Líbia e Níger em busca de novos mercados sob bloqueio naval dos EUA",
+      "fato": "Em 13/12, o ministro das Relações Exteriores do Irã, Abbas Araghchi, reuniu-se em Trípoli com o chefe do Conselho Presidencial da Líbia, Mohamed Younes al-Menfi, e seguiu para o Níger em busca de laços comerciais na África diante do bloqueio naval imposto pelos Estados Unidos.",
+      "ataque": {
+        "veiculo": "irna",
+        "lado": "eixo_revisionista",
+        "alvo": "nenhum",
+        "enquadramento": "No título: agência estatal do Irã, que é parte: promove o giro diplomático de Abbas Araghchi pela Líbia e pelo Níger como avanço de relações bilaterais, sem mencionar o bloqueio naval americano.",
+        "url": "https://en.irna.ir/news/86348952/Iran-FM-leaves-Libya-for-Niger-after-talks-with-Libyan-officials"
+      },
+      "placar": [],
+      "sem_placar": "As reuniões diplomáticas na Líbia e a viagem ao Níger não produziram até 13/12 contratos comerciais assinados nem quebra do bloqueio naval americano.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "irna",
+          "titulo": "Iran FM leaves Libya for Niger after talks with Libyan officials",
+          "url": "https://en.irna.ir/news/86348952/Iran-FM-leaves-Libya-for-Niger-after-talks-with-Libyan-officials",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "al_jazeera",
+          "titulo": "Iran’s FM makes historic Libya visit in push for African ties",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+          "publicado_em": "2026-12-13"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Araghchi says Iran wants to expand relations with Libya",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-wants-expand-relations-libya",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "soberanistas",
+      "saldo": 2,
+      "narrativa": 0,
+      "frase": "Levaram os dois segundos turnos da Louisiana e ganharam uma vaga no estado, mas seguem minoria na Câmara."
+    },
+    {
+      "partido": "ordem_global",
+      "saldo": 0,
+      "narrativa": -1,
+      "frase": "Ficaram na defensiva na narrativa sobre a exclusão da Ucrânia do G20 em Miami."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": 0,
+      "narrativa": 1,
+      "frase": "Ganharam fôlego de narrativa com testes de autonomia do GPT-6.3 Astra da OpenAI."
+    },
+    {
+      "partido": "eixo_revisionista",
+      "saldo": 0,
+      "narrativa": 2,
+      "frase": "Ganharam espaço narrativo na volta russa ao G20 por vídeo e na oferta de ajuda à Sérvia, sem ganho material fechado."
+    },
+    {
+      "partido": "centro_atlantico",
+      "saldo": -4,
+      "narrativa": 0,
+      "frase": "Perderam uma produtora europeia de trinitrotolueno na Sérvia e uma vaga na Louisiana, mantendo porém maioria de 260 a 175 na Câmara."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 32,
+    "feeds_ok": 114,
+    "feeds_falhos": 21,
+    "paginas_lidas": 8,
+    "buscas": 10,
+    "minutos": 12,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "servia",
+        "nome": "Sérvia",
+        "motivo": "Explosões destruíram a fábrica estatal de explosivos Prva Iskra-Namenska em Barič com 13 mortos; principal p2; sem ficha."
+      },
+      {
+        "id": "reino_unido",
+        "nome": "Reino Unido",
+        "motivo": "Premiê Andy Burnham decidiu ficar na sala para confrontar Putin no G20 em Miami; principal p1; sem ficha e sem páginas de DNA abertas."
+      },
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Excluída do G20 em Miami, aceitou proposta americana de trégua de feriado e prepara troca de prisioneiros; principal p1; sem ficha."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Alvo de ataques reivindicados por hutis em Jidá, Riade e no oleoduto Leste-Oeste enquanto amplia ofensiva no Iêmen; radar r1; sem ficha."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutis (Ansar Allah)",
+        "motivo": "Reivindicaram cinco ataques na Arábia Saudita e acusaram 133 bombardeios da coalizão saudita no Iêmen; radar r1; sem ficha."
+      }
+    ],
+    "veiculos_sugeridos": [],
+    "limites": "Faltaram os preços atualizados do dólar em reais (último de 04/12), do índice do dólar e do frete marítimo por falha do Banco Central e limite HTTP 429 do Yahoo Finance. As três listas do X vieram vazias. Quatro páginas falharam ao abrir (Times of Israel, Arab News e The Guardian deram HTTP 403; Anadolu deu erro de transporte). Sem cobertura do campo da ordem confirmando danos no Iêmen e na Arábia Saudita, a história desceu ao radar. Sem boa notícia consumada com fonte mínima na mesa."
+  }
+}

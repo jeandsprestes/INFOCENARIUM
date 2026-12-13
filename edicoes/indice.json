@@ -1,7 +1,46 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T21:28:56Z",
+  "atualizado_em": "2026-12-13T21:25:23Z",
   "edicoes": [
+    {
+      "data": "2026-12-13",
+      "arquivo": "edicoes/2026-12-13.json",
+      "texto": "edicoes/2026-12-13.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "soberanistas": 2,
+        "ordem_global": 0,
+        "bancada_talento": 0,
+        "eixo_revisionista": 0,
+        "centro_atlantico": -4
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 84.77,
+        "wti": 77.2,
+        "gas_natural": 3.97,
+        "trigo": 205.9,
+        "milho": 174.8,
+        "soja": 463.4,
+        "fao_ffpi": 132.0,
+        "ouro": 3743.7,
+        "vix": 26.23
+      },
+      "resumo": "Xi pousa em Miami para o G20 com Putin por vídeo e Ucrânia fora; explosões em fábrica de explosivos na Sérvia matam 13 e ferem mais de 1.700; democratas fecham Câmara dos EUA em 260 a 175 após turnos na Louisiana",
+      "gerada_em": "2026-12-13T21:25:23Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-11",
       "arquivo": "edicoes/2026-12-11.json",
