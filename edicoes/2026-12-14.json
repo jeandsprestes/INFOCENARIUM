@@ -1,0 +1,1079 @@
+{
+  "versao": 1,
+  "data": "2026-12-14",
+  "gerada_em": "2026-12-14T21:30:50Z",
+  "estado": "completa",
+  "resumo": "G20 abre em Miami com cobrança a Putin e jantar de Trump com Xi na terça; pane tira WhatsApp, Instagram e serviços da Microsoft do ar; Marrocos nomeia primeira embaixadora em Israel e Reino Unido sanciona unidade do FSB",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 14/12, o Reino Unido atribuiu ao Estado russo um ataque cibernético a alvo do seu setor de energia e sancionou a unidade do FSB apontada como responsável; invasões com ferramenta de IA atingiram ao menos 80 sistemas do governo dos Estados Unidos; e o porta-voz dos hutis ameaçou cercar portos e aeroportos da Arábia Saudita.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "r2",
+            "texto": "Em 14/12, o porta-voz dos hutis ameaçou impor cerco a portos e aeroportos da Arábia Saudita, e a coalizão saudita disse ter interceptado drone contra torre em Riade."
+          }
+        ],
+        "leitura": "Em 14/12, os hutis ameaçaram cercar portos e aeroportos sauditas, e agências iranianas falaram em mais um petroleiro em chamas em Ormuz, sem confirmação do campo da ordem. O Brent caiu 7,5% em sete dias, a US$ 84,77 em 11/12. Petróleo caro lá fora encarece diesel e gasolina importados.",
+        "vigiar": "Confirmação de parada em porto, oleoduto ou aeroporto saudita, ou de navio afundado ou parado em Ormuz por veículo do campo da ordem."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Nenhuma restrição nova de exportação surgiu em 14/12; até 11/12, o trigo caiu 4,1% e o milho 3,5% em sete dias, e a soja subiu 0,3%. Trigo e fertilizante importados chegam ao pão e à safra no Brasil; grãos mais caros lá fora encarecem ração, carne e óleo.",
+        "vigiar": "Anúncio de restrição à exportação de grãos ou fertilizantes, quebra oficial de safra ou alta de 5% ou mais em sete dias em trigo, milho ou soja."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-11",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "O dólar está a R$ 5,7407 em 11/12, alta de 0,8% em sete dias, segundo o Banco Central; faltaram o índice global do dólar e o frete. Sem medida nova contra o Brasil em 14/12; Lula e Donald Trump estão na cúpula do G20 sem encontro confirmado. Dólar caro encarece o importado.",
+        "vigiar": "Alta de 1,5% ou mais do dólar em um dia ou de 3% em sete dias, ou anúncio de tarifa ou sanção dos Estados Unidos contra o Brasil na cúpula do G20."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-10",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Faltou o preço do frete marítimo em 14/12. Na abertura do G20, a AP noticiou que parlamentares americanos preparam, em minuta da lei de defesa de 2027, restrição à venda de equipamentos de chips à China, e Pequim ameaça retaliação. Controle de chip atrasa peça, eletrônico e remédio no Brasil.",
+        "vigiar": "Entrada em vigor de controle de exportação americano sobre chips ou equipamentos, ou resposta chinesa de restrição à exportação de matérias-primas."
+      },
+      {
+        "id": "conflito",
+        "nivel": 1,
+        "tendencia": "descendo",
+        "desde": "2026-12-14",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 14/12, cinco líderes cobraram de Putin o fim da guerra na abertura do G20, a Rússia anunciou cessar-fogo de Natal e Ano Novo e o Reino Unido atribuiu à Rússia ataque cibernético de impacto limitado. Não houve frente nova. Guerra longe chega ao Brasil pelo petróleo, grãos, dólar e rotas.",
+        "vigiar": "Violação do cessar-fogo de feriado anunciado pela Rússia, frente nova na guerra da Ucrânia ou ataque atribuído por governo a outro Estado que pare infraestrutura crítica."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r1",
+            "texto": "Em 14/12, o Reino Unido atribuiu ao Estado russo ataque cibernético de junho contra alvo do seu setor de energia e sancionou a unidade do FSB apontada como responsável."
+          },
+          {
+            "criterio": "cyber_ia.2",
+            "ref": "r8",
+            "texto": "Em 14/12, firmas de segurança relataram invasões a pelo menos 80 sistemas do governo dos Estados Unidos com ferramenta automática de IA; o Escritório de Patentes confirmou invasão de alcance limitado."
+          }
+        ],
+        "leitura": "Em 14/12, o Reino Unido atribuiu à Rússia ataque cibernético ao setor de energia, e invasões com ferramenta de IA atingiram 80 sistemas do governo dos EUA. Panes tiraram do ar WhatsApp, Instagram e nuvem da Microsoft, sem ataque confirmado. Pane em banco ou nuvem derruba serviço cotidiano no Brasil.",
+        "vigiar": "Pane em nuvem ou banco por mais de um dia, vazamento de dados de milhões de pessoas ou alerta oficial sobre modelo de IA que enganou ou burlou controles."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 84.77,
+      "unidade": "US$ por barril",
+      "variacao_pct": -6.0,
+      "variacao_7d_pct": -7.5,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 77.2,
+      "unidade": "US$ por barril",
+      "variacao_pct": -5.8,
+      "variacao_7d_pct": -7.2,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.97,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": -0.1,
+      "variacao_7d_pct": 10.8,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 205.9,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -1.1,
+      "variacao_7d_pct": -4.1,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 174.8,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.6,
+      "variacao_7d_pct": -3.5,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 463.4,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.8,
+      "variacao_7d_pct": 0.3,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.7407,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.1,
+      "variacao_7d_pct": 0.8,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3743.7,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": -0.1,
+      "variacao_7d_pct": -1.0,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 23.25,
+      "unidade": "pontos",
+      "variacao_pct": -11.4,
+      "variacao_7d_pct": 7.3,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "G20 abre em Miami com cobrança a Putin e jantar de Trump com Xi na terça",
+      "fato": "Em 14/12, abriu em Doral, na Flórida, a cúpula de dois dias do G20 (grupo das 20 maiores economias), no resort de Donald Trump, com pauta de comércio, inteligência artificial e guerras. Vladimir Putin falou por vídeo e defendeu a guerra; o primeiro-ministro britânico Andy Burnham e os líderes de Canadá, Itália, Austrália e da Comissão Europeia pediram a Putin que a encerre. A Ucrânia não foi convidada, e Trump recebe Xi Jinping para jantar na terça, 15/12.",
+      "nao_confirmado": [
+        "Segundo Donald Trump, ele espera prorrogar a trégua comercial que limita a 20% as tarifas americanas sobre a China; o governo chinês não confirmou a extensão até 14/12."
+      ],
+      "ataques": [
+        {
+          "veiculo": "daily_maverick",
+          "lado": "ordem_global",
+          "alvo": "russia",
+          "enquadramento": "Põe a guerra na Ucrânia no centro do primeiro dia, com Andy Burnham culpando Vladimir Putin pela falta de paz e outros quatro líderes cobrando o fim da guerra; lembra que Donald Trump chega enfraquecido após perder as maiorias no Congresso.",
+          "omite": "Não traz a avaliação britânica de ataque cibernético russo ao setor de energia divulgada no mesmo dia, nem os cessar-fogos de feriado entre Kiev e Moscou.",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Promove a China: abre com Xi Jinping defendendo o comércio sem restrições e com Vladimir Putin dizendo que a Rússia está pronta para trabalhar com Ucrânia, Estados Unidos e Europa; só depois trata da exclusão de Volodymyr Zelensky.",
+          "omite": "Não menciona a exclusão do Fundo Monetário Internacional e do Banco Mundial nem o alerta de líderes contra os riscos da inteligência artificial.",
+          "url": "https://www.timesofisrael.com/chinas-xi-urges-unfettered-trade-as-g20-summit-opens-under-trump-in-florida/"
+        },
+        {
+          "veiculo": "fox_news",
+          "lado": "soberanistas",
+          "alvo": "russia",
+          "enquadramento": "Põe no título a advertência de Andy Burnham a Vladimir Putin por ataque cibernético e pela guerra e soma a avaliação militar de que a Rússia deve intensificar a guerra híbrida contra a OTAN (aliança militar do Atlântico Norte) em 2027.",
+          "omite": "Não informa que o impacto do ataque foi limitado nem que Andy Burnham acolheu a notícia dos cessar-fogos de feriado.",
+          "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
+        }
+      ],
+      "realmente": "As manchetes vendem a abertura do G20 como a volta de Vladimir Putin ao centro do tabuleiro e o jantar de Donald Trump com Xi Jinping como a chance de destravar comércio e guerra. O chão até 14/12 é mais modesto: a Casa Branca disse que não espera grandes anúncios para o jantar de 15/12, a trégua que limita a 20% as tarifas americanas segue sem prorrogação confirmada por Pequim, e Putin falou por vídeo sem sinal de que Moscou esteja pronta para fazer as concessões que acabariam a guerra. O que ficou fora das capas é o desenho da sala: Trump convidou líderes de mais de uma dúzia de países que não são membros do grupo e deixou de fora a Ucrânia, a África do Sul, o Fundo Monetário Internacional e o Banco Mundial. Em ganho medido, por enquanto é foto: Xi ganhou um jantar sem ceder em chips, Trump ganhou o palco de anfitrião depois de perder o Congresso nas eleições de meio de mandato, e os líderes que cobraram o fim da guerra mudaram a cena, não a guerra. Fora da sala, o único ato do dia foi britânico: sanção ao Centro 16 do FSB russo, acusado de atacar alvo do setor de energia do Reino Unido. Na assembleia, é a coalizão de costume: Reino Unido, Comissão Europeia, Canadá, Itália e Austrália do mesmo lado contra a Rússia, enquanto o anfitrião americano recebe Putin por vídeo e prepara o jantar com Xi. O que derruba esta leitura de cúpula sem entrega é a assinatura, até 16/12, de acordo que prorrogue a trégua comercial ou fixe cessar-fogo na Ucrânia.",
+      "na_pratica": [
+        "Nada foi assinado no primeiro dia da cúpula, em 14/12: a Casa Branca disse que não espera grandes anúncios para o jantar de Donald Trump com Xi Jinping em 15/12.",
+        "O Reino Unido sancionou, em 14/12, o Centro 16 do FSB russo e atribuiu ao Estado russo ataque cibernético de junho contra alvo do seu setor de energia, de impacto limitado."
+      ],
+      "no_brasil": "Acordo ou briga entre Estados Unidos e China em Miami sobre tarifas, chips e cadeias de suprimento mexe no preço de eletrônico e insumo importado no Brasil. Lula e Donald Trump estão na Flórida para a cúpula, segundo a BBC News Brasil.",
+      "placar": [
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "perde",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Fox News e Daily Maverick: usam a abertura do G20 contra a Rússia, com advertência de Andy Burnham a Vladimir Putin; o Times of Israel, ao contrário, abre com Xi Jinping e Putin."
+        },
+        {
+          "partido": "soberanistas",
+          "efeito": "perde",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "Daily Maverick: o despacho da Reuters lembra que Donald Trump chega enfraquecido por ter perdido as maiorias no Congresso e destaca as exclusões que fez na cúpula."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito",
+        "suprimentos"
+      ],
+      "vigiar": [
+        "Estados Unidos e China assinarão acordo prorrogando a trégua comercial até 16/12?",
+        "O Congresso dos Estados Unidos aprovará lei de defesa com restrição à venda de equipamentos de chips à China até 13/01?",
+        "Donald Trump e Luiz Inácio Lula da Silva terão encontro bilateral em Miami até 16/12?"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-13/p1",
+      "fontes": [
+        {
+          "veiculo": "daily_maverick",
+          "titulo": "Tensions over Ukraine war dominate opening of Trump’s G20 summit",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "China’s Xi urges ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+          "url": "https://www.timesofisrael.com/chinas-xi-urges-unfettered-trade-as-g20-summit-opens-under-trump-in-florida/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+          "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "geopolitica",
+      "titulo": "Pane tira WhatsApp, Instagram, Teams e OneDrive do ar no mesmo dia",
+      "fato": "Na madrugada de 14/12, entre 4h e 8h de Greenwich (1h às 5h em Brasília), Instagram, Facebook e WhatsApp ficaram fora do ar para parte dos usuários em vários países, com mais de 30 mil relatos no Downdetector; a Meta disse que um problema técnico derrubou serviços e que os restabeleceu. Depois, a Microsoft confirmou falha de roteamento no seu serviço de nuvem Azure na Europa Ocidental, que deixou parte dos usuários sem acesso a Teams, SharePoint, OneDrive e Office na web, sobretudo na Europa.",
+      "nao_confirmado": [
+        "Segundo a Microsoft, citada pelo TechCrunch, a pane do fim de semana no Azure veio de falha de componente de software e não de ataque; a causa da nova pane de 14/12 ainda era investigada."
+      ],
+      "ataques": [
+        {
+          "veiculo": "guardian",
+          "lado": "ordem_global",
+          "alvo": "meta",
+          "enquadramento": "No título: informa, pela fala da Meta, que os problemas de acesso a Instagram, Facebook e WhatsApp foram corrigidos; o resumo dá mais de 40 mil relatos de usuários.",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+        },
+        {
+          "veiculo": "bbc",
+          "lado": "centro_atlantico",
+          "alvo": "meta",
+          "enquadramento": "Destaca a dependência de poucas plataformas: ouve professor do Oxford Internet Institute, para quem boa parte da vida econômica e social passa por infraestrutura sem controle coletivo, e reproduz relatos de queda de vendas na Índia.",
+          "omite": "Não menciona a pane da Microsoft no mesmo dia, além de lembrar a de novembro, nem o número de usuários afetados.",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "veiculo": "sputnik",
+          "lado": "eixo_revisionista",
+          "alvo": "outro",
+          "alvo_nome": "Microsoft",
+          "enquadramento": "Agência estatal russa: resume a pane da Microsoft em três frases e emenda que a Reuters relatou agências federais americanas atingidas por invasões com IA e que o FBI criou campanha contra esses ataques, com as marcas hack e hacker.",
+          "omite": "Não diz quais serviços caíram nem que a Microsoft atribuiu a pane anterior a falha de software, não a ataque.",
+          "url": "https://sputnikglobe.com/20261214/microsoft-investigating-network-outage-affecting-microsoft-365-services-1125247415.html"
+        }
+      ],
+      "realmente": "A manchete é de pane resolvida, e o chão confirma isso: pela conta da BBC, os aplicativos da Meta ficaram instáveis por cerca de quatro horas, entre 4h e 8h de Greenwich, a empresa disse que foi problema técnico e o serviço voltou. O que a manchete não mostra é a pilha de falhas: era a segunda pane da Microsoft em um mês, depois da de meados de novembro, que derrubou Outlook e Teams por mais de um dia, e veio horas depois de o Azure voltar de uma pane de fim de semana. Ninguém cedeu nada nesta história, porque ninguém negociou: quem perdeu tempo medido foram usuários e negócios que dependem de uma única plataforma, como os vendedores da Índia que relataram queda de vendas à BBC. A Microsoft ganhou um alívio ao desviar o tráfego para outra infraestrutura, mas avisou que a correção completa ainda leva tempo. Na assembleia, não há partido de um lado e de outro: os veículos dos dois campos relatam o fato igual, e a diferença está no que cada um emenda. A BBC emenda o alerta de especialistas sobre concentração de plataformas; a agência estatal russa Sputnik emenda invasões com inteligência artificial em agências americanas e rotula a matéria com as marcas hack e hacker, sem dizer que a Microsoft nega ataque. O que derruba esta leitura de pane sem ataque é a empresa ou uma autoridade atribuir a falha de 14/12 a uma invasão hacker, ou o serviço ficar fora do ar por mais de um dia.",
+      "na_pratica": [
+        "Instagram, Facebook e WhatsApp ficaram fora do ar por cerca de quatro horas em 14/12, das 4h às 8h de Greenwich, para parte dos usuários.",
+        "Teams, SharePoint, OneDrive e Office na web ficaram sem acesso para parte dos usuários, a maioria na Europa, em 14/12; a Microsoft desviou o tráfego para recuperar o serviço."
+      ],
+      "no_brasil": "Pane de horas em plataforma de mensagem derruba conversa, venda e atendimento de quem depende de um canal só. Falha em nuvem estrangeira atrasa reunião, arquivo e sistema de quem a usa. A BBC ouve analistas que pedem canais alternativos.",
+      "placar": [
+        {
+          "partido": "bancada_talento",
+          "efeito": "perde",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "BBC: na pane da Meta, ouve especialistas que dizem que a vida digital está concentrada em poucas empresas e que meios alternativos de comunicação viraram necessidade."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "vigiar": [
+        "A Microsoft confirmará até 16/12 que a pane de 14/12 no Microsoft 365 deixou serviços fora do ar por mais de um dia?",
+        "A empresa ou uma autoridade atribuirá a pane da Meta ou da Microsoft de 14/12 a ataque hacker até 13/01?"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "guardian",
+          "titulo": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "bbc",
+          "titulo": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "sputnik",
+          "titulo": "Microsoft Investigates Network Outage Affecting Microsoft 365 Services",
+          "url": "https://sputnikglobe.com/20261214/microsoft-investigating-network-outage-affecting-microsoft-365-services-1125247415.html",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Marrocos nomeia primeira embaixadora em Israel; Trump pede adesão saudita aos Acordos de Abraão",
+      "fato": "Em 14/12, a corte real de Marrocos anunciou que o rei Mohammed VI nomeou Zineb Bentahila embaixadora em Israel, a primeira do país, elevando o nível de representação entre os dois Estados, que normalizaram relações nos Acordos de Abraão de 2020. Em 13/12, em encontro com o ministro da Defesa da Arábia Saudita em Miami, Donald Trump disse que pediu ao reino para entrar nos Acordos de Abraão e que as chances melhoraram com o governo do premiê israelense Gadi Eisenkot.",
+      "nao_confirmado": [
+        "Segundo Donald Trump, a Arábia Saudita deve entrar nos Acordos de Abraão em breve; não há resposta pública de Riade, que segundo o Times of Israel recusa normalizar sem caminho crível a um Estado palestino."
+      ],
+      "ataques": [
+        {
+          "veiculo": "lemonde",
+          "lado": "ordem_global",
+          "alvo": "nenhum",
+          "enquadramento": "No título: informa a nomeação da primeira embaixadora de Marrocos em Israel e, no resumo, que a corte real disse que isso eleva o nível de representação.",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/14/morocco-appoints-first-ever-ambassador-to-israel_6803920_4.html"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "lado": "centro_atlantico",
+          "alvo": "nenhum",
+          "enquadramento": "Destaca que Donald Trump pediu a adesão saudita aos Acordos de Abraão e disse que as chances melhoraram com o novo governo; lembra que o acordo nuclear civil com o reino estava previsto para valer em 14/12, ainda sem notas diplomáticas.",
+          "omite": "Não informa a nomeação da embaixadora marroquina nem a ausência do príncipe herdeiro saudita à cúpula do G20 em Miami.",
+          "url": "https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords/"
+        },
+        {
+          "veiculo": "arab_news",
+          "lado": "centrao",
+          "alvo": "nenhum",
+          "enquadramento": "No título: noticia pelo comunicado da corte real que o rei Mohammed VI nomeou pela primeira vez uma embaixadora em Israel.",
+          "url": "https://www.arabnews.com/middle-east/morocco-appoints-first-ever-ambassador-to-israel-3016475"
+        }
+      ],
+      "realmente": "As manchetes falam em aproximação do Oriente Médio depois da troca de governo em Israel, e o chão mostra um ato consumado pequeno e um pedido grande. O ato é de Marrocos: nomeou em 14/12 a primeira embaixadora em Israel, o que eleva o nível de representação sem criar obrigação nova. O pedido é de Donald Trump: em 13/12, ao lado do ministro da Defesa saudita, disse que quer a Arábia Saudita nos Acordos de Abraão e que as chances melhoraram com Gadi Eisenkot. Falta a resposta de Riade, que segundo o Times of Israel recusa normalizar sem caminho crível a um Estado palestino, e o próprio Eisenkot fez campanha contra esse Estado. Quem levou o quê: Israel ganhou uma embaixadora; Marrocos cedeu o passo de representação; Trump ganhou uma declaração, não uma assinatura; a Arábia Saudita não cedeu nada, e seu príncipe herdeiro ficou fora da cúpula do G20. Por enquanto é foto no capítulo saudita. Um dado que escapou às capas é o acordo nuclear civil de 30 anos entre Estados Unidos e Arábia Saudita, previsto para valer a partir de 14/12 depois de o Senado americano rejeitar um bloqueio, mas dependente da troca de notas diplomáticas. Na assembleia, o desenho é o de sempre: Estados Unidos, Israel e Marrocos do mesmo lado, com o presidente americano puxando a fila de países árabes que reconhecem Israel, e sem potência do outro campo na mesa. O que derruba esta leitura de pedido sem resposta é a Arábia Saudita anunciar, até 13/01, a adesão aos Acordos de Abraão.",
+      "na_pratica": [
+        "Marrocos nomeou em 14/12 sua primeira embaixadora em Israel, elevando o nível de representação entre os dois países.",
+        "A Arábia Saudita não anunciou adesão aos Acordos de Abraão até 14/12, e o acordo nuclear civil com os Estados Unidos ainda depende de troca de notas diplomáticas para valer."
+      ],
+      "placar": [],
+      "sem_placar": "Marrocos cedeu só o nível de representação; a adesão saudita é pedido de Donald Trump sem resposta, e o acordo nuclear aguarda notas diplomáticas.",
+      "vetores": [],
+      "dominios": [],
+      "vigiar": [
+        "A Arábia Saudita anunciará adesão aos Acordos de Abraão até 13/01?",
+        "Estados Unidos e Arábia Saudita trocarão as notas diplomáticas que põem em vigor o acordo nuclear civil até 13/01?",
+        "Gadi Eisenkot e Donald Trump se reunirão em Mar-a-Lago até 20/12?"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "lemonde",
+          "titulo": "Morocco appoints first ever ambassador to Israel",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/14/morocco-appoints-first-ever-ambassador-to-israel_6803920_4.html",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "arab_news",
+          "titulo": "Morocco appoints first ever ambassador to Israel",
+          "url": "https://www.arabnews.com/middle-east/morocco-appoints-first-ever-ambassador-to-israel-3016475",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Trump says Eisenkot government boosts prospect of Saudis joining Abraham Accords",
+          "url": "https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "wapo",
+          "titulo": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
+          "publicado_em": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "Reino Unido sanciona unidade do FSB russo por ataque cibernético ao setor de energia",
+      "fato": "Em 14/12, o Reino Unido atribuiu à Rússia ataque cibernético de junho ao seu setor de energia e sancionou a unidade do FSB responsável. Segundo a Gazeta do Povo, a União Europeia sancionou no mesmo dia unidade iraniana da Guarda Revolucionária por invasão a uns 700 supermercados na França.",
+      "ataque": {
+        "veiculo": "fox_news",
+        "lado": "soberanistas",
+        "alvo": "russia",
+        "enquadramento": "Põe no título a advertência de Andy Burnham a Vladimir Putin por ataque cibernético e pela guerra e soma a avaliação militar de que a Rússia deve intensificar a guerra híbrida contra a OTAN (aliança militar do Atlântico Norte) em 2027.",
+        "omite": "Não informa que o impacto do ataque foi limitado e nunca ameaçou o fornecimento de energia, segundo o comunicado do governo britânico.",
+        "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
+      },
+      "placar": [
+        {
+          "partido": "centro_atlantico",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "sancao",
+          "porque": "Reino Unido e União Europeia: impuseram em 14/12 sanções a unidades cibernéticas da Rússia e do Irã, com congelamento de bens."
+        },
+        {
+          "partido": "eixo_revisionista",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "sancao",
+          "porque": "Rússia e Irã: o Centro 16 do FSB e a unidade Shahid Kaveh da Guarda Revolucionária foram sancionados em 14/12 pelo Reino Unido e pela União Europeia."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "cyber_ia",
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "outro",
+          "nome": "Governo do Reino Unido (GOV.UK)",
+          "titulo": "UK sanctions Russian spies behind cyber-attack on Britain",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+          "publicado_em": "2026-12-14",
+          "primaria": true
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+          "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "UE sanciona Irã por ataque hacker que atingiu 700 supermercados na França",
+          "url": "https://www.gazetadopovo.com.br/mundo/ue-sanciona-ira-por-ataque-hacker-que-atingiu-700-supermercados-na-franca/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "geopolitica",
+      "titulo": "Hutis ameaçam cercar portos e aeroportos sauditas e coalizão diz ter interceptado drone em Riade",
+      "fato": "Em 14/12, o porta-voz dos hutis ameaçou impor cerco a portos e aeroportos da Arábia Saudita enquanto o ministro da Defesa saudita se reunia com Donald Trump; a coalizão saudita disse ter frustrado ataque de drone a torre em Riade, e a IRNA noticiou o quarto drone saudita derrubado.",
+      "ataque": {
+        "veiculo": "irna",
+        "lado": "eixo_revisionista",
+        "alvo": "outro",
+        "alvo_nome": "Arábia Saudita",
+        "enquadramento": "No título: agência estatal do Irã: apresenta o quarto drone saudita derrubado como êxito das forças iemenitas.",
+        "url": "https://en.irna.ir/news/86349938/Yemeni-forces-shoot-down-fourth-Saudi-Bayraktar-Akinci-drone"
+      },
+      "placar": [],
+      "sem_placar": "Ameaça de cerco é declaração e os ataques reivindicados não têm confirmação independente; não há parada confirmada em porto, oleoduto ou aeroporto saudita.",
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "conflito",
+        "suprimentos"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-13/r1",
+      "fontes": [
+        {
+          "veiculo": "semafor",
+          "titulo": "Houthis threaten escalation as Saudi Arabia's defense chief meets Trump",
+          "url": "https://www.semafor.com/article/12/14/2026/houthis-threaten-a-siege-on-saudi-infrastructure",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "irna",
+          "titulo": "Yemeni forces shoot down fourth Saudi Bayraktar Akinci drone",
+          "url": "https://en.irna.ir/news/86349938/Yemeni-forces-shoot-down-fourth-Saudi-Bayraktar-Akinci-drone",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Rússia anuncia cessar-fogo de Natal e Ano Novo na guerra da Ucrânia",
+      "fato": "Em 14/12, o Exército da Rússia anunciou que respeitará cessar-fogo na Ucrânia durante o Natal e o Ano Novo, segundo o G1 e o O Estado de S. Paulo; a AP, citada pelo Times of Israel, registrou que o premiê britânico Andy Burnham acolheu a notícia dos cessar-fogos de feriado entre Kiev e Moscou.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: informa que a Rússia anunciou cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia.",
+        "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/14/russia-anuncia-cessar-fogo-natal-ano-novo-guerra-ucrania.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Cessar-fogo anunciado ainda não está em vigor; não muda linha de frente nem sanção, e vale no placar só quando começar a ser cumprido.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-11/p2",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+          "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/14/russia-anuncia-cessar-fogo-natal-ano-novo-guerra-ucrania.ghtml",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "estadao",
+          "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+          "url": "https://www.estadao.com.br/internacional/russia-anuncia-cessar-fogo-de-natal-e-de-ano-novo-na-guerra-da-ucrania-npr/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "China’s Xi urges ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+          "url": "https://www.timesofisrael.com/chinas-xi-urges-unfettered-trade-as-g20-summit-opens-under-trump-in-florida/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Gabinete de Israel aprova por unanimidade comissão de inquérito do 7 de outubro",
+      "fato": "Em 14/12, o gabinete do premiê israelense Gadi Eisenkot aprovou por unanimidade comissão estadual de inquérito sobre os ataques de 7 de outubro de 2023, que examina decisões anteriores ao ataque, inclusive as de Benjamin Netanyahu; ele rejeitou o inquérito como maquiagem política.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Benjamin Netanyahu",
+        "enquadramento": "No título: destaca que o inquérito alcança a atuação de Benjamin Netanyahu antes do ataque; o resumo diz que Gadi Eisenkot cumpre promessa central de campanha.",
+        "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+      },
+      "placar": [],
+      "sem_placar": "Comissão aprovada ainda não ouviu testemunhas nem apontou responsável; muda o placar quando concluir.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-13/r4",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Netanyahu rejects Oct. 7 state inquiry as a ‘political whitewash’; bereaved families welcome probe",
+          "url": "https://www.timesofisrael.com/netanyahu-rejects-oct-7-state-inquiry-as-a-political-whitewash-bereaved-families-welcome-probe/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "newsmax",
+          "titulo": "Netanyahu Blasts Oct. 7 Inquiry as Political Whitewash",
+          "url": "https://www.newsmax.com/newsfront/netanyahu-oct-7-inquiry-whitewash/2026/12/14/id/1279493",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "geopolitica",
+      "titulo": "Suprema Corte dos EUA mantém leis que mandam exibir os Dez Mandamentos em escolas",
+      "fato": "Em 14/12, a Suprema Corte dos Estados Unidos recusou os recursos contra decisões que sustentam leis do Texas e da Luisiana que mandam exibir os Dez Mandamentos em salas de aula de escolas públicas; as leis continuam a valer nos dois Estados, embora o tribunal tenha derrubado lei semelhante em 1980.",
+      "ataque": {
+        "veiculo": "guardian",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Suprema Corte dos EUA",
+        "enquadramento": "No título: dá voz aos autores das ações no Texas, que se dizem devastados e condenam a decisão da Suprema Corte.",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
+      },
+      "placar": [],
+      "sem_placar": "Decisão processual mantém leis de dois estados; não cria regra federal nem mexe em preço, contrato ou tema da régua.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "guardian",
+          "titulo": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "US Supreme Court leaves in place rulings allowing Ten Commandments in public schools",
+          "url": "https://www.timesofisrael.com/us-supreme-court-leaves-in-place-rulings-allowing-ten-commandments-in-public-schools/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "fox_news",
+          "titulo": "Supreme Court leaves Ten Commandments mandates intact decades after striking down nearly identical law",
+          "url": "https://www.foxnews.com/politics/supreme-court-leaves-ten-commandments-mandates-intact-decades-after-striking-down-nearly-identical-law",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "geopolitica",
+      "titulo": "Ataque armado mata ao menos 13 em festa no sudoeste da Colômbia",
+      "fato": "Na madrugada de 14/12, homens armados que chegaram em dois caminhões atiraram contra jovens em uma festa em Padilla, no Cauca, na Colômbia, e mataram ao menos 13 pessoas, segundo o presidente Abelardo de la Espriella; El País registra 11 feridos e a TeleSur, 22. Nenhum grupo reivindicou o ataque.",
+      "ataque": {
+        "veiculo": "telesur",
+        "lado": "eixo_revisionista",
+        "alvo": "outro",
+        "alvo_nome": "Abelardo de la Espriella",
+        "enquadramento": "No título: chama o ataque de massacre e o soma a 119 massacres no país em 2026, 38 deles desde a chegada de Abelardo de la Espriella ao governo.",
+        "url": "https://www.telesurtv.net/colombia-masacre-cauca-asesinados-heridos/"
+      },
+      "placar": [],
+      "sem_placar": "Ataque de autores não identificados não muda regra nem controle de território; muda se o governo atribuir a grupo armado e responder com operação.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "el_pais_america",
+          "titulo": "Al menos 13 muertos y 11 heridos en una masacre en Padilla, Cauca",
+          "url": "https://elpais.com/america-colombia/2026-12-14/varios-muertos-y-heridos-en-una-masacre-en-padilla-cauca.html",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "bbc",
+          "titulo": "At least 13 killed in armed attack in Colombia, president says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "telesur",
+          "titulo": "Colombia: masacre en Cauca deja al menos 13 asesinados y 22 heridos",
+          "url": "https://www.telesurtv.net/colombia-masacre-cauca-asesinados-heridos/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "geopolitica",
+      "titulo": "Terremoto de magnitude 5,8 mata ao menos 61 no noroeste da China",
+      "fato": "Na manhã de 14/12, um terremoto de magnitude 5,8 atingiu o noroeste da China e deixou ao menos 61 mortos e 120 feridos, com milhares de casas danificadas, segundo o O Estado de S. Paulo e a Agência Brasil.",
+      "ataque": {
+        "veiculo": "agencia_brasil",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: informa magnitude, número de mortos e casas danificadas no noroeste da China.",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas"
+      },
+      "placar": [],
+      "sem_placar": "Terremoto não é ato de player nem mexe em rota, porto ou preço de insumo; nada a medir no placar.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "agencia_brasil",
+          "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "estadao",
+          "titulo": "Terremoto de magnitude 5,8 deixa ao menos 61 mortos na China",
+          "url": "https://www.estadao.com.br/internacional/terremoto-de-magnitude-58-deixa-ao-menos-mortos-na-china-npr/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "ia",
+      "titulo": "Invasões com ferramenta de IA atingem ao menos 80 sistemas do governo dos EUA",
+      "fato": "Em 14/12, as firmas SOCRadar e InfraWatch relataram invasões a pelo menos 80 sistemas do governo americano com a ferramenta de inteligência artificial Artex, por falha em servidor da Microsoft; a Reuters citou a NASA entre os atingidos, e um pesquisador contou 1.800 servidores sem correção.",
+      "ataque": {
+        "veiculo": "sputnik",
+        "lado": "eixo_revisionista",
+        "alvo": "outro",
+        "alvo_nome": "Governo dos EUA",
+        "enquadramento": "Agência estatal russa: cita que a Reuters relatou dezenas de agências federais americanas atingidas por invasões com IA ao noticiar uma pane da Microsoft, sem dizer que a empresa nega ataque.",
+        "omite": "Não menciona que os invasores deixaram as ferramentas Artex expostas na internet nem que as anotações estavam em chinês.",
+        "url": "https://sputnikglobe.com/20261214/microsoft-investigating-network-outage-affecting-microsoft-365-services-1125247415.html"
+      },
+      "placar": [],
+      "sem_placar": "Invasões a sistemas expostos ainda não pararam serviço essencial nem foram atribuídas a governo; sem efeito medido em player.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "continuacao_de": "2026-12-11/r3",
+      "fontes": [
+        {
+          "veiculo": "techcrunch",
+          "titulo": "A fresh wave of AI-led hacks hit dozens of US government websites",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "sputnik",
+          "titulo": "Microsoft Investigates Network Outage Affecting Microsoft 365 Services",
+          "url": "https://sputnikglobe.com/20261214/microsoft-investigating-network-outage-affecting-microsoft-365-services-1125247415.html",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "ia",
+      "titulo": "Google lança agente Gemini no aplicativo em quatro países",
+      "fato": "Em 14/12, o Google passou a oferecer um agente no aplicativo Gemini, gratuito e em conversa contínua, para usuários nos Estados Unidos, Canadá, Austrália e Coreia do Sul, segundo o TechCrunch; o Wired descreve a ferramenta como resposta à Muse, agente da Meta.",
+      "ataque": {
+        "veiculo": "wired",
+        "lado": "ordem_global",
+        "alvo": "meta",
+        "enquadramento": "No título: apresenta o agente do Google como desafio à Muse da Meta e, no resumo, como marco do fim de um modelo anterior de assistente.",
+        "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+      },
+      "placar": [],
+      "sem_placar": "Lançamento de produto não muda lei, contrato nem preço; muda quando o agente passar a executar tarefas com efeito medido.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "wired",
+          "titulo": "Google Takes on Meta’s Muse With Gemini Agent",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "ia",
+      "titulo": "OpenAI libera no ChatGPT controle do computador por voz",
+      "fato": "Em 14/12, a OpenAI começou a liberar o Skydive, função do aplicativo de computador do ChatGPT que opera o computador a partir de voz e vídeo ao vivo, segundo o TechCrunch e o The Decoder; o G1 informa que a empresa promete velocidade 26 vezes maior que a do ChatGPT.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove a OpenAI: apresenta a ferramenta que obedece à voz e a promessa de ser 26 vezes mais rápida que o ChatGPT.",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Lançamento de produto não muda lei, contrato nem preço; a promessa de velocidade é afirmação da empresa.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "the_decoder",
+          "titulo": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "ia",
+      "titulo": "Wall Street recomenda compra da Anthropic e Amodei minimiza risco de extinção",
+      "fato": "Em 14/12, 46 de 50 bancos e casas de análise passaram a recomendar a compra das ações da Anthropic, segundo o Financial Times; o chefe Dario Amodei disse que a chance de a inteligência artificial causar a extinção humana é bem menor que 10%, contra estimativa maior de pesquisador da casa.",
+      "ataque": {
+        "veiculo": "ft",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título: promove a Anthropic: dá conta de que 46 de 50 bancos e casas de análise abriram cobertura com recomendação de compra.",
+        "url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1"
+      },
+      "placar": [],
+      "sem_placar": "Recomendação de analistas não é contrato nem mudança de regra, e declaração de executivo é discurso; nada mudou em lei ou preço.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "ft",
+          "titulo": "Wall Street banks bullish on Anthropic as quiet period ends",
+          "url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "newsmax",
+          "titulo": "Anthropic CEO Downplays Colleague's AI Doom Odds, Calls for 'Speed Limit'",
+          "url": "https://www.newsmax.com/newsfront/anthropic-ai-artificial-intelligence/2026/12/14/id/1279492",
+          "publicado_em": "2026-12-14"
+        },
+        {
+          "veiculo": "sputnik",
+          "titulo": "Anthropic CEO Says Risk of AI Causing Human Extinction Well Below 10%",
+          "url": "https://sputnikglobe.com/20261214/anthropic-ceo-says-risk-of-ai-causing-human-extinction-well-below-10-1125245607.html",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "centro_atlantico",
+      "saldo": 2,
+      "narrativa": 0,
+      "frase": "Ganharam com as sanções britânica e europeia a unidades cibernéticas de Rússia e Irã, e cobraram de Putin o fim da guerra no G20."
+    },
+    {
+      "partido": "bancada_talento",
+      "saldo": 0,
+      "narrativa": -1,
+      "frase": "Levaram crítica de dependência de plataformas na pane da Meta, que deixou WhatsApp e Instagram fora do ar por horas."
+    },
+    {
+      "partido": "soberanistas",
+      "saldo": 0,
+      "narrativa": -1,
+      "frase": "Saíram mal na narrativa do primeiro dia do G20: veículos do campo da ordem lembram a fraqueza de Donald Trump depois da perda do Congresso."
+    },
+    {
+      "partido": "eixo_revisionista",
+      "saldo": -2,
+      "narrativa": -1,
+      "frase": "Perderam na prática e na narrativa: Rússia cobrada no G20 e sancionada pelo Reino Unido; Irã sancionado pela União Europeia, segundo a Gazeta do Povo."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [
+    {
+      "edicao": "2026-12-07",
+      "item": "p1",
+      "pergunta": "Veículo do campo da ordem ou o Comando Central dos EUA confirmará até 14/12 que petroleiro afundou ou ficou parado em Ormuz?",
+      "resposta": "nao",
+      "texto": "Até 14/12, só agências iranianas e russas falaram em petroleiros em chamas em Ormuz; a Tasnim noticiou que a Guarda Revolucionária zombou da negação do Comando Central, e nenhum veículo do campo da ordem confirmou navio afundado ou parado.",
+      "url": "https://www.tasnimnews.ir/en/news/2026/12/14/3772338/irgc-spokesman-mocks-centcom-s-denial-of-sea-mine-incidents-in-hormuz"
+    }
+  ],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 24,
+    "feeds_ok": 116,
+    "feeds_falhos": 19,
+    "paginas_lidas": 10,
+    "buscas": 4,
+    "minutos": 19,
+    "injecoes_ignoradas": 2,
+    "candidatos": [
+      {
+        "id": "marrocos",
+        "nome": "Marrocos",
+        "motivo": "Nomeou em 14/12 a primeira embaixadora em Israel, por comunicado da corte real; principal p3; sem ficha na régua e sem página de DNA aberta."
+      },
+      {
+        "id": "arabia_saudita",
+        "nome": "Arábia Saudita",
+        "motivo": "Alvo de ameaça hutis de cerco a portos e aeroportos; Donald Trump pediu sua adesão aos Acordos de Abraão e o príncipe herdeiro ficou fora do G20; sem ficha."
+      },
+      {
+        "id": "reino_unido",
+        "nome": "Reino Unido",
+        "motivo": "Sancionou o Centro 16 do FSB russo e atribuiu à Rússia ataque cibernético ao setor de energia; Andy Burnham cobrou de Putin no G20; radar r1; sem ficha."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutis (Ansar Allah)",
+        "motivo": "Ameaçaram cercar portos e aeroportos sauditas, e a coalizão saudita diz ter interceptado drone em Riade; radar r2; sem ficha."
+      },
+      {
+        "id": "microsoft",
+        "nome": "Microsoft",
+        "motivo": "Duas panes em um mês (Azure e Microsoft 365) e falha de servidor web explorada em invasões a sistemas do governo dos EUA; principal p2 e radar r8; sem ficha."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "GOV.UK (gov.uk)"
+    ],
+    "limites": "A busca na web falhou: cota do provedor esgotada e desafio anti-robô no DuckDuckGo (4 tentativas, 2 com desafio). Guardian e New York Times deram HTTP 403. A sanção da União Europeia ao Irã tem uma só fonte (Gazeta do Povo). Petroleiros em chamas em Ormuz só em agências do Eixo Revisionista: ficaram na leitura de energia. Redsys, STF 5x2, Hezbollah e F-35 à Turquia ficaram fora pelo teto do radar. A pane da Microsoft não virou gatilho: duração e alcance abertos. Sem boa notícia consumada."
+  }
+}

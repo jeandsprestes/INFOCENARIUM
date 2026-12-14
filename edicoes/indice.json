@@ -1,7 +1,46 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T21:25:23Z",
+  "atualizado_em": "2026-12-14T21:30:50Z",
   "edicoes": [
+    {
+      "data": "2026-12-14",
+      "arquivo": "edicoes/2026-12-14.json",
+      "texto": "edicoes/2026-12-14.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 1,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "centro_atlantico": 2,
+        "bancada_talento": 0,
+        "soberanistas": 0,
+        "eixo_revisionista": -2
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 84.77,
+        "wti": 77.2,
+        "gas_natural": 3.97,
+        "trigo": 205.9,
+        "milho": 174.8,
+        "soja": 463.4,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.7407,
+        "ouro": 3743.7,
+        "vix": 23.25
+      },
+      "resumo": "G20 abre em Miami com cobrança a Putin e jantar de Trump com Xi na terça; pane tira WhatsApp, Instagram e serviços da Microsoft do ar; Marrocos nomeia primeira embaixadora em Israel e Reino Unido sanciona unidade do FSB",
+      "gerada_em": "2026-12-14T21:30:50Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-13",
       "arquivo": "edicoes/2026-12-13.json",
