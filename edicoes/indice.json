@@ -1,7 +1,44 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T21:30:50Z",
+  "atualizado_em": "2026-12-15T21:28:00Z",
   "edicoes": [
+    {
+      "data": "2026-12-15",
+      "arquivo": "edicoes/2026-12-15.json",
+      "texto": "edicoes/2026-12-15.md",
+      "estado": "completa",
+      "nivel": 2,
+      "tendencia": "estavel",
+      "niveis": {
+        "energia": 2,
+        "alimentos": 1,
+        "cambio": 1,
+        "suprimentos": 1,
+        "conflito": 2,
+        "cyber_ia": 2
+      },
+      "saldos": {
+        "soberanistas": 2,
+        "ordem_global": 0
+      },
+      "eixos": {},
+      "indicadores": {
+        "brent": 84.78,
+        "wti": 77.52,
+        "gas_natural": 3.94,
+        "trigo": 204.5,
+        "milho": 175.2,
+        "soja": 459.5,
+        "fao_ffpi": 132.0,
+        "usd_brl": 5.7407,
+        "ouro": 3689.6,
+        "vix": 24.61
+      },
+      "resumo": "G20 publica declaração sem o Brasil e sem citar a guerra na Ucrânia; Brasil, México e Canadá abrem cooperação e Canadá inicia acordo comercial; Colômbia rompe com Cuba e Nicarágua; Venezuela liberta presos políticos",
+      "gerada_em": "2026-12-15T21:28:00Z",
+      "exemplo": false,
+      "corrigida_em": []
+    },
     {
       "data": "2026-12-14",
       "arquivo": "edicoes/2026-12-14.json",

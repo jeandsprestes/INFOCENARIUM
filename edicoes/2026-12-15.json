@@ -1,0 +1,1096 @@
+{
+  "versao": 1,
+  "data": "2026-12-15",
+  "gerada_em": "2026-12-15T21:28:00Z",
+  "estado": "completa",
+  "resumo": "G20 publica declaração sem o Brasil e sem citar a guerra na Ucrânia; Brasil, México e Canadá abrem cooperação e Canadá inicia acordo comercial; Colômbia rompe com Cuba e Nicarágua; Venezuela liberta presos políticos",
+  "alerta": {
+    "nivel": 2,
+    "tendencia": "estavel",
+    "motivo": "Em 15/12, hutis disseram ter atacado refinaria em Riade e o Irã disse que dois petroleiros pegaram fogo ao atingir minas perto de Ormuz, sem confirmação de parada de operação; a Colômbia rompeu relações diplomáticas com Cuba e Nicarágua; e a Declaração de Doral saiu sem o Brasil e sem mencionar a guerra na Ucrânia.",
+    "dominios": [
+      {
+        "id": "energia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "energia.2",
+            "ref": "r3",
+            "texto": "Em 15/12, hutis disseram ter atacado refinaria de petróleo em Riade, e a coalizão liderada pela Arábia Saudita disse ter freado drone na cidade."
+          },
+          {
+            "criterio": "energia.2",
+            "ref": "r4",
+            "texto": "Em 15/12, a Guarda Revolucionária do Irã disse que dois petroleiros pegaram fogo ao atingir minas ao norte de Khasab, no Estreito de Ormuz."
+          }
+        ],
+        "leitura": "Em 15/12, hutis disseram ter atacado refinaria e o Irã disse que dois petroleiros pegaram fogo em Ormuz, sem confirmação de parada pelo campo da ordem. O Brent caiu 5,7% em sete dias, a US$ 84,78. Petróleo mais caro lá fora encarece diesel e gasolina importados; diesel caro encarece frete e comida.",
+        "vigiar": "Confirmação, por veículo do campo da ordem, de refinaria, porto ou navio parado na Arábia Saudita ou em Ormuz, ou alta de 10% ou mais do Brent em sete dias."
+      },
+      {
+        "id": "alimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-11-23",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Nenhuma restrição nova de exportação em 15/12; a Declaração de Doral repudiou o uso de comida como arma. Até 14/12, o trigo caiu 4,0%, o milho 2,9% e a soja 0,3% em sete dias. Trigo e fertilizante o Brasil compra de fora; alta ou falta lá chega ao pão e à safra seguinte.",
+        "vigiar": "Anúncio de restrição à exportação de grão ou de fertilizante por grande exportador, ou alta de 5% ou mais em sete dias em trigo, milho ou soja."
+      },
+      {
+        "id": "cambio",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-11",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Sem medida nova contra o Brasil em 15/12: a Declaração de Doral não traz tarifa, e Lula abriu negociação comercial com o Canadá. O dólar está a R$ 5,7407 em 11/12, alta de 0,8% em sete dias, segundo o Banco Central; o G1 noticiou fechamento a R$ 5,77 em 15/12. Dólar mais caro encarece o importado.",
+        "vigiar": "Anúncio de tarifa ou sanção dos Estados Unidos contra o Brasil em resposta ao acordo com Canadá e México, ou alta de 1,5% ou mais do dólar em um dia."
+      },
+      {
+        "id": "suprimentos",
+        "nivel": 1,
+        "tendencia": "estavel",
+        "desde": "2026-12-10",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Faltou o frete marítimo em 15/12. A Declaração de Doral, apoiada por China e União Europeia, pediu navegação livre em Ormuz, Bab el-Mandeb e Mar Negro e repudiou restrição desnecessária à exportação. Rota desviada ou porto parado atrasa peça, chip, remédio e fertilizante, e encarece o frete.",
+        "vigiar": "Entrada em vigor de controle de exportação sobre insumo crítico por grande economia, ou bloqueio ou greve em grande porto."
+      },
+      {
+        "id": "conflito",
+        "nivel": 2,
+        "tendencia": "subindo",
+        "desde": "2026-12-15",
+        "sem_preco": [],
+        "gatilhos": [
+          {
+            "criterio": "conflito.2",
+            "ref": "p2",
+            "texto": "Em 14/12, segundo Telesur e Estadão, a Colômbia rompeu relações diplomáticas com Cuba e Nicarágua e deu 24 horas para os diplomatas saírem."
+          }
+        ],
+        "leitura": "Em 15/12, Cuba repudiou a ruptura decidida pela Colômbia em 14/12, e Rússia e Ucrânia devolveram 500 prisioneiros cada uma na maior troca da guerra. A Declaração de Doral não mencionou a guerra na Ucrânia. Guerra longe chega ao Brasil pelos outros quatro domínios: petróleo, grãos, dólar e rotas.",
+        "vigiar": "Movimento de tropa na fronteira da Colômbia, violação do cessar-fogo de feriado na Ucrânia ou ataque entre Estados que não trocavam fogo."
+      },
+      {
+        "id": "cyber_ia",
+        "nivel": 2,
+        "tendencia": "estavel",
+        "desde": "2026-12-01",
+        "sem_preco": [],
+        "gatilhos": [],
+        "leitura": "Em 14/12, o Reino Unido atribuiu à Rússia ataque cibernético ao seu setor de energia e sancionou a unidade do FSB apontada como responsável. Em 15/12, a pane do Microsoft 365 de 14/12 teve 4 horas e 55 minutos, no aviso final da Microsoft. Pane em banco ou nuvem derruba serviço cotidiano.",
+        "vigiar": "Vazamento de dados de milhões de pessoas confirmado pela empresa, pane de nuvem ou banco por mais de um dia, ou alerta oficial sobre modelo de IA que enganou ou burlou controles."
+      }
+    ]
+  },
+  "indicadores": [
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "dominio": "energia",
+      "valor": 84.78,
+      "unidade": "US$ por barril",
+      "variacao_pct": 0.0,
+      "variacao_7d_pct": -5.7,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@LCO.1"
+      }
+    },
+    {
+      "id": "wti",
+      "nome": "Petróleo WTI (EUA)",
+      "dominio": "energia",
+      "valor": 77.52,
+      "unidade": "US$ por barril",
+      "variacao_pct": 0.4,
+      "variacao_7d_pct": -5.0,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@CL.1"
+      }
+    },
+    {
+      "id": "gas_natural",
+      "nome": "Gás natural nos EUA",
+      "dominio": "energia",
+      "valor": 3.94,
+      "unidade": "US$ por milhão de BTU",
+      "variacao_pct": -0.8,
+      "variacao_7d_pct": 13.3,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@NG.1"
+      }
+    },
+    {
+      "id": "trigo",
+      "nome": "Trigo",
+      "dominio": "alimentos",
+      "valor": 204.5,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.7,
+      "variacao_7d_pct": -4.0,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@W.1"
+      }
+    },
+    {
+      "id": "milho",
+      "nome": "Milho",
+      "dominio": "alimentos",
+      "valor": 175.2,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": 0.2,
+      "variacao_7d_pct": -2.9,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@C.1"
+      }
+    },
+    {
+      "id": "soja",
+      "nome": "Soja",
+      "dominio": "alimentos",
+      "valor": 459.5,
+      "unidade": "US$ por tonelada",
+      "variacao_pct": -0.9,
+      "variacao_7d_pct": -0.3,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@S.1"
+      }
+    },
+    {
+      "id": "fao_ffpi",
+      "nome": "Índice de preços de alimentos da FAO",
+      "dominio": "alimentos",
+      "valor": 132.0,
+      "unidade": "pontos",
+      "variacao_pct": -1.3,
+      "variacao_7d_pct": null,
+      "data": "2026-11-01",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FAO (agência da ONU para a alimentação)",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
+      }
+    },
+    {
+      "id": "usd_brl",
+      "nome": "Dólar em reais",
+      "dominio": "cambio",
+      "valor": 5.7407,
+      "unidade": "R$ por US$",
+      "variacao_pct": 0.1,
+      "variacao_7d_pct": 0.8,
+      "data": "2026-12-11",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json"
+      }
+    },
+    {
+      "id": "dxy",
+      "nome": "Índice do dólar contra outras moedas",
+      "dominio": "cambio",
+      "valor": null,
+      "unidade": "pontos",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+      }
+    },
+    {
+      "id": "ouro",
+      "nome": "Ouro",
+      "dominio": "cambio",
+      "valor": 3689.6,
+      "unidade": "US$ por onça (31,1 g)",
+      "variacao_pct": -1.4,
+      "variacao_7d_pct": -2.5,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "CNBC",
+        "url": "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=@GC.1"
+      }
+    },
+    {
+      "id": "vix",
+      "nome": "Índice de medo da bolsa americana (VIX)",
+      "dominio": "cambio",
+      "valor": 24.61,
+      "unidade": "pontos",
+      "variacao_pct": 5.8,
+      "variacao_7d_pct": 5.8,
+      "data": "2026-12-14",
+      "defasado": false,
+      "confirmado": false,
+      "fonte": {
+        "nome": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-10-01"
+      }
+    },
+    {
+      "id": "frete_seco",
+      "nome": "Frete marítimo de grãos e minério",
+      "dominio": "suprimentos",
+      "valor": null,
+      "unidade": "US$ por cota",
+      "variacao_pct": null,
+      "variacao_7d_pct": null,
+      "data": null,
+      "defasado": true,
+      "confirmado": false,
+      "fonte": {
+        "nome": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BDRY?range=1mo&interval=1d"
+      }
+    }
+  ],
+  "principais": [
+    {
+      "id": "p1",
+      "categoria": "geopolitica",
+      "titulo": "G20 publica Declaração de Doral sem o Brasil e sem citar a guerra na Ucrânia",
+      "fato": "Em 15/12, a Casa Branca publicou a “Declaração de Doral”, texto de encerramento da cúpula do G20 (grupo das 20 maiores economias), assinado por 19 integrantes do grupo, entre eles China, Rússia e União Europeia, e endossado por 17 países convidados. Brasil e África do Sul não constam. O texto não menciona a guerra entre Rússia e Ucrânia nem mudanças climáticas. Donald Trump anunciou o acordo às 14h30 (horário local) e passou a presidência ao Reino Unido, que recebe a cúpula em 2027.",
+      "nao_confirmado": [
+        "Segundo fontes da diplomacia brasileira ouvidas pelo G1, o Brasil não reconhece o documento como declaração final do G20, porque as decisões do grupo dependem de consenso."
+      ],
+      "ataques": [
+        {
+          "veiculo": "g1_globo",
+          "lado": "ordem_global",
+          "alvo": "trump",
+          "enquadramento": "Chama o texto de declaração “divulgada pelos EUA” e diz, com fontes anônimas da diplomacia brasileira, que o Brasil não o reconhece como declaração final do G20; destaca que ele não menciona a guerra na Ucrânia.",
+          "omite": "Não informa que a África do Sul também ficou fora da lista de endossos.",
+          "url": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
+        },
+        {
+          "veiculo": "casa_branca",
+          "lado": "soberanistas",
+          "alvo": "nenhum",
+          "enquadramento": "Promove Donald Trump: chama a cúpula de “histórica”, saúda o retorno ao básico da presidência americana e troca “inteligência artificial” por “Superinteligência”, por deferência à presidência do grupo.",
+          "omite": "Não explica por que Brasil e África do Sul não constam da lista.",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+        },
+        {
+          "veiculo": "jovem_pan",
+          "lado": "soberanistas",
+          "alvo": "lula",
+          "enquadramento": "Destaca que Donald Trump anunciou o acordo entre os líderes e que o Brasil ficou fora da lista de endossos; informa que o texto não trouxe a ressalva brasileira sobre clima que constava do rascunho.",
+          "omite": "Não traz posição do Palácio do Planalto sobre a ausência do Brasil na lista.",
+          "url": "https://jovempan.com.br/colunistas/eliseu-caetano/trump-anuncia-declaracao-de-doral-no-fim-do-g20-e-brasil-fica-fora-da-lista-de-endossos"
+        }
+      ],
+      "realmente": "As capas vendem a Declaração de Doral como vitória de Donald Trump: 19 integrantes do G20 (grupo das 20 maiores economias) e 17 convidados endossando um texto escrito pela Casa Branca, no resort do anfitrião. O chão mostra três coisas que ficaram de fora da manchete. Primeiro, o texto não é de consenso: o documento se diz de um fórum “baseado em consenso”, mas Brasil e África do Sul não constam, e a diplomacia brasileira não o reconhece como declaração final. Segundo, pesa menos do que parece: não há tarifa, sanção nem prazo em nenhuma linha; há pedido de navegação livre em Ormuz, Bab el-Mandeb e Mar Negro e repúdio a restrição à exportação. Terceiro, a frase que explica o isolamento do Brasil é de energia: cada país tem “direito soberano” de escolher sua matriz, e a expressão mudanças climáticas não aparece. Em ganho medido, Trump levou as 19 assinaturas ao lado de China, Rússia e União Europeia, depois de perder o Congresso; Lula levou a defesa do Acordo de Paris e nenhuma assinatura. Ninguém cedeu nada medido. Na assembleia, a coalizão é nova e desconfortável: China, Rússia, França, Alemanha, Canadá e México assinaram o mesmo papel dos Estados Unidos, e só Brasil e África do Sul ficaram fora. O Time da Mudança da ordem avança: a decisão foi tomada por fora da regra do consenso, e a instituição não decidiu. O que derruba esta leitura: se o Brasil endossar o texto até 31/12, ou se Casa Branca e Planalto divulgarem nota conjunta sobre ele.",
+      "na_pratica": [
+        "Donald Trump: 19 integrantes do G20 e 17 países convidados endossaram em 15/12 a Declaração de Doral, publicada pela Casa Branca.",
+        "Lula: ficou fora da lista de endossos, ao lado só da África do Sul.",
+        "Nenhuma tarifa, sanção ou prazo entrou no texto; a presidência do G20 passou ao Reino Unido para 2027, com cúpula em Manchester em novembro."
+      ],
+      "no_brasil": "Nada muda de imediato. A Declaração de Doral pede navegação livre em Ormuz, Bab el-Mandeb e Mar Negro e repudia restrição à exportação: é o que sustenta o preço do petróleo, do trigo e do fertilizante importados. E o Brasil ficou fora.",
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "voto",
+          "porque": "Donald Trump: publicou a Declaração de Doral com o endosso de 19 integrantes do G20 e de 17 convidados, sem mencionar a guerra na Ucrânia nem mudanças climáticas."
+        },
+        {
+          "partido": "ordem_global",
+          "efeito": "perde",
+          "forca": 2,
+          "evidencia": "voto",
+          "porque": "Lula: ficou fora da Declaração de Doral, endossada pelos outros 19 integrantes do G20, entre eles Canadá, México, China, Rússia e União Europeia; só a África do Sul ficou com o Brasil."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "energia",
+        "suprimentos"
+      ],
+      "vigiar": [
+        "O Brasil endossará a Declaração de Doral até 31/12?",
+        "A presidência britânica do G20 incluirá mudanças climáticas entre as prioridades do ano até 14/01?"
+      ],
+      "confianca": "alta",
+      "continuacao_de": "2026-12-14/p1",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "G20 divulga declaração sem mencionar guerra na Ucrânia; Brasil não assina o documento",
+          "url": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "casa_branca",
+          "titulo": "Doral Declaration",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "publicado_em": "2026-12-15",
+          "primaria": true
+        },
+        {
+          "veiculo": "jovem_pan",
+          "titulo": "Trump anuncia Declaração de Doral no fim do G20, e Brasil fica fora da lista de endossos",
+          "url": "https://jovempan.com.br/colunistas/eliseu-caetano/trump-anuncia-declaracao-de-doral-no-fim-do-g20-e-brasil-fica-fora-da-lista-de-endossos",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoria": "geopolitica",
+      "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+      "fato": "O presidente da Colômbia, Abelardo de la Espriella, anunciou a ruptura das relações diplomáticas com Cuba e Nicarágua, a que chamou de regimes autoritários, e deu 24 horas para o pessoal diplomático dos dois países deixar o país. A chancelaria cubana repudiou a decisão em nota de 15/12 e a chamou de subordinação ao governo americano. No mesmo discurso, o presidente anunciou corte de gasto de 3,2 trilhões de pesos (US$ 910 milhões). Telesur e Estadão datam o anúncio de 14/12; a DW, de 13/12.",
+      "nao_confirmado": [
+        "Segundo a DW, o anúncio foi feito no domingo, 13/12; Telesur e Estadão datam o anúncio de segunda-feira, 14/12."
+      ],
+      "ataques": [
+        {
+          "veiculo": "dw",
+          "lado": "centro_atlantico",
+          "alvo": "outro",
+          "alvo_nome": "Cuba e Nicarágua",
+          "enquadramento": "No título: registra o corte de relações; no texto, chama os dois países de regimes autoritários, dá em seguida a versão de Cuba, de “subordinação clara” a Washington, e liga a decisão ao embargo americano de petróleo à ilha.",
+          "omite": "Não traz a nota da chancelaria cubana de 15/12.",
+          "url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434"
+        },
+        {
+          "veiculo": "telesur",
+          "lado": "eixo_revisionista",
+          "alvo": "trump",
+          "enquadramento": "Reproduz a nota da chancelaria cubana: a ruptura é “infundada e absurda” e um “ato de subordinação total” aos Estados Unidos, cuja política contra Cuba é “agressiva e genocida”; diz que o presidente colombiano trai os princípios da região.",
+          "omite": "Não traz o corte de gasto público anunciado no mesmo discurso do presidente colombiano.",
+          "url": "https://www.telesurtv.net/cuba-ruptura-relaciones-colombia-subordinacion-eeuu/"
+        },
+        {
+          "veiculo": "rt",
+          "lado": "eixo_revisionista",
+          "alvo": "outro",
+          "alvo_nome": "Governo da Colômbia",
+          "enquadramento": "No título: chama o presidente da Colômbia de aliado de Donald Trump ao noticiar a ruptura com Cuba e Nicarágua.",
+          "url": "https://rt-english.com/news/650189-colombia-cuba-nicaragua-diplomatic-ties/"
+        }
+      ],
+      "realmente": "As manchetes resumem a notícia como “aliado de Trump rompe com Cuba e Nicarágua”. O chão mostra que o ato é do presidente colombiano e vem de promessa de campanha: Abelardo de la Espriella anunciou a ruptura em discurso televisionado e deu 24 horas de prazo aos diplomatas. O que ninguém pôs na manchete é a conta no mesmo discurso: corte de gasto de 3,2 trilhões de pesos, cerca de US$ 910 milhões, que se soma aos 13,8 trilhões de outubro. Cuba respondeu por nota da chancelaria, chamou a ruptura de subordinação a Washington e lembrou que sediou por décadas as conversas de paz colombianas, inclusive o acordo de 2016 com a FARC (guerrilha colombiana). Em ganho medido, o presidente colombiano levou o cumprimento de promessa e a agenda de corte de gasto; o governo americano levou o alinhamento sem assinar nada; Cuba e Nicarágua perderam duas embaixadas. Ninguém cedeu dinheiro, tarifa nem território. Na assembleia, é a coalizão de costume das Américas: governo de direita alinhado a Washington de um lado, Cuba e Nicarágua do outro, e nenhum dos veículos lidos traz posição do governo brasileiro. O que derruba esta leitura de ruptura sem consequência prática: se a fronteira com a Venezuela ou o Caribe receberem tropa, então a Colômbia deixa de ser caso diplomático e vira caso de conflito.",
+      "na_pratica": [
+        "Colômbia: relações diplomáticas com Cuba e Nicarágua rompidas, com 24 horas para os diplomatas saírem.",
+        "Colômbia: corte de gasto de 3,2 trilhões de pesos (US$ 910 milhões) anunciado no mesmo discurso; com o corte de outubro, chega a 17,06 trilhões de pesos.",
+        "Cuba: nota da chancelaria repudiando a ruptura; nenhuma retaliação anunciada até 15/12."
+      ],
+      "no_brasil": "Não há efeito medido no Brasil em 15/12. O caminho é a fronteira: a Colômbia é vizinha do Brasil; se a ruptura vierar fechamento de fronteira ou tropa na região, chega aqui pelo fluxo de gente e pelos preços da vizinhança.",
+      "placar": [
+        {
+          "partido": "soberanistas",
+          "efeito": "perde",
+          "forca": 1,
+          "evidencia": "narrativa",
+          "porque": "A Telesur reproduz a nota cubana que chama a ruptura de “subordinación total” aos Estados Unidos, e a RT abre com “aliado de Trump”: os dois usam o fato contra o governo de Donald Trump."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "vigiar": [
+        "A Colômbia e Cuba restabelecerão relações diplomáticas até 14/01?",
+        "Outro governo da América Latina romperá relações com Cuba ou Nicarágua até 14/01?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "dw",
+          "titulo": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+          "url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "telesur",
+          "titulo": "Cuba repudia ruptura de relaciones de Colombia y denuncia subordinación estadounidense",
+          "url": "https://www.telesurtv.net/cuba-ruptura-relaciones-colombia-subordinacion-eeuu/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+          "url": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "estadao",
+          "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+          "url": "https://www.estadao.com.br/internacional/colombia-rompe-relacoes-diplomaticas-cuba-nicaragua-npr/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "rt",
+          "titulo": "Trump ally severs ties with Cuba and Nicaragua",
+          "url": "https://rt-english.com/news/650189-colombia-cuba-nicaragua-diplomatic-ties/",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoria": "geopolitica",
+      "titulo": "Brasil, México e Canadá abrem cooperação e Canadá inicia acordo comercial com o Brasil",
+      "fato": "Em 15/12, na margem do G20 (grupo das 20 maiores economias), Lula, a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, divulgaram declaração conjunta com nova estrutura de cooperação em comércio, minerais críticos, segurança alimentar e democracia, e marcaram cúpula dos três para 2027. Brasil e Canadá anunciaram o início formal de negociações de um acordo comercial. Em 2025, os dois importaram US$ 14,9 bilhões do Brasil, cerca de 40% do que os Estados Unidos.",
+      "nao_confirmado": [
+        "Segundo diplomatas e especialistas ouvidos pela BBC News Brasil, o governo brasileiro espera concluir o acordo com o Canadá em até seis meses; o acordo com o México demoraria mais."
+      ],
+      "ataques": [
+        {
+          "veiculo": "g1_globo",
+          "lado": "ordem_global",
+          "alvo": "trump",
+          "enquadramento": "Enquadra o encontro como contraponto a Trump e abre com a frase de Lula “Não estamos apenas chorando”; dá os números do bloco, 383 milhões de habitantes e PIB de US$ 6,3 trilhões, e lembra que nenhum dos três entra no Escudo das Américas.",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "lado": "centro_atlantico",
+          "alvo": "trump",
+          "enquadramento": "No título: usa “driblar” o tarifaço de Trump; ouve diplomatas e professores que leem o encontro como resposta à política comercial americana e lembram que Trump já ameaçou retaliar a União Europeia por negociar com o Canadá.",
+          "omite": "Não traz o comunicado do ministro do Comércio do Canadá nem diz que a declaração final do G20 sairia sem o Brasil.",
+          "url": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "lado": "soberanistas",
+          "alvo": "lula",
+          "enquadramento": "Abre com a vinheta “Resposta a Trump?” e destaca no título que os acordos são “à margem do Mercosul”; reproduz a frase de Lula na rede X e a nota do ministro canadense, em contraponto às alianças de Trump com governos latino-americanos.",
+          "omite": "Não traz a expectativa do governo brasileiro de concluir o acordo com o Canadá em até seis meses nem os números do comércio entre Brasil e Canadá.",
+          "url": "https://www.gazetadopovo.com.br/mundo/g20-lula-abre-negociacoes-mexico-canada-acordo-comercial-seguranca/"
+        }
+      ],
+      "realmente": "As capas vendem o encontro como um bloco de vizinhos contra Trump, na cidade do anfitrião. O chão mostra menos do que a foto e mais do que o título. Menos: nenhuma tarifa mudou; o que existe é uma declaração conjunta de três líderes, um plano de trabalho a ser feito por ministros e uma cúpula marcada para 2027. Mais: o Canadá abriu negociação formal de acordo de livre-comércio com o Brasil, por comunicado do seu ministro do Comércio, e a conta em jogo é medida: Canadá e México compraram US$ 14,9 bilhões do Brasil em 2025, cerca de 40% do que os Estados Unidos compraram. Quem levou o quê: Lula levou o início da diversificação de mercado e o discurso contra o tarifaço; Mark Carney levou a porta para um mercado de mais de 200 milhões de pessoas; Claudia Sheinbaum levou a declaração conjunta, sem acordo comercial, que está mais distante segundo diplomatas ouvidos pela BBC. Fora da mesa ficou o Mercosul: as conversas com o Canadá começaram em 2018 por dentro do bloco e agora seguem sozinhas. Na assembleia, a coalizão é de interesse, não de partido: três países tarifados no mesmo hemisfério, e nenhum deles entra no Escudo das Américas de Trump. O que derruba esta leitura de arranjo sem entrega: se Trump anunciar retaliação aos três até 14/01, ou se a primeira rodada Brasil–Canadá não acontecer no mesmo prazo.",
+      "na_pratica": [
+        "Brasil e Canadá: início formal das negociações de acordo comercial, anunciado em 15/12.",
+        "Brasil, México e Canadá: declaração conjunta com nova estrutura de cooperação e cúpula dos três em 2027.",
+        "Nenhuma tarifa mudou em 15/12; a tarifa adicional de 10% recomendada pelo Representante Comercial dos Estados Unidos no fim de novembro segue como recomendação."
+      ],
+      "no_brasil": "Nada se mede em 15/12. O caminho é o comércio: o acordo com o Canadá só muda preço quando for assinado, e diplomatas ouvidos pela BBC falam em até seis meses. Hoje, os dois vizinhos compram do Brasil cerca de 40% do que os Estados Unidos.",
+      "placar": [
+        {
+          "partido": "ordem_global",
+          "efeito": "ganha",
+          "forca": 2,
+          "evidencia": "contrato",
+          "porque": "Lula: assinou com México e Canadá declaração conjunta de cooperação e abriu a negociação formal de acordo de livre-comércio com o Canadá, que importou US$ 7,2 bilhões do Brasil em 2025."
+        }
+      ],
+      "vetores": [],
+      "dominios": [
+        "cambio",
+        "suprimentos"
+      ],
+      "vigiar": [
+        "Donald Trump anunciará retaliação comercial ao Brasil, ao México ou ao Canadá até 14/01?",
+        "Brasil e Canadá farão a primeira rodada formal de negociação do acordo comercial até 14/01?",
+        "O Mercosul publicará nota crítica à negociação individual do Brasil com o Canadá até 31/12?"
+      ],
+      "confianca": "alta",
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Encontro entre Lula e líderes do México e do Canadá tem críticas à política de Trump: 'Não estamos apenas chorando'",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "bbc_brasil",
+          "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump: 'Não estamos apenas chorando pelo que perdemos'",
+          "url": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "No G20, Lula abre negociações com México e Canadá para acordos à margem do Mercosul",
+          "url": "https://www.gazetadopovo.com.br/mundo/g20-lula-abre-negociacoes-mexico-canada-acordo-comercial-seguranca/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "telesur",
+          "titulo": "México, Brasil y Canadá acuerdan marco de cooperación trilateral en el G20",
+          "url": "https://www.telesurtv.net/mexico-brasil-canada-cooperacion-trilateral-g20/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "wsj",
+          "titulo": "On Trump’s Own Turf, Canada, Mexico and Brazil Seek to Reduce Reliance on U.S.",
+          "url": "https://www.wsj.com/world/americas/on-trumps-own-turf-canada-mexico-and-brazil-seek-to-reduce-reliance-on-u-s-f4d805a4?mod=rss_worldnews",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "id": "r1",
+      "categoria": "geopolitica",
+      "titulo": "Venezuela perdoa mais de 1.000 pessoas e liberta ao menos 141 presos políticos",
+      "fato": "O governo da Venezuela decretou perdão a mais de 1.000 pessoas detidas em protestos políticos, o maior da história do país, segundo a presidente encargada, Delcy Rodríguez; mais de 141 presos políticos foram libertados nas horas seguintes, segundo grupo de defesa citado pela BBC em 15/12.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "Governo da Venezuela",
+        "enquadramento": "No título e no resumo: dá o número de perdoados e avisa, com grupos de direitos humanos, que a repressão do Estado segue.",
+        "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+      },
+      "placar": [],
+      "sem_placar": "Perdão é fato consumado, mas a Venezuela não tem ficha na régua e nenhum player da régua agiu.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "boa_noticia": true,
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "bbc",
+          "titulo": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "breitbart",
+          "titulo": "Venezuela Pardons 1,000+ Political Dissidents in Christmas Amnesty",
+          "url": "https://www.breitbart.com/latin-america/2026/12/15/sec-rubio-announces-freedom-for-all-political-prisoners-in-venezuela/",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "categoria": "geopolitica",
+      "titulo": "Rússia e Ucrânia devolvem cada uma 500 prisioneiros de guerra na maior troca do conflito",
+      "fato": "Em 15/12, a Ucrânia recebeu de volta 500 prisioneiros de guerra e a Rússia outros 500, confirmado pelos dois países; a segunda rodada está marcada para 16/12. É a maior troca da guerra. A lateral da página traz a manchete de ataque com mísseis russos a Kiev durante a troca, não aberta.",
+      "ataque": {
+        "veiculo": "kyiv_independent",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "Promove a Ucrânia: abre com o anúncio de Volodymyr Zelensky e o número de 500, conta a espera dos familiares na fronteira e chama a troca de “maior desta guerra”.",
+        "omite": "Não desenvolve, nesta página, o ataque com mísseis a Kiev noticiado na sua lateral.",
+        "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+      },
+      "placar": [],
+      "sem_placar": "Troca de 500 por 500: nenhum dos dois lados levou vantagem medida; a guerra segue.",
+      "vetores": [],
+      "dominios": [
+        "conflito"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "kyiv_independent",
+          "titulo": "'Largest exchange of this war': 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts",
+          "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "meduza",
+          "titulo": "Russia and Ukraine each free 500 POWs in first stage of what could become war’s largest prisoner swap",
+          "url": "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "daily_sabah",
+          "titulo": "Russia, Ukraine exchange 500 POWs in first stage of swap",
+          "url": "https://www.dailysabah.com/world/europe/russia-ukraine-exchange-500-pows-in-first-stage-of-swap",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "categoria": "geopolitica",
+      "titulo": "Hutis dizem ter atacado refinaria em Riade; coalizão saudita diz ter freado drone",
+      "fato": "Em 15/12, os hutis disseram ter lançado ataques contra uma refinaria em Riade, segundo o Middle East Eye; a coalizão liderada pela Arábia Saudita disse ter freado um drone na cidade, segundo a CGTN. Nenhum dano nem parada de operação foi confirmado por veículo do campo da ordem.",
+      "ataque": {
+        "veiculo": "cgtn",
+        "lado": "eixo_revisionista",
+        "alvo": "outro",
+        "alvo_nome": "Hutis",
+        "enquadramento": "No título e no resumo: reproduz o comunicado da coalizão saudita de que uma tentativa de ataque com drone dos hutis foi freada em Riade.",
+        "url": "https://news.cgtn.com/news/2026-12-15/Saudi-led-coalition-says-it-foiled-Houthi-drone-attack-in-Riyadh-1SSVn3qTckM/p.html"
+      },
+      "placar": [],
+      "sem_placar": "Só declarações dos dois lados: sem dano confirmado, ninguém ganha nem perde medido.",
+      "vetores": [],
+      "dominios": [
+        "energia"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-14/r2",
+      "fontes": [
+        {
+          "veiculo": "cgtn",
+          "titulo": "Saudi-led coalition says it foiled Houthi drone attack in Riyadh",
+          "url": "https://news.cgtn.com/news/2026-12-15/Saudi-led-coalition-says-it-foiled-Houthi-drone-attack-in-Riyadh-1SSVn3qTckM/p.html",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Yemen's Houthis say they attacked Saudi oil refinery in Riyadh",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "rt",
+          "titulo": "Saudi airstrike kills seven at Yemeni hospital – Houthis (VIDEO)",
+          "url": "https://rt-english.com/news/650168-saudi-airstrike-kills-seven-houthi-hospital/",
+          "publicado_em": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "categoria": "geopolitica",
+      "titulo": "Irã diz que dois petroleiros pegaram fogo ao atingir minas perto de Ormuz",
+      "fato": "Em 15/12, a Guarda Revolucionária do Irã disse que dois petroleiros “em descumprimento” explodiram e pegaram fogo perto de Khasab, no Estreito de Ormuz, segundo a IRNA e a Tasnim; na véspera, o Irã já falava em três navios em chamas, segundo a CGTN. O campo da ordem não confirmou parada.",
+      "ataque": {
+        "veiculo": "irna",
+        "lado": "eixo_revisionista",
+        "alvo": "nenhum",
+        "enquadramento": "Promove o Irã: no título, chama os petroleiros de “em descumprimento” e atribui a informação à Guarda Revolucionária.",
+        "url": "https://en.irna.ir/news/86350651/Mine-blasts-set-two-violating-tankers-ablaze-in-north-of-Khasab"
+      },
+      "placar": [],
+      "sem_placar": "Só fontes ligadas ao Irã e à China falam dos navios em chamas; sem parada confirmada, ninguém perde medido.",
+      "vetores": [],
+      "dominios": [
+        "energia"
+      ],
+      "confianca": "media",
+      "continuacao_de": "2026-12-13/r3",
+      "fontes": [
+        {
+          "veiculo": "irna",
+          "titulo": "Mine blasts set two violating tankers ablaze in north of Khasab, east of Strait of Hormuz",
+          "url": "https://en.irna.ir/news/86350651/Mine-blasts-set-two-violating-tankers-ablaze-in-north-of-Khasab",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "tasnim",
+          "titulo": "Two Tankers Explode after Hitting Naval Mines in Strait of Hormuz",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/15/3773163/two-tankers-explode-after-hitting-naval-mines-in-strait-of-hormuz",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "cgtn",
+          "titulo": "Iran says 3 oil tankers ablaze in Strait of Hormuz after hitting mines",
+          "url": "https://news.cgtn.com/news/2026-12-15/Iran-say-3-more-oilers-ablaze-in-Strait-of-Hormuz-after-hitting-mines-1SSTBUQa9e8/p.html",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-captures-third-us-unmanned-vessel-strait-hormuz-irgc-says",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "categoria": "ia",
+      "titulo": "Coreia do Sul lança assistentes de IA nacionais e gratuitos para toda a população",
+      "fato": "Em 15/12, a Coreia do Sul pôs em funcionamento um programa nacional de inteligência artificial (IA) gratuita, com assistentes feitos por três das principais empresas do país, para enfrentar a influência dos modelos dos Estados Unidos, segundo a DW e a CGTN.",
+      "ataque": {
+        "veiculo": "dw",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título e no resumo: promove a Coreia do Sul e explica a medida como resposta à influência dos modelos dos Estados Unidos.",
+        "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-xml-mrss"
+      },
+      "placar": [],
+      "sem_placar": "Lançamento é fato consumado, mas a Coreia do Sul não tem ficha na régua e nenhuma empresa da régua agiu.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "dw",
+          "titulo": "South Korea introduces free native AI chatbots",
+          "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-xml-mrss",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "nyt",
+          "titulo": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "cgtn",
+          "titulo": "South Korea launches free homegrown AI services",
+          "url": "https://news.cgtn.com/news/2026-12-15/South-Korea-launches-free-homegrown-AI-services-1ST30dopSHC/p.html",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "categoria": "ia",
+      "titulo": "Meta bloqueia assistente de IA rival no WhatsApp e regulador britânico manda liberar",
+      "fato": "Em 15/12, a Meta bloqueou no WhatsApp o Instinct, assistente de inteligência artificial (IA) de uma startup, segundo o Times of Israel; a autoridade de concorrência do Reino Unido pediu à Justiça que suspenda a medida e mandou o WhatsApp aceitar outros agentes, segundo o TechCrunch.",
+      "ataque": {
+        "veiculo": "times_of_israel",
+        "lado": "centro_atlantico",
+        "alvo": "meta",
+        "enquadramento": "No título e no resumo: destaca que a Meta bloqueou concorrente e que a autoridade de concorrência pediu à Justiça que suspenda a medida.",
+        "url": "https://www.timesofisrael.com/meta-blocks-rival-ai-assistant-instinct-on-whatsapp-drawing-regulators-scrutiny/"
+      },
+      "placar": [],
+      "sem_placar": "Bloqueio e ordem do regulador são fatos do dia, sem multa nem mudança medida de mercado.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Meta blocks rival AI assistant Instinct on WhatsApp, drawing regulators’ scrutiny",
+          "url": "https://www.timesofisrael.com/meta-blocks-rival-ai-assistant-instinct-on-whatsapp-drawing-regulators-scrutiny/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "techcrunch",
+          "titulo": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "categoria": "ia",
+      "titulo": "OpenAI, Meta e Anthropic dizem que rede russa usou IA para recrutar combatentes",
+      "fato": "Em 15/12, a OpenAI, a Meta e a Anthropic disseram que uma operação sediada em Moscou usou mais de 60 plataformas digitais e vários modelos de inteligência artificial (IA) para recrutar estrangeiros para lutar na Ucrânia, visando gente em busca de emprego em ao menos 20 países, segundo a Anadolu.",
+      "ataque": {
+        "veiculo": "g1_globo",
+        "lado": "ordem_global",
+        "alvo": "outro",
+        "alvo_nome": "rede sediada em Moscou",
+        "enquadramento": "No título: atribui a denúncia às três empresas de IA e diz que uma empresa russa usou IA para recrutar combatentes.",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml"
+      },
+      "placar": [],
+      "sem_placar": "Denúncia das empresas é documento do dia, mas nenhum player da régua praticou ato medido.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "g1_globo",
+          "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "OpenAI, Anthropic, Meta say Russian network used AI to recruit foreigners to fight in Ukraine",
+          "url": "https://www.aa.com.tr/en/world/openai-anthropic-meta-say-russian-network-used-ai-to-recruit-foreigners-to-fight-in-ukraine/4160383",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "categoria": "ia",
+      "titulo": "Trump diz a líderes do G20 que os Estados Unidos rejeitam “excessiva regulação” de IA",
+      "fato": "Em 15/12, no segundo dia da cúpula do G20 (grupo das 20 maiores economias), Donald Trump disse aos líderes que os Estados Unidos rejeitam a “excessiva regulação” da inteligência artificial (IA), segundo o Guardian; ao abrir o dia, disse ser contra regularizá-la em excesso, segundo o G1.",
+      "ataque": {
+        "veiculo": "guardian",
+        "lado": "ordem_global",
+        "alvo": "russia",
+        "enquadramento": "No título: registra a rejeição de Donald Trump à regulação e situa o segundo dia do G20 em energia e IA; no resumo, lembra que líderes europeus recriminaram Vladimir Putin no primeiro dia.",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+      },
+      "placar": [],
+      "sem_placar": "Só discurso: a declaração do G20 deixou a política de IA para cada país, sem regra nova.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "conflito_de_interesse": true,
+      "fontes": [
+        {
+          "veiculo": "guardian",
+          "titulo": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "g1_globo",
+          "titulo": "G20 divulga declaração sem mencionar guerra na Ucrânia; Brasil não assina o documento",
+          "url": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "casa_branca",
+          "titulo": "Doral Declaration",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "publicado_em": "2026-12-15",
+          "primaria": true
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "categoria": "geopolitica",
+      "titulo": "Rubio, Vance e Musk jantam com Lavrov em evento de Trump no G20",
+      "fato": "Em 15/12, segundo o New York Times, fotos russas mostram o secretário de Estado americano, Marco Rubio, JD Vance e Elon Musk com o chanceler Sergey Lavrov no jantar de Trump no G20 (grupo das 20 maiores economias); Rubio chamou a conversa de “principalmente casual”, segundo a Anadolu.",
+      "ataque": {
+        "veiculo": "nyt",
+        "lado": "ordem_global",
+        "alvo": "trump",
+        "enquadramento": "No título e no resumo: usa as fotos divulgadas por russos para mostrar Marco Rubio, JD Vance e Elon Musk festejando com Sergey Lavrov em jantar de Donald Trump.",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
+      },
+      "placar": [],
+      "sem_placar": "Jantar e fotos não são ato: nada mudou em sanção, arma ou território.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "nyt",
+          "titulo": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "anadolu",
+          "titulo": "Rubio describes exchange with Lavrov as 'mostly casual,' stresses need for dialogue to end Ukraine war",
+          "url": "https://www.aa.com.tr/en/americas/rubio-describes-exchange-with-lavrov-as-mostly-casual-stresses-need-for-dialogue-to-end-ukraine-war/4160544",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "tass",
+          "titulo": "Lavrov says Rubio assured him US has no plans of power change in Cuba",
+          "url": "https://tass.com/politics/2235721",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "categoria": "geopolitica",
+      "titulo": "Trump diz que a Turquia está habilitada a receber caças F-35 “rapidamente”",
+      "fato": "Em 15/12, na margem do G20 (grupo das 20 maiores economias), Donald Trump disse ao presidente da Turquia, Recep Tayyip Erdogan, que o país está habilitado a receber caças F-35, a serem entregues “rapidamente”, segundo o Times of Israel; para a Bloomberg, F-35 e F-16 estão “prontos para ir”.",
+      "ataque": {
+        "veiculo": "times_of_israel",
+        "lado": "centro_atlantico",
+        "alvo": "nenhum",
+        "enquadramento": "No título e no resumo: promove a Turquia e Donald Trump, com os F-35 “rapidamente” e Erdogan tendo “cuidado” do sistema russo S-400.",
+        "url": "https://www.timesofisrael.com/trump-tells-erdogan-turkey-qualifies-for-f-35-jets-theyll-be-delivered-quickly/"
+      },
+      "placar": [],
+      "sem_placar": "Só fala de Donald Trump: nenhuma entrega, contrato ou data de voo foi anunciada.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "times_of_israel",
+          "titulo": "Trump tells Erdogan Turkey qualifies for F-35 jets, they’ll be delivered ‘quickly’",
+          "url": "https://www.timesofisrael.com/trump-tells-erdogan-turkey-qualifies-for-f-35-jets-theyll-be-delivered-quickly/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Trump Tells Turkey’s Erdogan F-16, F-35 Jets Are ‘All Set to Go’",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-tells-turkey-s-erdogan-f-16-f-35-jets-are-all-set-to-go",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "middle_east_eye",
+          "titulo": "Turkey will 'quickly receive' F-35 warplanes, Trump says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "categoria": "geopolitica",
+      "titulo": "Juiz marca depoimento de Trump para 19 e 20 de janeiro em ação de US$ 10 bilhões contra a BBC",
+      "fato": "Em 15/12, o juiz federal Jeffrey Kuntz marcou, em audiência de 15 minutos, o depoimento de Donald Trump para 19 e 20 de janeiro na ação de difamação de US$ 10 bilhões que o presidente move contra a BBC, segundo a NDTV; a Gazeta do Povo cita ordem do tribunal federal do Sul da Flórida.",
+      "ataque": {
+        "veiculo": "gazeta_do_povo",
+        "lado": "soberanistas",
+        "alvo": "outro",
+        "alvo_nome": "BBC",
+        "enquadramento": "No título e no resumo: informa a data do depoimento de Donald Trump e o valor da ação que o presidente move contra a BBC.",
+        "url": "https://www.gazetadopovo.com.br/mundo/trump-prestara-depoimento-em-janeiro-em-processo-de-us-10-bilhoes-contra-a-bbc/"
+      },
+      "placar": [],
+      "sem_placar": "Data marcada é ato do juiz, sem decisão de mérito: ninguém ganha nem perde medido.",
+      "vetores": [],
+      "dominios": [],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "gazeta_do_povo",
+          "titulo": "Trump prestará depoimento em janeiro em processo de US$ 10 bilhões contra a BBC",
+          "url": "https://www.gazetadopovo.com.br/mundo/trump-prestara-depoimento-em-janeiro-em-processo-de-us-10-bilhoes-contra-a-bbc/",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "ndtv",
+          "titulo": "Trump To Sit For January Deposition In $10 Billion BBC Defamation Case",
+          "url": "https://www.ndtv.com/world-news/donald-trump-to-sit-for-january-deposition-in-bbc-defamation-case-12469652",
+          "publicado_em": "2026-12-15"
+        },
+        {
+          "veiculo": "scmp",
+          "titulo": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "categoria": "geopolitica",
+      "titulo": "Presidente do Banco do Canadá recomenda dinheiro em espécie por risco de ciberataque",
+      "fato": "Em 15/12, o presidente do Banco do Canadá recomendou que canadenses mantenham dinheiro em espécie em casa como proteção no caso de um ciberataque, segundo a Bloomberg.",
+      "ataque": {
+        "veiculo": "bloomberg",
+        "lado": "centrao",
+        "alvo": "nenhum",
+        "enquadramento": "No título e no resumo: reproduz a recomendação do presidente do Banco do Canadá de guardar dinheiro em espécie por causa do risco de ciberataque.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks"
+      },
+      "placar": [],
+      "sem_placar": "Recomendação de autoridade monetária é declaração: nenhuma regra nem medida entrou em vigor.",
+      "vetores": [],
+      "dominios": [
+        "cyber_ia"
+      ],
+      "confianca": "media",
+      "fontes": [
+        {
+          "veiculo": "bloomberg",
+          "titulo": "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks",
+          "publicado_em": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "placar_do_dia": [
+    {
+      "partido": "soberanistas",
+      "saldo": 2,
+      "narrativa": -1,
+      "frase": "Trump levou 19 endossos para a declaração da sua presidência do G20; a Telesur e a RT usaram a ruptura da Colômbia contra os Estados Unidos (só narrativa)."
+    },
+    {
+      "partido": "ordem_global",
+      "saldo": 0,
+      "narrativa": 0,
+      "frase": "Lula assinou cooperação com México e Canadá e abriu acordo comercial com o Canadá, mas ficou fora da Declaração de Doral, endossada por 19 integrantes do G20."
+    }
+  ],
+  "novos_players": [],
+  "errata": [],
+  "respostas": [
+    {
+      "edicao": "2026-12-14",
+      "item": "p2",
+      "pergunta": "A Microsoft confirmará até 16/12 que a pane de 14/12 no Microsoft 365 deixou serviços fora do ar por mais de um dia?",
+      "resposta": "nao",
+      "texto": "O aviso final da Microsoft, reproduzido pelo site TechAmerica, registra 4 horas e 55 minutos de impacto, das 11h05 às 16h00 UTC de 14/12, com resolução confirmada em seguida: a pane não passou de um dia.",
+      "url": "https://techamerica.ai/microsoft/microsoft-365-outage-teams-onedrive-december-14"
+    }
+  ],
+  "bastidores": {
+    "modo": "feeds",
+    "veiculos_consultados": 28,
+    "feeds_ok": 113,
+    "feeds_falhos": 22,
+    "paginas_lidas": 12,
+    "buscas": 7,
+    "minutos": 16,
+    "injecoes_ignoradas": 0,
+    "candidatos": [
+      {
+        "id": "canada",
+        "nome": "Canadá",
+        "motivo": "Mark Carney assinou declaração conjunta com Brasil e México e abriu negociação formal de acordo comercial com o Brasil; principal p3; sem ficha na régua."
+      },
+      {
+        "id": "mexico",
+        "nome": "México",
+        "motivo": "Claudia Sheinbaum assinou a declaração trilateral em 15/12 e recebe a presidência do G20 em 2029; principal p3; sem ficha na régua."
+      },
+      {
+        "id": "colombia",
+        "nome": "Colômbia",
+        "motivo": "Rompeu relações diplomáticas com Cuba e Nicarágua e deu 24 horas de prazo aos diplomatas; principal p2; sem ficha na régua."
+      },
+      {
+        "id": "huti",
+        "nome": "Hutis (Ansar Allah)",
+        "motivo": "Disseram ter atacado refinaria em Riade em 15/12; radar r3; sem ficha na régua."
+      },
+      {
+        "id": "ucrania",
+        "nome": "Ucrânia",
+        "motivo": "Recebeu de volta 500 prisioneiros de guerra em 15/12 na maior troca do conflito; radar r2; sem ficha na régua."
+      }
+    ],
+    "veiculos_sugeridos": [
+      "UOL (noticias.uol.com.br)",
+      "dpa, lida no Yahoo News (yahoo.com)",
+      "TechAmerica (techamerica.ai)",
+      "Global Banking and Finance (despacho da Reuters) (globalbankingandfinance.com)"
+    ],
+    "limites": "Redsys (500 mil cartões) e o ataque à atualização do fabricante DEUTZ ficaram sem segunda fonte do mapa e não entraram. A manchete de mísseis sobre Kiev durante a troca de prisioneiros não foi aberta; por isso a troca não levou marca de boa notícia. A NDTV bloqueou a página do G20, e a pista de acordo comercial interim entre Índia e EUA não foi confirmada. A DW data a ruptura da Colômbia de 13/12. Faltaram Copom e frete. O campo da ordem calou sobre Ormuz e Riade."
+  }
+}
